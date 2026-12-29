@@ -1,0 +1,14 @@
+# base: empty.sch
+# file: beagle-test.lbr
+USE '%WORK%/beagle-test.lbr';
+GRID INCH 0.1;
+ADD R@beagle-test 'R1' (1 1);
+ATTRIBUTE R1 MFR 'Yageo';
+ATTRIBUTE R1 TOL '1%';
+CHANGE DISPLAY BOTH;
+ATTRIBUTE R1 MPN 'RC0805' (1.2 1.3);
+ATTRIBUTE * PROJECT 'Audit';
+ATTRIBUTE R1 TOL DELETE;
+FRAME 4 3 (0 0) (8 6);
+TEXT '>PROJECT' (4 0.3);
+DESCRIPTION 'An audit <b>sheet</b>';

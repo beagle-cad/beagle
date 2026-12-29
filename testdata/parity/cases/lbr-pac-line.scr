@@ -1,0 +1,5 @@
+# base: beagle-test.lbr
+EDIT DIP2.pac;
+GRID MM;
+LAYER 21;
+LINE (0 2) (2 2);

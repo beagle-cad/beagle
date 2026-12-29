@@ -1,0 +1,5 @@
+# base: pair.brd
+GRID MM;
+LOCK R1;
+LOCK (50 20);
+MOVE R1 (60 60);

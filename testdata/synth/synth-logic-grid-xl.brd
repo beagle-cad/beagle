@@ -1,0 +1,2872 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.1">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="50" unitdist="mil" unit="mil" style="lines" multiple="1" display="no" altdistance="5" altunitdist="mil" altunit="mil"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+</layers>
+<board>
+<plain>
+<wire x1="0" y1="0" x2="211" y2="0" width="0" layer="20"/>
+<wire x1="211" y1="0" x2="211" y2="132" width="0" layer="20"/>
+<wire x1="211" y1="132" x2="0" y2="132" width="0" layer="20"/>
+<wire x1="0" y1="132" x2="0" y2="0" width="0" layer="20"/>
+<text x="1.5" y="1.5" size="1.2" layer="21">synth-logic-grid-xl</text>
+</plain>
+<libraries>
+<library name="synth">
+<description>Synthetic test parts (Beagle)</description>
+<packages>
+<package name="C0603">
+<description>Two-terminal chip, 1.6 mm pad pitch</description>
+<smd name="1" x="-0.8" y="0" dx="0.9" dy="0.9" layer="1"/>
+<smd name="2" x="0.8" y="0" dx="0.9" dy="0.9" layer="1"/>
+<wire x1="-0.8" y1="-0.4" x2="0.8" y2="-0.4" width="0.127" layer="51"/>
+<wire x1="0.8" y1="-0.4" x2="0.8" y2="0.4" width="0.127" layer="51"/>
+<wire x1="0.8" y1="0.4" x2="-0.8" y2="0.4" width="0.127" layer="51"/>
+<wire x1="-0.8" y1="0.4" x2="-0.8" y2="-0.4" width="0.127" layer="51"/>
+</package>
+<package name="HDR2X20">
+<description>Pin header, 2x20, 2.54 mm</description>
+<pad name="1" x="-24.13" y="-1.27" drill="1" diameter="1.7" shape="square"/>
+<pad name="2" x="-24.13" y="1.27" drill="1" diameter="1.7"/>
+<pad name="3" x="-21.59" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="4" x="-21.59" y="1.27" drill="1" diameter="1.7"/>
+<pad name="5" x="-19.05" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="6" x="-19.05" y="1.27" drill="1" diameter="1.7"/>
+<pad name="7" x="-16.51" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="8" x="-16.51" y="1.27" drill="1" diameter="1.7"/>
+<pad name="9" x="-13.97" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="10" x="-13.97" y="1.27" drill="1" diameter="1.7"/>
+<pad name="11" x="-11.43" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="12" x="-11.43" y="1.27" drill="1" diameter="1.7"/>
+<pad name="13" x="-8.89" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="14" x="-8.89" y="1.27" drill="1" diameter="1.7"/>
+<pad name="15" x="-6.35" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="16" x="-6.35" y="1.27" drill="1" diameter="1.7"/>
+<pad name="17" x="-3.81" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="18" x="-3.81" y="1.27" drill="1" diameter="1.7"/>
+<pad name="19" x="-1.27" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="20" x="-1.27" y="1.27" drill="1" diameter="1.7"/>
+<pad name="21" x="1.27" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="22" x="1.27" y="1.27" drill="1" diameter="1.7"/>
+<pad name="23" x="3.81" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="24" x="3.81" y="1.27" drill="1" diameter="1.7"/>
+<pad name="25" x="6.35" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="26" x="6.35" y="1.27" drill="1" diameter="1.7"/>
+<pad name="27" x="8.89" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="28" x="8.89" y="1.27" drill="1" diameter="1.7"/>
+<pad name="29" x="11.43" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="30" x="11.43" y="1.27" drill="1" diameter="1.7"/>
+<pad name="31" x="13.97" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="32" x="13.97" y="1.27" drill="1" diameter="1.7"/>
+<pad name="33" x="16.51" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="34" x="16.51" y="1.27" drill="1" diameter="1.7"/>
+<pad name="35" x="19.05" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="36" x="19.05" y="1.27" drill="1" diameter="1.7"/>
+<pad name="37" x="21.59" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="38" x="21.59" y="1.27" drill="1" diameter="1.7"/>
+<pad name="39" x="24.13" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="40" x="24.13" y="1.27" drill="1" diameter="1.7"/>
+<wire x1="-25.4" y1="-2.54" x2="25.4" y2="-2.54" width="0.127" layer="21"/>
+<wire x1="25.4" y1="-2.54" x2="25.4" y2="2.54" width="0.127" layer="21"/>
+<wire x1="25.4" y1="2.54" x2="-25.4" y2="2.54" width="0.127" layer="21"/>
+<wire x1="-25.4" y1="2.54" x2="-25.4" y2="-2.54" width="0.127" layer="21"/>
+<text x="0" y="3.34" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="MH3">
+<description>Mounting hole, 3.2 mm</description>
+
+<hole x="0" y="0" drill="3.2"/>
+</package>
+<package name="SO14">
+<description>Small outline, 14 leads, 1.27 mm</description>
+<smd name="1" x="-3.81" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="2" x="-2.54" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="3" x="-1.27" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="4" x="0" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="5" x="1.27" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="6" x="2.54" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="7" x="3.81" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="8" x="3.81" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="9" x="2.54" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="10" x="1.27" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="11" x="0" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="12" x="-1.27" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="13" x="-2.54" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="14" x="-3.81" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<wire x1="-4.41" y1="-1.65" x2="4.41" y2="-1.65" width="0.127" layer="21"/>
+<wire x1="4.41" y1="-1.65" x2="4.41" y2="1.65" width="0.127" layer="21"/>
+<wire x1="4.41" y1="1.65" x2="-4.41" y2="1.65" width="0.127" layer="21"/>
+<wire x1="-4.41" y1="1.65" x2="-4.41" y2="-1.65" width="0.127" layer="21"/>
+<circle x="-3.81" y="-1.35" radius="0.2" width="0.2" layer="21"/>
+<text x="0" y="4.05" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="SO16">
+<description>Small outline, 16 leads, 1.27 mm</description>
+<smd name="1" x="-4.445" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="2" x="-3.175" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="3" x="-1.905" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="4" x="-0.635" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="5" x="0.635" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="6" x="1.905" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="7" x="3.175" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="8" x="4.445" y="-2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="9" x="4.445" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="10" x="3.175" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="11" x="1.905" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="12" x="0.635" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="13" x="-0.635" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="14" x="-1.905" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="15" x="-3.175" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<smd name="16" x="-4.445" y="2.7" dx="0.6" dy="1.5" layer="1"/>
+<wire x1="-5.045" y1="-1.65" x2="5.045" y2="-1.65" width="0.127" layer="21"/>
+<wire x1="5.045" y1="-1.65" x2="5.045" y2="1.65" width="0.127" layer="21"/>
+<wire x1="5.045" y1="1.65" x2="-5.045" y2="1.65" width="0.127" layer="21"/>
+<wire x1="-5.045" y1="1.65" x2="-5.045" y2="-1.65" width="0.127" layer="21"/>
+<circle x="-4.445" y="-1.35" radius="0.2" width="0.2" layer="21"/>
+<text x="0" y="4.05" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="SSOP20">
+<description>Shrink small outline, 20 leads, 0.65 mm</description>
+<smd name="1" x="-2.925" y="-2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="2" x="-2.275" y="-2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="3" x="-1.625" y="-2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="4" x="-0.975" y="-2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="5" x="-0.325" y="-2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="6" x="0.325" y="-2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="7" x="0.975" y="-2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="8" x="1.625" y="-2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="9" x="2.275" y="-2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="10" x="2.925" y="-2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="11" x="2.925" y="2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="12" x="2.275" y="2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="13" x="1.625" y="2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="14" x="0.975" y="2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="15" x="0.325" y="2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="16" x="-0.325" y="2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="17" x="-0.975" y="2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="18" x="-1.625" y="2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="19" x="-2.275" y="2.9" dx="0.4" dy="1.5" layer="1"/>
+<smd name="20" x="-2.925" y="2.9" dx="0.4" dy="1.5" layer="1"/>
+<wire x1="-3.525" y1="-1.85" x2="3.525" y2="-1.85" width="0.127" layer="21"/>
+<wire x1="3.525" y1="-1.85" x2="3.525" y2="1.85" width="0.127" layer="21"/>
+<wire x1="3.525" y1="1.85" x2="-3.525" y2="1.85" width="0.127" layer="21"/>
+<wire x1="-3.525" y1="1.85" x2="-3.525" y2="-1.85" width="0.127" layer="21"/>
+<circle x="-2.925" y="-1.55" radius="0.2" width="0.2" layer="21"/>
+<text x="0" y="4.25" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+</packages>
+</library>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+<class number="1" name="power" width="0.4064" drill="0">
+</class>
+</classes>
+<designrules name="default">
+<description language="en">&lt;b&gt;Beagle default design rules&lt;/b&gt;
+&lt;p&gt;
+Clearances, sizes and restrings suitable for common two-layer boards.
+Adjust them to your manufacturer's capabilities.</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="6mil"/>
+<param name="mdWirePad" value="6mil"/>
+<param name="mdWireVia" value="6mil"/>
+<param name="mdPadPad" value="6mil"/>
+<param name="mdPadVia" value="6mil"/>
+<param name="mdViaVia" value="6mil"/>
+<param name="mdSmdPad" value="6mil"/>
+<param name="mdSmdVia" value="6mil"/>
+<param name="mdSmdSmd" value="6mil"/>
+<param name="mdViaViaSameLayer" value="6mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="6mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="6mil"/>
+<param name="msDrill" value="0.35mm"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="8mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="8mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="-1"/>
+<param name="psBottom" value="-1"/>
+<param name="psFirst" value="-1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
+<param name="useDiameter" value="13"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="50mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="0"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="a"/>
+<param name="PrefDir.2" value="0"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="0"/>
+<param name="PrefDir.16" value="a"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="5"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="0"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfNonPref" value="0"/>
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="25"/>
+</pass>
+</autorouter>
+<elements>
+<element name="U1" library="synth" package="SO16" value="LOGIC" x="22" y="20"/>
+<element name="C1" library="synth" package="C0603" value="100n" x="28.5" y="20" rot="R90"/>
+<element name="U2" library="synth" package="SO14" value="LOGIC" x="39" y="20"/>
+<element name="C2" library="synth" package="C0603" value="100n" x="45.5" y="20" rot="R90"/>
+<element name="U3" library="synth" package="SO16" value="LOGIC" x="56" y="20"/>
+<element name="C3" library="synth" package="C0603" value="100n" x="62.5" y="20" rot="R90"/>
+<element name="U4" library="synth" package="SSOP20" value="LOGIC" x="73" y="20"/>
+<element name="C4" library="synth" package="C0603" value="100n" x="79.5" y="20" rot="R90"/>
+<element name="U5" library="synth" package="SO16" value="LOGIC" x="90" y="20"/>
+<element name="C5" library="synth" package="C0603" value="100n" x="96.5" y="20" rot="R90"/>
+<element name="U6" library="synth" package="SO14" value="LOGIC" x="107" y="20"/>
+<element name="C6" library="synth" package="C0603" value="100n" x="113.5" y="20" rot="R90"/>
+<element name="U7" library="synth" package="SO16" value="LOGIC" x="124" y="20"/>
+<element name="C7" library="synth" package="C0603" value="100n" x="130.5" y="20" rot="R90"/>
+<element name="U8" library="synth" package="SSOP20" value="LOGIC" x="141" y="20"/>
+<element name="C8" library="synth" package="C0603" value="100n" x="147.5" y="20" rot="R90"/>
+<element name="U9" library="synth" package="SO16" value="LOGIC" x="158" y="20"/>
+<element name="C9" library="synth" package="C0603" value="100n" x="164.5" y="20" rot="R90"/>
+<element name="U10" library="synth" package="SO14" value="LOGIC" x="175" y="20"/>
+<element name="C10" library="synth" package="C0603" value="100n" x="181.5" y="20" rot="R90"/>
+<element name="U11" library="synth" package="SO16" value="LOGIC" x="192" y="20"/>
+<element name="C11" library="synth" package="C0603" value="100n" x="198.5" y="20" rot="R90"/>
+<element name="U12" library="synth" package="SSOP20" value="LOGIC" x="22" y="36"/>
+<element name="C12" library="synth" package="C0603" value="100n" x="28.5" y="36" rot="R90"/>
+<element name="U13" library="synth" package="SO16" value="LOGIC" x="39" y="36"/>
+<element name="C13" library="synth" package="C0603" value="100n" x="45.5" y="36" rot="R90"/>
+<element name="U14" library="synth" package="SO14" value="LOGIC" x="56" y="36"/>
+<element name="C14" library="synth" package="C0603" value="100n" x="62.5" y="36" rot="R90"/>
+<element name="U15" library="synth" package="SO16" value="LOGIC" x="73" y="36"/>
+<element name="C15" library="synth" package="C0603" value="100n" x="79.5" y="36" rot="R90"/>
+<element name="U16" library="synth" package="SSOP20" value="LOGIC" x="90" y="36"/>
+<element name="C16" library="synth" package="C0603" value="100n" x="96.5" y="36" rot="R90"/>
+<element name="U17" library="synth" package="SO16" value="LOGIC" x="107" y="36"/>
+<element name="C17" library="synth" package="C0603" value="100n" x="113.5" y="36" rot="R90"/>
+<element name="U18" library="synth" package="SO14" value="LOGIC" x="124" y="36"/>
+<element name="C18" library="synth" package="C0603" value="100n" x="130.5" y="36" rot="R90"/>
+<element name="U19" library="synth" package="SO16" value="LOGIC" x="141" y="36"/>
+<element name="C19" library="synth" package="C0603" value="100n" x="147.5" y="36" rot="R90"/>
+<element name="U20" library="synth" package="SSOP20" value="LOGIC" x="158" y="36"/>
+<element name="C20" library="synth" package="C0603" value="100n" x="164.5" y="36" rot="R90"/>
+<element name="U21" library="synth" package="SO16" value="LOGIC" x="175" y="36"/>
+<element name="C21" library="synth" package="C0603" value="100n" x="181.5" y="36" rot="R90"/>
+<element name="U22" library="synth" package="SO14" value="LOGIC" x="192" y="36"/>
+<element name="C22" library="synth" package="C0603" value="100n" x="198.5" y="36" rot="R90"/>
+<element name="U23" library="synth" package="SO16" value="LOGIC" x="22" y="52"/>
+<element name="C23" library="synth" package="C0603" value="100n" x="28.5" y="52" rot="R90"/>
+<element name="U24" library="synth" package="SSOP20" value="LOGIC" x="39" y="52"/>
+<element name="C24" library="synth" package="C0603" value="100n" x="45.5" y="52" rot="R90"/>
+<element name="U25" library="synth" package="SO16" value="LOGIC" x="56" y="52"/>
+<element name="C25" library="synth" package="C0603" value="100n" x="62.5" y="52" rot="R90"/>
+<element name="U26" library="synth" package="SO14" value="LOGIC" x="73" y="52"/>
+<element name="C26" library="synth" package="C0603" value="100n" x="79.5" y="52" rot="R90"/>
+<element name="U27" library="synth" package="SO16" value="LOGIC" x="90" y="52"/>
+<element name="C27" library="synth" package="C0603" value="100n" x="96.5" y="52" rot="R90"/>
+<element name="U28" library="synth" package="SSOP20" value="LOGIC" x="107" y="52"/>
+<element name="C28" library="synth" package="C0603" value="100n" x="113.5" y="52" rot="R90"/>
+<element name="U29" library="synth" package="SO16" value="LOGIC" x="124" y="52"/>
+<element name="C29" library="synth" package="C0603" value="100n" x="130.5" y="52" rot="R90"/>
+<element name="U30" library="synth" package="SO14" value="LOGIC" x="141" y="52"/>
+<element name="C30" library="synth" package="C0603" value="100n" x="147.5" y="52" rot="R90"/>
+<element name="U31" library="synth" package="SO16" value="LOGIC" x="158" y="52"/>
+<element name="C31" library="synth" package="C0603" value="100n" x="164.5" y="52" rot="R90"/>
+<element name="U32" library="synth" package="SSOP20" value="LOGIC" x="175" y="52"/>
+<element name="C32" library="synth" package="C0603" value="100n" x="181.5" y="52" rot="R90"/>
+<element name="U33" library="synth" package="SO16" value="LOGIC" x="192" y="52"/>
+<element name="C33" library="synth" package="C0603" value="100n" x="198.5" y="52" rot="R90"/>
+<element name="U34" library="synth" package="SO14" value="LOGIC" x="22" y="68"/>
+<element name="C34" library="synth" package="C0603" value="100n" x="28.5" y="68" rot="R90"/>
+<element name="U35" library="synth" package="SO16" value="LOGIC" x="39" y="68"/>
+<element name="C35" library="synth" package="C0603" value="100n" x="45.5" y="68" rot="R90"/>
+<element name="U36" library="synth" package="SSOP20" value="LOGIC" x="56" y="68"/>
+<element name="C36" library="synth" package="C0603" value="100n" x="62.5" y="68" rot="R90"/>
+<element name="U37" library="synth" package="SO16" value="LOGIC" x="73" y="68"/>
+<element name="C37" library="synth" package="C0603" value="100n" x="79.5" y="68" rot="R90"/>
+<element name="U38" library="synth" package="SO14" value="LOGIC" x="90" y="68"/>
+<element name="C38" library="synth" package="C0603" value="100n" x="96.5" y="68" rot="R90"/>
+<element name="U39" library="synth" package="SO16" value="LOGIC" x="107" y="68"/>
+<element name="C39" library="synth" package="C0603" value="100n" x="113.5" y="68" rot="R90"/>
+<element name="U40" library="synth" package="SSOP20" value="LOGIC" x="124" y="68"/>
+<element name="C40" library="synth" package="C0603" value="100n" x="130.5" y="68" rot="R90"/>
+<element name="U41" library="synth" package="SO16" value="LOGIC" x="141" y="68"/>
+<element name="C41" library="synth" package="C0603" value="100n" x="147.5" y="68" rot="R90"/>
+<element name="U42" library="synth" package="SO14" value="LOGIC" x="158" y="68"/>
+<element name="C42" library="synth" package="C0603" value="100n" x="164.5" y="68" rot="R90"/>
+<element name="U43" library="synth" package="SO16" value="LOGIC" x="175" y="68"/>
+<element name="C43" library="synth" package="C0603" value="100n" x="181.5" y="68" rot="R90"/>
+<element name="U44" library="synth" package="SSOP20" value="LOGIC" x="192" y="68"/>
+<element name="C44" library="synth" package="C0603" value="100n" x="198.5" y="68" rot="R90"/>
+<element name="U45" library="synth" package="SO16" value="LOGIC" x="22" y="84"/>
+<element name="C45" library="synth" package="C0603" value="100n" x="28.5" y="84" rot="R90"/>
+<element name="U46" library="synth" package="SO14" value="LOGIC" x="39" y="84"/>
+<element name="C46" library="synth" package="C0603" value="100n" x="45.5" y="84" rot="R90"/>
+<element name="U47" library="synth" package="SO16" value="LOGIC" x="56" y="84"/>
+<element name="C47" library="synth" package="C0603" value="100n" x="62.5" y="84" rot="R90"/>
+<element name="U48" library="synth" package="SSOP20" value="LOGIC" x="73" y="84"/>
+<element name="C48" library="synth" package="C0603" value="100n" x="79.5" y="84" rot="R90"/>
+<element name="U49" library="synth" package="SO16" value="LOGIC" x="90" y="84"/>
+<element name="C49" library="synth" package="C0603" value="100n" x="96.5" y="84" rot="R90"/>
+<element name="U50" library="synth" package="SO14" value="LOGIC" x="107" y="84"/>
+<element name="C50" library="synth" package="C0603" value="100n" x="113.5" y="84" rot="R90"/>
+<element name="U51" library="synth" package="SO16" value="LOGIC" x="124" y="84"/>
+<element name="C51" library="synth" package="C0603" value="100n" x="130.5" y="84" rot="R90"/>
+<element name="U52" library="synth" package="SSOP20" value="LOGIC" x="141" y="84"/>
+<element name="C52" library="synth" package="C0603" value="100n" x="147.5" y="84" rot="R90"/>
+<element name="U53" library="synth" package="SO16" value="LOGIC" x="158" y="84"/>
+<element name="C53" library="synth" package="C0603" value="100n" x="164.5" y="84" rot="R90"/>
+<element name="U54" library="synth" package="SO14" value="LOGIC" x="175" y="84"/>
+<element name="C54" library="synth" package="C0603" value="100n" x="181.5" y="84" rot="R90"/>
+<element name="U55" library="synth" package="SO16" value="LOGIC" x="192" y="84"/>
+<element name="C55" library="synth" package="C0603" value="100n" x="198.5" y="84" rot="R90"/>
+<element name="U56" library="synth" package="SSOP20" value="LOGIC" x="22" y="100"/>
+<element name="C56" library="synth" package="C0603" value="100n" x="28.5" y="100" rot="R90"/>
+<element name="U57" library="synth" package="SO16" value="LOGIC" x="39" y="100"/>
+<element name="C57" library="synth" package="C0603" value="100n" x="45.5" y="100" rot="R90"/>
+<element name="U58" library="synth" package="SO14" value="LOGIC" x="56" y="100"/>
+<element name="C58" library="synth" package="C0603" value="100n" x="62.5" y="100" rot="R90"/>
+<element name="U59" library="synth" package="SO16" value="LOGIC" x="73" y="100"/>
+<element name="C59" library="synth" package="C0603" value="100n" x="79.5" y="100" rot="R90"/>
+<element name="U60" library="synth" package="SSOP20" value="LOGIC" x="90" y="100"/>
+<element name="C60" library="synth" package="C0603" value="100n" x="96.5" y="100" rot="R90"/>
+<element name="U61" library="synth" package="SO16" value="LOGIC" x="107" y="100"/>
+<element name="C61" library="synth" package="C0603" value="100n" x="113.5" y="100" rot="R90"/>
+<element name="U62" library="synth" package="SO14" value="LOGIC" x="124" y="100"/>
+<element name="C62" library="synth" package="C0603" value="100n" x="130.5" y="100" rot="R90"/>
+<element name="U63" library="synth" package="SO16" value="LOGIC" x="141" y="100"/>
+<element name="C63" library="synth" package="C0603" value="100n" x="147.5" y="100" rot="R90"/>
+<element name="U64" library="synth" package="SSOP20" value="LOGIC" x="158" y="100"/>
+<element name="C64" library="synth" package="C0603" value="100n" x="164.5" y="100" rot="R90"/>
+<element name="U65" library="synth" package="SO16" value="LOGIC" x="175" y="100"/>
+<element name="C65" library="synth" package="C0603" value="100n" x="181.5" y="100" rot="R90"/>
+<element name="U66" library="synth" package="SO14" value="LOGIC" x="192" y="100"/>
+<element name="C66" library="synth" package="C0603" value="100n" x="198.5" y="100" rot="R90"/>
+<element name="U67" library="synth" package="SO16" value="LOGIC" x="22" y="116"/>
+<element name="C67" library="synth" package="C0603" value="100n" x="28.5" y="116" rot="R90"/>
+<element name="U68" library="synth" package="SSOP20" value="LOGIC" x="39" y="116"/>
+<element name="C68" library="synth" package="C0603" value="100n" x="45.5" y="116" rot="R90"/>
+<element name="U69" library="synth" package="SO16" value="LOGIC" x="56" y="116"/>
+<element name="C69" library="synth" package="C0603" value="100n" x="62.5" y="116" rot="R90"/>
+<element name="U70" library="synth" package="SO14" value="LOGIC" x="73" y="116"/>
+<element name="C70" library="synth" package="C0603" value="100n" x="79.5" y="116" rot="R90"/>
+<element name="U71" library="synth" package="SO16" value="LOGIC" x="90" y="116"/>
+<element name="C71" library="synth" package="C0603" value="100n" x="96.5" y="116" rot="R90"/>
+<element name="U72" library="synth" package="SSOP20" value="LOGIC" x="107" y="116"/>
+<element name="C72" library="synth" package="C0603" value="100n" x="113.5" y="116" rot="R90"/>
+<element name="U73" library="synth" package="SO16" value="LOGIC" x="124" y="116"/>
+<element name="C73" library="synth" package="C0603" value="100n" x="130.5" y="116" rot="R90"/>
+<element name="U74" library="synth" package="SO14" value="LOGIC" x="141" y="116"/>
+<element name="C74" library="synth" package="C0603" value="100n" x="147.5" y="116" rot="R90"/>
+<element name="U75" library="synth" package="SO16" value="LOGIC" x="158" y="116"/>
+<element name="C75" library="synth" package="C0603" value="100n" x="164.5" y="116" rot="R90"/>
+<element name="U76" library="synth" package="SSOP20" value="LOGIC" x="175" y="116"/>
+<element name="C76" library="synth" package="C0603" value="100n" x="181.5" y="116" rot="R90"/>
+<element name="U77" library="synth" package="SO16" value="LOGIC" x="192" y="116"/>
+<element name="C77" library="synth" package="C0603" value="100n" x="198.5" y="116" rot="R90"/>
+<element name="J1" library="synth" package="HDR2X20" value="A40" x="105.5" y="4.5"/>
+<element name="J2" library="synth" package="HDR2X20" value="B40" x="6" y="68" rot="R90"/>
+<element name="H1" library="synth" package="MH3" value="MH" x="4" y="4"/>
+<element name="H2" library="synth" package="MH3" value="MH" x="207" y="4"/>
+<element name="H3" library="synth" package="MH3" value="MH" x="4" y="128"/>
+<element name="H4" library="synth" package="MH3" value="MH" x="207" y="128"/>
+</elements>
+<signals>
+<signal name="+3V3" class="1">
+<contactref element="U1" pad="16"/>
+<contactref element="C1" pad="1"/>
+<contactref element="U2" pad="14"/>
+<contactref element="C2" pad="1"/>
+<contactref element="U3" pad="16"/>
+<contactref element="C3" pad="1"/>
+<contactref element="U4" pad="20"/>
+<contactref element="C4" pad="1"/>
+<contactref element="U5" pad="16"/>
+<contactref element="C5" pad="1"/>
+<contactref element="U6" pad="14"/>
+<contactref element="C6" pad="1"/>
+<contactref element="U7" pad="16"/>
+<contactref element="C7" pad="1"/>
+<contactref element="U8" pad="20"/>
+<contactref element="C8" pad="1"/>
+<contactref element="U9" pad="16"/>
+<contactref element="C9" pad="1"/>
+<contactref element="U10" pad="14"/>
+<contactref element="C10" pad="1"/>
+<contactref element="U11" pad="16"/>
+<contactref element="C11" pad="1"/>
+<contactref element="U12" pad="20"/>
+<contactref element="C12" pad="1"/>
+<contactref element="U13" pad="16"/>
+<contactref element="C13" pad="1"/>
+<contactref element="U14" pad="14"/>
+<contactref element="C14" pad="1"/>
+<contactref element="U15" pad="16"/>
+<contactref element="C15" pad="1"/>
+<contactref element="U16" pad="20"/>
+<contactref element="C16" pad="1"/>
+<contactref element="U17" pad="16"/>
+<contactref element="C17" pad="1"/>
+<contactref element="U18" pad="14"/>
+<contactref element="C18" pad="1"/>
+<contactref element="U19" pad="16"/>
+<contactref element="C19" pad="1"/>
+<contactref element="U20" pad="20"/>
+<contactref element="C20" pad="1"/>
+<contactref element="U21" pad="16"/>
+<contactref element="C21" pad="1"/>
+<contactref element="U22" pad="14"/>
+<contactref element="C22" pad="1"/>
+<contactref element="U23" pad="16"/>
+<contactref element="C23" pad="1"/>
+<contactref element="U24" pad="20"/>
+<contactref element="C24" pad="1"/>
+<contactref element="U25" pad="16"/>
+<contactref element="C25" pad="1"/>
+<contactref element="U26" pad="14"/>
+<contactref element="C26" pad="1"/>
+<contactref element="U27" pad="16"/>
+<contactref element="C27" pad="1"/>
+<contactref element="U28" pad="20"/>
+<contactref element="C28" pad="1"/>
+<contactref element="U29" pad="16"/>
+<contactref element="C29" pad="1"/>
+<contactref element="U30" pad="14"/>
+<contactref element="C30" pad="1"/>
+<contactref element="U31" pad="16"/>
+<contactref element="C31" pad="1"/>
+<contactref element="U32" pad="20"/>
+<contactref element="C32" pad="1"/>
+<contactref element="U33" pad="16"/>
+<contactref element="C33" pad="1"/>
+<contactref element="U34" pad="14"/>
+<contactref element="C34" pad="1"/>
+<contactref element="U35" pad="16"/>
+<contactref element="C35" pad="1"/>
+<contactref element="U36" pad="20"/>
+<contactref element="C36" pad="1"/>
+<contactref element="U37" pad="16"/>
+<contactref element="C37" pad="1"/>
+<contactref element="U38" pad="14"/>
+<contactref element="C38" pad="1"/>
+<contactref element="U39" pad="16"/>
+<contactref element="C39" pad="1"/>
+<contactref element="U40" pad="20"/>
+<contactref element="C40" pad="1"/>
+<contactref element="U41" pad="16"/>
+<contactref element="C41" pad="1"/>
+<contactref element="U42" pad="14"/>
+<contactref element="C42" pad="1"/>
+<contactref element="U43" pad="16"/>
+<contactref element="C43" pad="1"/>
+<contactref element="U44" pad="20"/>
+<contactref element="C44" pad="1"/>
+<contactref element="U45" pad="16"/>
+<contactref element="C45" pad="1"/>
+<contactref element="U46" pad="14"/>
+<contactref element="C46" pad="1"/>
+<contactref element="U47" pad="16"/>
+<contactref element="C47" pad="1"/>
+<contactref element="U48" pad="20"/>
+<contactref element="C48" pad="1"/>
+<contactref element="U49" pad="16"/>
+<contactref element="C49" pad="1"/>
+<contactref element="U50" pad="14"/>
+<contactref element="C50" pad="1"/>
+<contactref element="U51" pad="16"/>
+<contactref element="C51" pad="1"/>
+<contactref element="U52" pad="20"/>
+<contactref element="C52" pad="1"/>
+<contactref element="U53" pad="16"/>
+<contactref element="C53" pad="1"/>
+<contactref element="U54" pad="14"/>
+<contactref element="C54" pad="1"/>
+<contactref element="U55" pad="16"/>
+<contactref element="C55" pad="1"/>
+<contactref element="U56" pad="20"/>
+<contactref element="C56" pad="1"/>
+<contactref element="U57" pad="16"/>
+<contactref element="C57" pad="1"/>
+<contactref element="U58" pad="14"/>
+<contactref element="C58" pad="1"/>
+<contactref element="U59" pad="16"/>
+<contactref element="C59" pad="1"/>
+<contactref element="U60" pad="20"/>
+<contactref element="C60" pad="1"/>
+<contactref element="U61" pad="16"/>
+<contactref element="C61" pad="1"/>
+<contactref element="U62" pad="14"/>
+<contactref element="C62" pad="1"/>
+<contactref element="U63" pad="16"/>
+<contactref element="C63" pad="1"/>
+<contactref element="U64" pad="20"/>
+<contactref element="C64" pad="1"/>
+<contactref element="U65" pad="16"/>
+<contactref element="C65" pad="1"/>
+<contactref element="U66" pad="14"/>
+<contactref element="C66" pad="1"/>
+<contactref element="U67" pad="16"/>
+<contactref element="C67" pad="1"/>
+<contactref element="U68" pad="20"/>
+<contactref element="C68" pad="1"/>
+<contactref element="U69" pad="16"/>
+<contactref element="C69" pad="1"/>
+<contactref element="U70" pad="14"/>
+<contactref element="C70" pad="1"/>
+<contactref element="U71" pad="16"/>
+<contactref element="C71" pad="1"/>
+<contactref element="U72" pad="20"/>
+<contactref element="C72" pad="1"/>
+<contactref element="U73" pad="16"/>
+<contactref element="C73" pad="1"/>
+<contactref element="U74" pad="14"/>
+<contactref element="C74" pad="1"/>
+<contactref element="U75" pad="16"/>
+<contactref element="C75" pad="1"/>
+<contactref element="U76" pad="20"/>
+<contactref element="C76" pad="1"/>
+<contactref element="U77" pad="16"/>
+<contactref element="C77" pad="1"/>
+<contactref element="J1" pad="2"/>
+<contactref element="J2" pad="2"/>
+</signal>
+<signal name="G0_0">
+<contactref element="U49" pad="4"/>
+<contactref element="U26" pad="4"/>
+<contactref element="U77" pad="3"/>
+<contactref element="U23" pad="14"/>
+<contactref element="J1" pad="3"/>
+</signal>
+<signal name="G0_1">
+<contactref element="U49" pad="2"/>
+<contactref element="U26" pad="6"/>
+<contactref element="U77" pad="14"/>
+<contactref element="U23" pad="7"/>
+<contactref element="J1" pad="4"/>
+</signal>
+<signal name="G0_2">
+<contactref element="U49" pad="12"/>
+<contactref element="U26" pad="12"/>
+<contactref element="U77" pad="2"/>
+<contactref element="U23" pad="12"/>
+<contactref element="J1" pad="5"/>
+</signal>
+<signal name="G0_3">
+<contactref element="U49" pad="11"/>
+<contactref element="U26" pad="5"/>
+<contactref element="U77" pad="10"/>
+<contactref element="U23" pad="13"/>
+<contactref element="J1" pad="6"/>
+</signal>
+<signal name="G0_4">
+<contactref element="U49" pad="15"/>
+<contactref element="U26" pad="8"/>
+<contactref element="U77" pad="9"/>
+<contactref element="U23" pad="9"/>
+<contactref element="J1" pad="7"/>
+</signal>
+<signal name="G0_5">
+<contactref element="U49" pad="6"/>
+<contactref element="U26" pad="2"/>
+<contactref element="U77" pad="13"/>
+<contactref element="U23" pad="3"/>
+<contactref element="J1" pad="8"/>
+</signal>
+<signal name="G0_6">
+<contactref element="U49" pad="10"/>
+<contactref element="U26" pad="1"/>
+<contactref element="U77" pad="4"/>
+<contactref element="U23" pad="15"/>
+<contactref element="J1" pad="9"/>
+</signal>
+<signal name="G0_7">
+<contactref element="U49" pad="5"/>
+<contactref element="U26" pad="11"/>
+<contactref element="U77" pad="1"/>
+<contactref element="U23" pad="4"/>
+<contactref element="J1" pad="10"/>
+</signal>
+<signal name="G10_0">
+<contactref element="U38" pad="2"/>
+<contactref element="U16" pad="2"/>
+<contactref element="U64" pad="13"/>
+<contactref element="U55" pad="5"/>
+</signal>
+<signal name="G10_1">
+<contactref element="U38" pad="12"/>
+<contactref element="U16" pad="13"/>
+<contactref element="U64" pad="12"/>
+<contactref element="U55" pad="7"/>
+</signal>
+<signal name="G10_2">
+<contactref element="U38" pad="3"/>
+<contactref element="U16" pad="16"/>
+<contactref element="U64" pad="9"/>
+<contactref element="U55" pad="6"/>
+</signal>
+<signal name="G10_3">
+<contactref element="U38" pad="10"/>
+<contactref element="U16" pad="15"/>
+<contactref element="U64" pad="15"/>
+<contactref element="U55" pad="3"/>
+</signal>
+<signal name="G10_4">
+<contactref element="U16" pad="18"/>
+<contactref element="U64" pad="19"/>
+<contactref element="U55" pad="11"/>
+</signal>
+<signal name="G10_5">
+<contactref element="U16" pad="17"/>
+<contactref element="U64" pad="7"/>
+<contactref element="U55" pad="10"/>
+</signal>
+<signal name="G10_6">
+<contactref element="U16" pad="11"/>
+<contactref element="U64" pad="18"/>
+</signal>
+<signal name="G10_7">
+<contactref element="U16" pad="5"/>
+<contactref element="U64" pad="3"/>
+</signal>
+<signal name="G11_0">
+<contactref element="U53" pad="3"/>
+<contactref element="U28" pad="17"/>
+<contactref element="U31" pad="2"/>
+<contactref element="U34" pad="8"/>
+</signal>
+<signal name="G11_1">
+<contactref element="U53" pad="2"/>
+<contactref element="U28" pad="1"/>
+<contactref element="U31" pad="5"/>
+<contactref element="U34" pad="3"/>
+</signal>
+<signal name="G11_2">
+<contactref element="U53" pad="12"/>
+<contactref element="U28" pad="11"/>
+<contactref element="U31" pad="1"/>
+<contactref element="U34" pad="6"/>
+</signal>
+<signal name="G11_3">
+<contactref element="U53" pad="7"/>
+<contactref element="U28" pad="12"/>
+<contactref element="U31" pad="11"/>
+<contactref element="U34" pad="4"/>
+</signal>
+<signal name="G11_4">
+<contactref element="U53" pad="14"/>
+<contactref element="U28" pad="16"/>
+<contactref element="U31" pad="3"/>
+<contactref element="U34" pad="12"/>
+</signal>
+<signal name="G11_5">
+<contactref element="U53" pad="15"/>
+<contactref element="U28" pad="2"/>
+<contactref element="U31" pad="7"/>
+<contactref element="U34" pad="10"/>
+</signal>
+<signal name="G11_6">
+<contactref element="U28" pad="7"/>
+<contactref element="U31" pad="13"/>
+<contactref element="U34" pad="9"/>
+</signal>
+<signal name="G11_7">
+<contactref element="U28" pad="5"/>
+<contactref element="U31" pad="10"/>
+<contactref element="U34" pad="13"/>
+</signal>
+<signal name="G12_0">
+<contactref element="U48" pad="8"/>
+<contactref element="U65" pad="13"/>
+<contactref element="U21" pad="13"/>
+</signal>
+<signal name="G12_1">
+<contactref element="U48" pad="18"/>
+<contactref element="U65" pad="4"/>
+<contactref element="U21" pad="4"/>
+</signal>
+<signal name="G12_2">
+<contactref element="U48" pad="16"/>
+<contactref element="U65" pad="12"/>
+<contactref element="U21" pad="7"/>
+</signal>
+<signal name="G12_3">
+<contactref element="U48" pad="19"/>
+<contactref element="U65" pad="3"/>
+<contactref element="U21" pad="6"/>
+</signal>
+<signal name="G12_4">
+<contactref element="U48" pad="9"/>
+<contactref element="U65" pad="6"/>
+<contactref element="U21" pad="11"/>
+</signal>
+<signal name="G12_5">
+<contactref element="U48" pad="14"/>
+<contactref element="U65" pad="9"/>
+<contactref element="U21" pad="15"/>
+</signal>
+<signal name="G12_6">
+<contactref element="U48" pad="15"/>
+<contactref element="U65" pad="2"/>
+</signal>
+<signal name="G12_7">
+<contactref element="U48" pad="4"/>
+<contactref element="U65" pad="5"/>
+</signal>
+<signal name="G13_0">
+<contactref element="U54" pad="2"/>
+<contactref element="U51" pad="4"/>
+<contactref element="U68" pad="9"/>
+<contactref element="U72" pad="12"/>
+</signal>
+<signal name="G13_1">
+<contactref element="U54" pad="12"/>
+<contactref element="U51" pad="7"/>
+<contactref element="U68" pad="18"/>
+<contactref element="U72" pad="7"/>
+</signal>
+<signal name="G13_2">
+<contactref element="U54" pad="3"/>
+<contactref element="U51" pad="14"/>
+<contactref element="U68" pad="1"/>
+<contactref element="U72" pad="2"/>
+</signal>
+<signal name="G13_3">
+<contactref element="U54" pad="10"/>
+<contactref element="U51" pad="1"/>
+<contactref element="U68" pad="7"/>
+<contactref element="U72" pad="5"/>
+</signal>
+<signal name="G13_4">
+<contactref element="U54" pad="1"/>
+<contactref element="U51" pad="9"/>
+<contactref element="U68" pad="4"/>
+<contactref element="U72" pad="8"/>
+</signal>
+<signal name="G13_5">
+<contactref element="U54" pad="11"/>
+<contactref element="U51" pad="10"/>
+<contactref element="U68" pad="2"/>
+<contactref element="U72" pad="16"/>
+</signal>
+<signal name="G13_6">
+<contactref element="U54" pad="9"/>
+<contactref element="U51" pad="11"/>
+<contactref element="U68" pad="8"/>
+<contactref element="U72" pad="19"/>
+</signal>
+<signal name="G13_7">
+<contactref element="U54" pad="6"/>
+<contactref element="U51" pad="2"/>
+<contactref element="U68" pad="6"/>
+<contactref element="U72" pad="11"/>
+</signal>
+<signal name="G14_0">
+<contactref element="U19" pad="4"/>
+<contactref element="U40" pad="16"/>
+<contactref element="U68" pad="3"/>
+<contactref element="U34" pad="1"/>
+</signal>
+<signal name="G14_1">
+<contactref element="U19" pad="7"/>
+<contactref element="U40" pad="8"/>
+<contactref element="U68" pad="12"/>
+<contactref element="U34" pad="11"/>
+</signal>
+<signal name="G14_2">
+<contactref element="U19" pad="2"/>
+<contactref element="U40" pad="15"/>
+<contactref element="U68" pad="5"/>
+<contactref element="U34" pad="5"/>
+</signal>
+<signal name="G14_3">
+<contactref element="U19" pad="10"/>
+<contactref element="U40" pad="19"/>
+<contactref element="U68" pad="15"/>
+<contactref element="U34" pad="2"/>
+</signal>
+<signal name="G14_4">
+<contactref element="U19" pad="14"/>
+<contactref element="U40" pad="3"/>
+<contactref element="U68" pad="11"/>
+</signal>
+<signal name="G14_5">
+<contactref element="U19" pad="1"/>
+<contactref element="U40" pad="1"/>
+<contactref element="U68" pad="14"/>
+</signal>
+<signal name="G14_6">
+<contactref element="U19" pad="9"/>
+<contactref element="U40" pad="6"/>
+<contactref element="U68" pad="17"/>
+</signal>
+<signal name="G14_7">
+<contactref element="U19" pad="12"/>
+<contactref element="U40" pad="9"/>
+<contactref element="U68" pad="13"/>
+</signal>
+<signal name="G1_0">
+<contactref element="U1" pad="2"/>
+<contactref element="U55" pad="9"/>
+<contactref element="U27" pad="10"/>
+<contactref element="U47" pad="4"/>
+<contactref element="U69" pad="11"/>
+<contactref element="J2" pad="3"/>
+</signal>
+<signal name="G1_1">
+<contactref element="U1" pad="10"/>
+<contactref element="U55" pad="1"/>
+<contactref element="U27" pad="6"/>
+<contactref element="U47" pad="3"/>
+<contactref element="U69" pad="4"/>
+<contactref element="J2" pad="4"/>
+</signal>
+<signal name="G1_2">
+<contactref element="U1" pad="15"/>
+<contactref element="U55" pad="4"/>
+<contactref element="U27" pad="15"/>
+<contactref element="U47" pad="11"/>
+<contactref element="U69" pad="13"/>
+<contactref element="J2" pad="5"/>
+</signal>
+<signal name="G1_3">
+<contactref element="U1" pad="4"/>
+<contactref element="U55" pad="13"/>
+<contactref element="U27" pad="14"/>
+<contactref element="U47" pad="5"/>
+<contactref element="U69" pad="1"/>
+<contactref element="J2" pad="6"/>
+</signal>
+<signal name="G1_4">
+<contactref element="U1" pad="3"/>
+<contactref element="U55" pad="2"/>
+<contactref element="U27" pad="3"/>
+<contactref element="U47" pad="13"/>
+<contactref element="U69" pad="10"/>
+<contactref element="J2" pad="7"/>
+</signal>
+<signal name="G1_5">
+<contactref element="U1" pad="5"/>
+<contactref element="U55" pad="12"/>
+<contactref element="U27" pad="2"/>
+<contactref element="U47" pad="6"/>
+<contactref element="U69" pad="7"/>
+<contactref element="J2" pad="8"/>
+</signal>
+<signal name="G1_6">
+<contactref element="U1" pad="1"/>
+<contactref element="U55" pad="14"/>
+<contactref element="U27" pad="11"/>
+<contactref element="U47" pad="7"/>
+<contactref element="U69" pad="14"/>
+<contactref element="J2" pad="9"/>
+</signal>
+<signal name="G1_7">
+<contactref element="U1" pad="7"/>
+<contactref element="U55" pad="15"/>
+<contactref element="U27" pad="1"/>
+<contactref element="U47" pad="14"/>
+<contactref element="U69" pad="3"/>
+<contactref element="J2" pad="10"/>
+</signal>
+<signal name="G2_0">
+<contactref element="U33" pad="6"/>
+<contactref element="U70" pad="13"/>
+<contactref element="U52" pad="17"/>
+<contactref element="U17" pad="1"/>
+<contactref element="J1" pad="11"/>
+</signal>
+<signal name="G2_1">
+<contactref element="U33" pad="3"/>
+<contactref element="U70" pad="11"/>
+<contactref element="U52" pad="5"/>
+<contactref element="U17" pad="12"/>
+<contactref element="J1" pad="12"/>
+</signal>
+<signal name="G2_2">
+<contactref element="U33" pad="10"/>
+<contactref element="U70" pad="2"/>
+<contactref element="U52" pad="4"/>
+<contactref element="U17" pad="3"/>
+<contactref element="J1" pad="13"/>
+</signal>
+<signal name="G2_3">
+<contactref element="U33" pad="4"/>
+<contactref element="U70" pad="6"/>
+<contactref element="U52" pad="3"/>
+<contactref element="U17" pad="5"/>
+<contactref element="J1" pad="14"/>
+</signal>
+<signal name="G2_4">
+<contactref element="U33" pad="12"/>
+<contactref element="U70" pad="4"/>
+<contactref element="U52" pad="7"/>
+<contactref element="U17" pad="14"/>
+<contactref element="J1" pad="15"/>
+</signal>
+<signal name="G2_5">
+<contactref element="U33" pad="11"/>
+<contactref element="U70" pad="12"/>
+<contactref element="U52" pad="13"/>
+<contactref element="U17" pad="7"/>
+<contactref element="J1" pad="16"/>
+</signal>
+<signal name="G2_6">
+<contactref element="U33" pad="9"/>
+<contactref element="U70" pad="1"/>
+<contactref element="U52" pad="11"/>
+<contactref element="U17" pad="6"/>
+<contactref element="J1" pad="17"/>
+</signal>
+<signal name="G2_7">
+<contactref element="U33" pad="14"/>
+<contactref element="U70" pad="3"/>
+<contactref element="U52" pad="16"/>
+<contactref element="U17" pad="9"/>
+<contactref element="J1" pad="18"/>
+</signal>
+<signal name="G3_0">
+<contactref element="U75" pad="4"/>
+<contactref element="U7" pad="7"/>
+<contactref element="U44" pad="14"/>
+<contactref element="J2" pad="11"/>
+</signal>
+<signal name="G3_1">
+<contactref element="U75" pad="7"/>
+<contactref element="U7" pad="15"/>
+<contactref element="U44" pad="15"/>
+<contactref element="J2" pad="12"/>
+</signal>
+<signal name="G3_2">
+<contactref element="U75" pad="10"/>
+<contactref element="U7" pad="9"/>
+<contactref element="U44" pad="13"/>
+<contactref element="J2" pad="13"/>
+</signal>
+<signal name="G3_3">
+<contactref element="U75" pad="13"/>
+<contactref element="U7" pad="2"/>
+<contactref element="U44" pad="3"/>
+<contactref element="J2" pad="14"/>
+</signal>
+<signal name="G3_4">
+<contactref element="U75" pad="1"/>
+<contactref element="U7" pad="10"/>
+<contactref element="U44" pad="17"/>
+<contactref element="J2" pad="15"/>
+</signal>
+<signal name="G3_5">
+<contactref element="U75" pad="12"/>
+<contactref element="U7" pad="13"/>
+<contactref element="U44" pad="5"/>
+<contactref element="J2" pad="16"/>
+</signal>
+<signal name="G3_6">
+<contactref element="U75" pad="9"/>
+<contactref element="U7" pad="5"/>
+<contactref element="U44" pad="18"/>
+<contactref element="J2" pad="17"/>
+</signal>
+<signal name="G3_7">
+<contactref element="U75" pad="14"/>
+<contactref element="U7" pad="4"/>
+<contactref element="U44" pad="2"/>
+<contactref element="J2" pad="18"/>
+</signal>
+<signal name="G4_0">
+<contactref element="U41" pad="9"/>
+<contactref element="U28" pad="3"/>
+<contactref element="U32" pad="16"/>
+<contactref element="U50" pad="8"/>
+<contactref element="U38" pad="5"/>
+<contactref element="J1" pad="19"/>
+</signal>
+<signal name="G4_1">
+<contactref element="U41" pad="2"/>
+<contactref element="U28" pad="19"/>
+<contactref element="U32" pad="11"/>
+<contactref element="U50" pad="13"/>
+<contactref element="U38" pad="8"/>
+<contactref element="J1" pad="20"/>
+</signal>
+<signal name="G4_2">
+<contactref element="U41" pad="11"/>
+<contactref element="U28" pad="6"/>
+<contactref element="U32" pad="9"/>
+<contactref element="U50" pad="9"/>
+<contactref element="U38" pad="6"/>
+<contactref element="J1" pad="21"/>
+</signal>
+<signal name="G4_3">
+<contactref element="U41" pad="10"/>
+<contactref element="U28" pad="14"/>
+<contactref element="U32" pad="18"/>
+<contactref element="U50" pad="3"/>
+<contactref element="U38" pad="9"/>
+<contactref element="J1" pad="22"/>
+</signal>
+<signal name="G4_4">
+<contactref element="U41" pad="12"/>
+<contactref element="U28" pad="15"/>
+<contactref element="U32" pad="14"/>
+<contactref element="U50" pad="12"/>
+<contactref element="U38" pad="4"/>
+<contactref element="J1" pad="23"/>
+</signal>
+<signal name="G4_5">
+<contactref element="U41" pad="13"/>
+<contactref element="U28" pad="8"/>
+<contactref element="U32" pad="4"/>
+<contactref element="U50" pad="4"/>
+<contactref element="U38" pad="1"/>
+<contactref element="J1" pad="24"/>
+</signal>
+<signal name="G4_6">
+<contactref element="U41" pad="7"/>
+<contactref element="U28" pad="18"/>
+<contactref element="U32" pad="6"/>
+<contactref element="U50" pad="2"/>
+<contactref element="U38" pad="13"/>
+<contactref element="J1" pad="25"/>
+</signal>
+<signal name="G4_7">
+<contactref element="U41" pad="14"/>
+<contactref element="U28" pad="4"/>
+<contactref element="U32" pad="19"/>
+<contactref element="U50" pad="6"/>
+<contactref element="U38" pad="11"/>
+<contactref element="J1" pad="26"/>
+</signal>
+<signal name="G5_0">
+<contactref element="U30" pad="2"/>
+<contactref element="U53" pad="10"/>
+<contactref element="U45" pad="10"/>
+<contactref element="U52" pad="8"/>
+<contactref element="U1" pad="6"/>
+<contactref element="J2" pad="19"/>
+</signal>
+<signal name="G5_1">
+<contactref element="U30" pad="11"/>
+<contactref element="U53" pad="5"/>
+<contactref element="U45" pad="13"/>
+<contactref element="U52" pad="6"/>
+<contactref element="U1" pad="14"/>
+<contactref element="J2" pad="20"/>
+</signal>
+<signal name="G5_2">
+<contactref element="U30" pad="10"/>
+<contactref element="U53" pad="4"/>
+<contactref element="U45" pad="5"/>
+<contactref element="U52" pad="18"/>
+<contactref element="U1" pad="13"/>
+<contactref element="J2" pad="21"/>
+</signal>
+<signal name="G5_3">
+<contactref element="U30" pad="13"/>
+<contactref element="U53" pad="13"/>
+<contactref element="U45" pad="15"/>
+<contactref element="U52" pad="14"/>
+<contactref element="U1" pad="12"/>
+<contactref element="J2" pad="22"/>
+</signal>
+<signal name="G5_4">
+<contactref element="U30" pad="6"/>
+<contactref element="U53" pad="6"/>
+<contactref element="U45" pad="1"/>
+<contactref element="U52" pad="1"/>
+<contactref element="U1" pad="11"/>
+<contactref element="J2" pad="23"/>
+</signal>
+<signal name="G5_5">
+<contactref element="U30" pad="1"/>
+<contactref element="U53" pad="1"/>
+<contactref element="U45" pad="2"/>
+<contactref element="U52" pad="15"/>
+<contactref element="U1" pad="9"/>
+<contactref element="J2" pad="24"/>
+</signal>
+<signal name="G5_6">
+<contactref element="U30" pad="5"/>
+<contactref element="U53" pad="11"/>
+<contactref element="U45" pad="7"/>
+<contactref element="U52" pad="2"/>
+<contactref element="J2" pad="25"/>
+</signal>
+<signal name="G5_7">
+<contactref element="U30" pad="9"/>
+<contactref element="U53" pad="9"/>
+<contactref element="U45" pad="14"/>
+<contactref element="U52" pad="9"/>
+<contactref element="J2" pad="26"/>
+</signal>
+<signal name="G6_0">
+<contactref element="U59" pad="15"/>
+<contactref element="U43" pad="15"/>
+<contactref element="U17" pad="15"/>
+<contactref element="U58" pad="13"/>
+<contactref element="J1" pad="27"/>
+</signal>
+<signal name="G6_1">
+<contactref element="U59" pad="7"/>
+<contactref element="U43" pad="7"/>
+<contactref element="U17" pad="13"/>
+<contactref element="U58" pad="3"/>
+<contactref element="J1" pad="28"/>
+</signal>
+<signal name="G6_2">
+<contactref element="U59" pad="6"/>
+<contactref element="U43" pad="5"/>
+<contactref element="U17" pad="4"/>
+<contactref element="U58" pad="6"/>
+<contactref element="J1" pad="29"/>
+</signal>
+<signal name="G6_3">
+<contactref element="U59" pad="11"/>
+<contactref element="U43" pad="13"/>
+<contactref element="U17" pad="11"/>
+<contactref element="U58" pad="10"/>
+<contactref element="J1" pad="30"/>
+</signal>
+<signal name="G6_4">
+<contactref element="U59" pad="3"/>
+<contactref element="U43" pad="11"/>
+<contactref element="U17" pad="10"/>
+<contactref element="U58" pad="4"/>
+<contactref element="J1" pad="31"/>
+</signal>
+<signal name="G6_5">
+<contactref element="U59" pad="2"/>
+<contactref element="U43" pad="14"/>
+<contactref element="U17" pad="2"/>
+<contactref element="U58" pad="8"/>
+<contactref element="J1" pad="32"/>
+</signal>
+<signal name="G6_6">
+<contactref element="U59" pad="1"/>
+<contactref element="U43" pad="2"/>
+<contactref element="U58" pad="5"/>
+<contactref element="J1" pad="33"/>
+</signal>
+<signal name="G6_7">
+<contactref element="U59" pad="14"/>
+<contactref element="U43" pad="6"/>
+<contactref element="U58" pad="1"/>
+<contactref element="J1" pad="34"/>
+</signal>
+<signal name="G7_0">
+<contactref element="U73" pad="12"/>
+<contactref element="U69" pad="2"/>
+<contactref element="U36" pad="12"/>
+<contactref element="J2" pad="27"/>
+</signal>
+<signal name="G7_1">
+<contactref element="U73" pad="7"/>
+<contactref element="U69" pad="9"/>
+<contactref element="U36" pad="6"/>
+<contactref element="J2" pad="28"/>
+</signal>
+<signal name="G7_2">
+<contactref element="U73" pad="3"/>
+<contactref element="U69" pad="5"/>
+<contactref element="U36" pad="16"/>
+<contactref element="J2" pad="29"/>
+</signal>
+<signal name="G7_3">
+<contactref element="U73" pad="1"/>
+<contactref element="U69" pad="6"/>
+<contactref element="U36" pad="7"/>
+<contactref element="J2" pad="30"/>
+</signal>
+<signal name="G7_4">
+<contactref element="U73" pad="14"/>
+<contactref element="U69" pad="12"/>
+<contactref element="U36" pad="13"/>
+<contactref element="J2" pad="31"/>
+</signal>
+<signal name="G7_5">
+<contactref element="U73" pad="9"/>
+<contactref element="U69" pad="15"/>
+<contactref element="U36" pad="11"/>
+<contactref element="J2" pad="32"/>
+</signal>
+<signal name="G7_6">
+<contactref element="U73" pad="2"/>
+<contactref element="U36" pad="19"/>
+<contactref element="J2" pad="33"/>
+</signal>
+<signal name="G7_7">
+<contactref element="U73" pad="15"/>
+<contactref element="U36" pad="9"/>
+<contactref element="J2" pad="34"/>
+</signal>
+<signal name="G8_0">
+<contactref element="U25" pad="3"/>
+<contactref element="U15" pad="5"/>
+<contactref element="U63" pad="5"/>
+<contactref element="J1" pad="35"/>
+</signal>
+<signal name="G8_1">
+<contactref element="U25" pad="13"/>
+<contactref element="U15" pad="7"/>
+<contactref element="U63" pad="2"/>
+<contactref element="J1" pad="36"/>
+</signal>
+<signal name="G8_2">
+<contactref element="U25" pad="11"/>
+<contactref element="U15" pad="4"/>
+<contactref element="U63" pad="12"/>
+<contactref element="J1" pad="37"/>
+</signal>
+<signal name="G8_3">
+<contactref element="U25" pad="4"/>
+<contactref element="U15" pad="10"/>
+<contactref element="U63" pad="15"/>
+<contactref element="J1" pad="38"/>
+</signal>
+<signal name="G8_4">
+<contactref element="U25" pad="14"/>
+<contactref element="U15" pad="2"/>
+<contactref element="U63" pad="3"/>
+<contactref element="J1" pad="39"/>
+</signal>
+<signal name="G8_5">
+<contactref element="U25" pad="5"/>
+<contactref element="U15" pad="6"/>
+<contactref element="U63" pad="6"/>
+</signal>
+<signal name="G8_6">
+<contactref element="U25" pad="2"/>
+<contactref element="U15" pad="1"/>
+<contactref element="U63" pad="13"/>
+</signal>
+<signal name="G8_7">
+<contactref element="U25" pad="6"/>
+<contactref element="U15" pad="11"/>
+<contactref element="U63" pad="14"/>
+</signal>
+<signal name="G9_0">
+<contactref element="U30" pad="4"/>
+<contactref element="U21" pad="5"/>
+<contactref element="U44" pad="6"/>
+<contactref element="U7" pad="14"/>
+<contactref element="U56" pad="4"/>
+<contactref element="J2" pad="35"/>
+</signal>
+<signal name="G9_1">
+<contactref element="U30" pad="3"/>
+<contactref element="U21" pad="10"/>
+<contactref element="U44" pad="19"/>
+<contactref element="U7" pad="1"/>
+<contactref element="U56" pad="9"/>
+<contactref element="J2" pad="36"/>
+</signal>
+<signal name="G9_2">
+<contactref element="U30" pad="12"/>
+<contactref element="U21" pad="14"/>
+<contactref element="U44" pad="4"/>
+<contactref element="U7" pad="6"/>
+<contactref element="U56" pad="18"/>
+<contactref element="J2" pad="37"/>
+</signal>
+<signal name="G9_3">
+<contactref element="U30" pad="8"/>
+<contactref element="U21" pad="3"/>
+<contactref element="U44" pad="16"/>
+<contactref element="U7" pad="3"/>
+<contactref element="U56" pad="16"/>
+<contactref element="J2" pad="38"/>
+</signal>
+<signal name="G9_4">
+<contactref element="U21" pad="12"/>
+<contactref element="U44" pad="8"/>
+<contactref element="U7" pad="12"/>
+<contactref element="U56" pad="7"/>
+<contactref element="J2" pad="39"/>
+</signal>
+<signal name="G9_5">
+<contactref element="U21" pad="1"/>
+<contactref element="U44" pad="12"/>
+<contactref element="U7" pad="11"/>
+<contactref element="U56" pad="1"/>
+</signal>
+<signal name="G9_6">
+<contactref element="U21" pad="9"/>
+<contactref element="U44" pad="7"/>
+<contactref element="U56" pad="5"/>
+</signal>
+<signal name="G9_7">
+<contactref element="U21" pad="2"/>
+<contactref element="U44" pad="9"/>
+<contactref element="U56" pad="15"/>
+</signal>
+<signal name="GND" class="1">
+<contactref element="U1" pad="8"/>
+<contactref element="C1" pad="2"/>
+<contactref element="U2" pad="7"/>
+<contactref element="C2" pad="2"/>
+<contactref element="U3" pad="8"/>
+<contactref element="C3" pad="2"/>
+<contactref element="U4" pad="10"/>
+<contactref element="C4" pad="2"/>
+<contactref element="U5" pad="8"/>
+<contactref element="C5" pad="2"/>
+<contactref element="U6" pad="7"/>
+<contactref element="C6" pad="2"/>
+<contactref element="U7" pad="8"/>
+<contactref element="C7" pad="2"/>
+<contactref element="U8" pad="10"/>
+<contactref element="C8" pad="2"/>
+<contactref element="U9" pad="8"/>
+<contactref element="C9" pad="2"/>
+<contactref element="U10" pad="7"/>
+<contactref element="C10" pad="2"/>
+<contactref element="U11" pad="8"/>
+<contactref element="C11" pad="2"/>
+<contactref element="U12" pad="10"/>
+<contactref element="C12" pad="2"/>
+<contactref element="U13" pad="8"/>
+<contactref element="C13" pad="2"/>
+<contactref element="U14" pad="7"/>
+<contactref element="C14" pad="2"/>
+<contactref element="U15" pad="8"/>
+<contactref element="C15" pad="2"/>
+<contactref element="U16" pad="10"/>
+<contactref element="C16" pad="2"/>
+<contactref element="U17" pad="8"/>
+<contactref element="C17" pad="2"/>
+<contactref element="U18" pad="7"/>
+<contactref element="C18" pad="2"/>
+<contactref element="U19" pad="8"/>
+<contactref element="C19" pad="2"/>
+<contactref element="U20" pad="10"/>
+<contactref element="C20" pad="2"/>
+<contactref element="U21" pad="8"/>
+<contactref element="C21" pad="2"/>
+<contactref element="U22" pad="7"/>
+<contactref element="C22" pad="2"/>
+<contactref element="U23" pad="8"/>
+<contactref element="C23" pad="2"/>
+<contactref element="U24" pad="10"/>
+<contactref element="C24" pad="2"/>
+<contactref element="U25" pad="8"/>
+<contactref element="C25" pad="2"/>
+<contactref element="U26" pad="7"/>
+<contactref element="C26" pad="2"/>
+<contactref element="U27" pad="8"/>
+<contactref element="C27" pad="2"/>
+<contactref element="U28" pad="10"/>
+<contactref element="C28" pad="2"/>
+<contactref element="U29" pad="8"/>
+<contactref element="C29" pad="2"/>
+<contactref element="U30" pad="7"/>
+<contactref element="C30" pad="2"/>
+<contactref element="U31" pad="8"/>
+<contactref element="C31" pad="2"/>
+<contactref element="U32" pad="10"/>
+<contactref element="C32" pad="2"/>
+<contactref element="U33" pad="8"/>
+<contactref element="C33" pad="2"/>
+<contactref element="U34" pad="7"/>
+<contactref element="C34" pad="2"/>
+<contactref element="U35" pad="8"/>
+<contactref element="C35" pad="2"/>
+<contactref element="U36" pad="10"/>
+<contactref element="C36" pad="2"/>
+<contactref element="U37" pad="8"/>
+<contactref element="C37" pad="2"/>
+<contactref element="U38" pad="7"/>
+<contactref element="C38" pad="2"/>
+<contactref element="U39" pad="8"/>
+<contactref element="C39" pad="2"/>
+<contactref element="U40" pad="10"/>
+<contactref element="C40" pad="2"/>
+<contactref element="U41" pad="8"/>
+<contactref element="C41" pad="2"/>
+<contactref element="U42" pad="7"/>
+<contactref element="C42" pad="2"/>
+<contactref element="U43" pad="8"/>
+<contactref element="C43" pad="2"/>
+<contactref element="U44" pad="10"/>
+<contactref element="C44" pad="2"/>
+<contactref element="U45" pad="8"/>
+<contactref element="C45" pad="2"/>
+<contactref element="U46" pad="7"/>
+<contactref element="C46" pad="2"/>
+<contactref element="U47" pad="8"/>
+<contactref element="C47" pad="2"/>
+<contactref element="U48" pad="10"/>
+<contactref element="C48" pad="2"/>
+<contactref element="U49" pad="8"/>
+<contactref element="C49" pad="2"/>
+<contactref element="U50" pad="7"/>
+<contactref element="C50" pad="2"/>
+<contactref element="U51" pad="8"/>
+<contactref element="C51" pad="2"/>
+<contactref element="U52" pad="10"/>
+<contactref element="C52" pad="2"/>
+<contactref element="U53" pad="8"/>
+<contactref element="C53" pad="2"/>
+<contactref element="U54" pad="7"/>
+<contactref element="C54" pad="2"/>
+<contactref element="U55" pad="8"/>
+<contactref element="C55" pad="2"/>
+<contactref element="U56" pad="10"/>
+<contactref element="C56" pad="2"/>
+<contactref element="U57" pad="8"/>
+<contactref element="C57" pad="2"/>
+<contactref element="U58" pad="7"/>
+<contactref element="C58" pad="2"/>
+<contactref element="U59" pad="8"/>
+<contactref element="C59" pad="2"/>
+<contactref element="U60" pad="10"/>
+<contactref element="C60" pad="2"/>
+<contactref element="U61" pad="8"/>
+<contactref element="C61" pad="2"/>
+<contactref element="U62" pad="7"/>
+<contactref element="C62" pad="2"/>
+<contactref element="U63" pad="8"/>
+<contactref element="C63" pad="2"/>
+<contactref element="U64" pad="10"/>
+<contactref element="C64" pad="2"/>
+<contactref element="U65" pad="8"/>
+<contactref element="C65" pad="2"/>
+<contactref element="U66" pad="7"/>
+<contactref element="C66" pad="2"/>
+<contactref element="U67" pad="8"/>
+<contactref element="C67" pad="2"/>
+<contactref element="U68" pad="10"/>
+<contactref element="C68" pad="2"/>
+<contactref element="U69" pad="8"/>
+<contactref element="C69" pad="2"/>
+<contactref element="U70" pad="7"/>
+<contactref element="C70" pad="2"/>
+<contactref element="U71" pad="8"/>
+<contactref element="C71" pad="2"/>
+<contactref element="U72" pad="10"/>
+<contactref element="C72" pad="2"/>
+<contactref element="U73" pad="8"/>
+<contactref element="C73" pad="2"/>
+<contactref element="U74" pad="7"/>
+<contactref element="C74" pad="2"/>
+<contactref element="U75" pad="8"/>
+<contactref element="C75" pad="2"/>
+<contactref element="U76" pad="10"/>
+<contactref element="C76" pad="2"/>
+<contactref element="U77" pad="8"/>
+<contactref element="C77" pad="2"/>
+<contactref element="J1" pad="1"/>
+<contactref element="J1" pad="40"/>
+<contactref element="J2" pad="1"/>
+<contactref element="J2" pad="40"/>
+</signal>
+<signal name="N001">
+<contactref element="U2" pad="1"/>
+<contactref element="U3" pad="2"/>
+<contactref element="U23" pad="11"/>
+</signal>
+<signal name="N002">
+<contactref element="U2" pad="2"/>
+<contactref element="U4" pad="13"/>
+</signal>
+<signal name="N003">
+<contactref element="U2" pad="3"/>
+<contactref element="U23" pad="10"/>
+</signal>
+<signal name="N004">
+<contactref element="U2" pad="4"/>
+<contactref element="U25" pad="15"/>
+</signal>
+<signal name="N005">
+<contactref element="U2" pad="5"/>
+<contactref element="U15" pad="15"/>
+</signal>
+<signal name="N006">
+<contactref element="U2" pad="6"/>
+<contactref element="U4" pad="9"/>
+</signal>
+<signal name="N007">
+<contactref element="U2" pad="8"/>
+<contactref element="U13" pad="1"/>
+<contactref element="U4" pad="8"/>
+</signal>
+<signal name="N008">
+<contactref element="U2" pad="9"/>
+<contactref element="U15" pad="14"/>
+</signal>
+<signal name="N009">
+<contactref element="U2" pad="10"/>
+<contactref element="U14" pad="5"/>
+</signal>
+<signal name="N010">
+<contactref element="U2" pad="11"/>
+<contactref element="U26" pad="9"/>
+<contactref element="U13" pad="10"/>
+</signal>
+<signal name="N011">
+<contactref element="U2" pad="12"/>
+<contactref element="U24" pad="1"/>
+<contactref element="U25" pad="12"/>
+</signal>
+<signal name="N012">
+<contactref element="U2" pad="13"/>
+<contactref element="U14" pad="9"/>
+<contactref element="U4" pad="2"/>
+</signal>
+<signal name="N013">
+<contactref element="U3" pad="1"/>
+<contactref element="U4" pad="12"/>
+<contactref element="U14" pad="11"/>
+</signal>
+<signal name="N014">
+<contactref element="U3" pad="3"/>
+<contactref element="U15" pad="9"/>
+</signal>
+<signal name="N015">
+<contactref element="U3" pad="4"/>
+<contactref element="U27" pad="4"/>
+<contactref element="U24" pad="12"/>
+</signal>
+<signal name="N016">
+<contactref element="U3" pad="5"/>
+<contactref element="U13" pad="3"/>
+</signal>
+<signal name="N017">
+<contactref element="U3" pad="6"/>
+<contactref element="U14" pad="12"/>
+<contactref element="U23" pad="5"/>
+</signal>
+<signal name="N018">
+<contactref element="U3" pad="7"/>
+<contactref element="U5" pad="1"/>
+<contactref element="U4" pad="16"/>
+</signal>
+<signal name="N019">
+<contactref element="U3" pad="9"/>
+<contactref element="U26" pad="3"/>
+</signal>
+<signal name="N020">
+<contactref element="U3" pad="10"/>
+<contactref element="U13" pad="11"/>
+</signal>
+<signal name="N021">
+<contactref element="U3" pad="11"/>
+<contactref element="U26" pad="10"/>
+<contactref element="U25" pad="1"/>
+</signal>
+<signal name="N022">
+<contactref element="U3" pad="12"/>
+<contactref element="U15" pad="3"/>
+</signal>
+<signal name="N023">
+<contactref element="U3" pad="13"/>
+<contactref element="U26" pad="13"/>
+</signal>
+<signal name="N024">
+<contactref element="U3" pad="14"/>
+<contactref element="U16" pad="7"/>
+</signal>
+<signal name="N025">
+<contactref element="U3" pad="15"/>
+<contactref element="U12" pad="11"/>
+</signal>
+<signal name="N026">
+<contactref element="U4" pad="1"/>
+<contactref element="U24" pad="5"/>
+</signal>
+<signal name="N027">
+<contactref element="U4" pad="3"/>
+<contactref element="U13" pad="12"/>
+</signal>
+<signal name="N028">
+<contactref element="U4" pad="4"/>
+<contactref element="U6" pad="2"/>
+</signal>
+<signal name="N029">
+<contactref element="U4" pad="5"/>
+<contactref element="U27" pad="9"/>
+</signal>
+<signal name="N030">
+<contactref element="U4" pad="6"/>
+<contactref element="U13" pad="7"/>
+</signal>
+<signal name="N031">
+<contactref element="U4" pad="7"/>
+<contactref element="U6" pad="12"/>
+<contactref element="U5" pad="3"/>
+</signal>
+<signal name="N032">
+<contactref element="U4" pad="11"/>
+<contactref element="U25" pad="9"/>
+</signal>
+<signal name="N033">
+<contactref element="U4" pad="14"/>
+<contactref element="U15" pad="13"/>
+</signal>
+<signal name="N034">
+<contactref element="U4" pad="15"/>
+<contactref element="U27" pad="12"/>
+</signal>
+<signal name="N035">
+<contactref element="U4" pad="17"/>
+<contactref element="U15" pad="12"/>
+</signal>
+<signal name="N036">
+<contactref element="U4" pad="18"/>
+<contactref element="U13" pad="9"/>
+<contactref element="U27" pad="5"/>
+</signal>
+<signal name="N037">
+<contactref element="U4" pad="19"/>
+<contactref element="U24" pad="13"/>
+</signal>
+<signal name="N038">
+<contactref element="U5" pad="2"/>
+<contactref element="U18" pad="11"/>
+</signal>
+<signal name="N039">
+<contactref element="U5" pad="4"/>
+<contactref element="U14" pad="4"/>
+</signal>
+<signal name="N040">
+<contactref element="U5" pad="5"/>
+<contactref element="U28" pad="9"/>
+<contactref element="U29" pad="11"/>
+</signal>
+<signal name="N041">
+<contactref element="U5" pad="6"/>
+<contactref element="U27" pad="13"/>
+</signal>
+<signal name="N042">
+<contactref element="U5" pad="7"/>
+<contactref element="U14" pad="6"/>
+<contactref element="U6" pad="3"/>
+</signal>
+<signal name="N043">
+<contactref element="U5" pad="9"/>
+<contactref element="U29" pad="2"/>
+</signal>
+<signal name="N044">
+<contactref element="U5" pad="10"/>
+<contactref element="U6" pad="6"/>
+</signal>
+<signal name="N045">
+<contactref element="U5" pad="11"/>
+<contactref element="U18" pad="5"/>
+</signal>
+<signal name="N046">
+<contactref element="U5" pad="12"/>
+<contactref element="U14" pad="2"/>
+</signal>
+<signal name="N047">
+<contactref element="U5" pad="13"/>
+<contactref element="U25" pad="10"/>
+<contactref element="U27" pad="7"/>
+</signal>
+<signal name="N048">
+<contactref element="U5" pad="14"/>
+<contactref element="U28" pad="13"/>
+<contactref element="U29" pad="3"/>
+</signal>
+<signal name="N049">
+<contactref element="U5" pad="15"/>
+<contactref element="U6" pad="1"/>
+<contactref element="U16" pad="6"/>
+</signal>
+<signal name="N050">
+<contactref element="U6" pad="4"/>
+<contactref element="U19" pad="6"/>
+</signal>
+<signal name="N051">
+<contactref element="U6" pad="5"/>
+<contactref element="U8" pad="9"/>
+<contactref element="U19" pad="13"/>
+</signal>
+<signal name="N052">
+<contactref element="U6" pad="8"/>
+<contactref element="U29" pad="6"/>
+<contactref element="U18" pad="8"/>
+</signal>
+<signal name="N053">
+<contactref element="U6" pad="9"/>
+<contactref element="U8" pad="13"/>
+</signal>
+<signal name="N054">
+<contactref element="U6" pad="10"/>
+<contactref element="U29" pad="7"/>
+<contactref element="U16" pad="14"/>
+</signal>
+<signal name="N055">
+<contactref element="U6" pad="11"/>
+<contactref element="U19" pad="11"/>
+<contactref element="U16" pad="9"/>
+</signal>
+<signal name="N056">
+<contactref element="U6" pad="13"/>
+<contactref element="U29" pad="15"/>
+</signal>
+<signal name="N057">
+<contactref element="U8" pad="1"/>
+<contactref element="U9" pad="1"/>
+</signal>
+<signal name="N058">
+<contactref element="U8" pad="2"/>
+<contactref element="U29" pad="5"/>
+<contactref element="U10" pad="8"/>
+</signal>
+<signal name="N059">
+<contactref element="U8" pad="3"/>
+<contactref element="U10" pad="11"/>
+</signal>
+<signal name="N060">
+<contactref element="U8" pad="4"/>
+<contactref element="U20" pad="13"/>
+</signal>
+<signal name="N061">
+<contactref element="U8" pad="5"/>
+<contactref element="U29" pad="13"/>
+</signal>
+<signal name="N062">
+<contactref element="U8" pad="6"/>
+<contactref element="U10" pad="12"/>
+<contactref element="U29" pad="9"/>
+</signal>
+<signal name="N063">
+<contactref element="U8" pad="7"/>
+<contactref element="U29" pad="12"/>
+</signal>
+<signal name="N064">
+<contactref element="U8" pad="8"/>
+<contactref element="U18" pad="1"/>
+</signal>
+<signal name="N065">
+<contactref element="U8" pad="11"/>
+<contactref element="U10" pad="10"/>
+</signal>
+<signal name="N066">
+<contactref element="U8" pad="12"/>
+<contactref element="U31" pad="14"/>
+</signal>
+<signal name="N067">
+<contactref element="U8" pad="14"/>
+<contactref element="U31" pad="15"/>
+<contactref element="U18" pad="12"/>
+</signal>
+<signal name="N068">
+<contactref element="U8" pad="15"/>
+<contactref element="U10" pad="4"/>
+</signal>
+<signal name="N069">
+<contactref element="U8" pad="16"/>
+<contactref element="U18" pad="2"/>
+</signal>
+<signal name="N070">
+<contactref element="U8" pad="17"/>
+<contactref element="U10" pad="1"/>
+</signal>
+<signal name="N071">
+<contactref element="U8" pad="18"/>
+<contactref element="U31" pad="9"/>
+</signal>
+<signal name="N072">
+<contactref element="U8" pad="19"/>
+<contactref element="U19" pad="3"/>
+<contactref element="U20" pad="11"/>
+</signal>
+<signal name="N073">
+<contactref element="U9" pad="2"/>
+<contactref element="U29" pad="4"/>
+</signal>
+<signal name="N074">
+<contactref element="U9" pad="3"/>
+<contactref element="U18" pad="6"/>
+</signal>
+<signal name="N075">
+<contactref element="U9" pad="4"/>
+<contactref element="U10" pad="9"/>
+<contactref element="U32" pad="15"/>
+</signal>
+<signal name="N076">
+<contactref element="U9" pad="5"/>
+<contactref element="U18" pad="4"/>
+</signal>
+<signal name="N077">
+<contactref element="U9" pad="6"/>
+<contactref element="U32" pad="17"/>
+</signal>
+<signal name="N078">
+<contactref element="U9" pad="7"/>
+<contactref element="U20" pad="12"/>
+</signal>
+<signal name="N079">
+<contactref element="U9" pad="9"/>
+<contactref element="U29" pad="1"/>
+</signal>
+<signal name="N080">
+<contactref element="U9" pad="10"/>
+<contactref element="U10" pad="6"/>
+</signal>
+<signal name="N081">
+<contactref element="U9" pad="11"/>
+<contactref element="U31" pad="12"/>
+</signal>
+<signal name="N082">
+<contactref element="U9" pad="12"/>
+<contactref element="U31" pad="6"/>
+</signal>
+<signal name="N083">
+<contactref element="U9" pad="13"/>
+<contactref element="U32" pad="1"/>
+</signal>
+<signal name="N084">
+<contactref element="U9" pad="14"/>
+<contactref element="U31" pad="4"/>
+</signal>
+<signal name="N085">
+<contactref element="U9" pad="15"/>
+<contactref element="U33" pad="2"/>
+</signal>
+<signal name="N086">
+<contactref element="U10" pad="2"/>
+<contactref element="U20" pad="1"/>
+<contactref element="U32" pad="2"/>
+</signal>
+<signal name="N087">
+<contactref element="U10" pad="3"/>
+<contactref element="U19" pad="5"/>
+</signal>
+<signal name="N088">
+<contactref element="U10" pad="5"/>
+<contactref element="U19" pad="15"/>
+</signal>
+<signal name="N089">
+<contactref element="U10" pad="13"/>
+<contactref element="U11" pad="4"/>
+</signal>
+<signal name="N090">
+<contactref element="U11" pad="1"/>
+<contactref element="U20" pad="5"/>
+<contactref element="U32" pad="5"/>
+</signal>
+<signal name="N091">
+<contactref element="U11" pad="2"/>
+<contactref element="U33" pad="5"/>
+<contactref element="U20" pad="19"/>
+</signal>
+<signal name="N092">
+<contactref element="U11" pad="3"/>
+<contactref element="U33" pad="1"/>
+<contactref element="U22" pad="13"/>
+</signal>
+<signal name="N093">
+<contactref element="U11" pad="5"/>
+<contactref element="U32" pad="3"/>
+</signal>
+<signal name="N094">
+<contactref element="U11" pad="6"/>
+<contactref element="U20" pad="6"/>
+<contactref element="U32" pad="13"/>
+</signal>
+<signal name="N095">
+<contactref element="U11" pad="7"/>
+<contactref element="U33" pad="7"/>
+</signal>
+<signal name="N096">
+<contactref element="U11" pad="9"/>
+<contactref element="U32" pad="12"/>
+</signal>
+<signal name="N097">
+<contactref element="U11" pad="10"/>
+<contactref element="U20" pad="9"/>
+</signal>
+<signal name="N098">
+<contactref element="U11" pad="11"/>
+<contactref element="U32" pad="7"/>
+<contactref element="U33" pad="15"/>
+</signal>
+<signal name="N099">
+<contactref element="U11" pad="12"/>
+<contactref element="U32" pad="8"/>
+<contactref element="U20" pad="16"/>
+</signal>
+<signal name="N100">
+<contactref element="U11" pad="13"/>
+<contactref element="U22" pad="8"/>
+</signal>
+<signal name="N101">
+<contactref element="U11" pad="14"/>
+<contactref element="U22" pad="10"/>
+<contactref element="U33" pad="13"/>
+</signal>
+<signal name="N102">
+<contactref element="U11" pad="15"/>
+<contactref element="U20" pad="8"/>
+<contactref element="U22" pad="4"/>
+</signal>
+<signal name="N103">
+<contactref element="U12" pad="1"/>
+<contactref element="U35" pad="13"/>
+</signal>
+<signal name="N104">
+<contactref element="U12" pad="2"/>
+<contactref element="U14" pad="13"/>
+</signal>
+<signal name="N105">
+<contactref element="U12" pad="3"/>
+<contactref element="U23" pad="2"/>
+</signal>
+<signal name="N106">
+<contactref element="U12" pad="4"/>
+<contactref element="U24" pad="8"/>
+</signal>
+<signal name="N107">
+<contactref element="U12" pad="5"/>
+<contactref element="U14" pad="8"/>
+</signal>
+<signal name="N108">
+<contactref element="U12" pad="6"/>
+<contactref element="U36" pad="3"/>
+</signal>
+<signal name="N109">
+<contactref element="U12" pad="7"/>
+<contactref element="U14" pad="10"/>
+</signal>
+<signal name="N110">
+<contactref element="U12" pad="8"/>
+<contactref element="U24" pad="7"/>
+</signal>
+<signal name="N111">
+<contactref element="U12" pad="9"/>
+<contactref element="U36" pad="14"/>
+<contactref element="U24" pad="19"/>
+</signal>
+<signal name="N112">
+<contactref element="U12" pad="12"/>
+<contactref element="U14" pad="1"/>
+<contactref element="U23" pad="1"/>
+</signal>
+<signal name="N113">
+<contactref element="U12" pad="13"/>
+<contactref element="U24" pad="18"/>
+<contactref element="U25" pad="7"/>
+</signal>
+<signal name="N114">
+<contactref element="U12" pad="14"/>
+<contactref element="U14" pad="3"/>
+</signal>
+<signal name="N115">
+<contactref element="U12" pad="15"/>
+<contactref element="U35" pad="15"/>
+<contactref element="U24" pad="14"/>
+</signal>
+<signal name="N116">
+<contactref element="U12" pad="16"/>
+<contactref element="U24" pad="6"/>
+<contactref element="U36" pad="2"/>
+</signal>
+<signal name="N117">
+<contactref element="U12" pad="17"/>
+<contactref element="U23" pad="6"/>
+</signal>
+<signal name="N118">
+<contactref element="U12" pad="18"/>
+<contactref element="U24" pad="9"/>
+</signal>
+<signal name="N119">
+<contactref element="U12" pad="19"/>
+<contactref element="U36" pad="5"/>
+<contactref element="U13" pad="2"/>
+</signal>
+<signal name="N120">
+<contactref element="U13" pad="4"/>
+<contactref element="U24" pad="16"/>
+</signal>
+<signal name="N121">
+<contactref element="U13" pad="5"/>
+<contactref element="U24" pad="17"/>
+</signal>
+<signal name="N122">
+<contactref element="U13" pad="6"/>
+<contactref element="U37" pad="4"/>
+</signal>
+<signal name="N123">
+<contactref element="U13" pad="13"/>
+<contactref element="U36" pad="8"/>
+<contactref element="U35" pad="10"/>
+</signal>
+<signal name="N124">
+<contactref element="U13" pad="14"/>
+<contactref element="U35" pad="14"/>
+</signal>
+<signal name="N125">
+<contactref element="U13" pad="15"/>
+<contactref element="U37" pad="13"/>
+<contactref element="U36" pad="17"/>
+</signal>
+<signal name="N126">
+<contactref element="U16" pad="1"/>
+<contactref element="U36" pad="4"/>
+</signal>
+<signal name="N127">
+<contactref element="U16" pad="3"/>
+<contactref element="U29" pad="14"/>
+<contactref element="U37" pad="15"/>
+</signal>
+<signal name="N128">
+<contactref element="U16" pad="4"/>
+<contactref element="U37" pad="10"/>
+</signal>
+<signal name="N129">
+<contactref element="U16" pad="8"/>
+<contactref element="U29" pad="10"/>
+</signal>
+<signal name="N130">
+<contactref element="U16" pad="12"/>
+<contactref element="U40" pad="18"/>
+<contactref element="U39" pad="11"/>
+</signal>
+<signal name="N131">
+<contactref element="U16" pad="19"/>
+<contactref element="U40" pad="14"/>
+</signal>
+<signal name="N132">
+<contactref element="U18" pad="3"/>
+<contactref element="U41" pad="5"/>
+<contactref element="U20" pad="2"/>
+</signal>
+<signal name="N133">
+<contactref element="U18" pad="9"/>
+<contactref element="U41" pad="1"/>
+<contactref element="U39" pad="6"/>
+</signal>
+<signal name="N134">
+<contactref element="U18" pad="10"/>
+<contactref element="U20" pad="14"/>
+</signal>
+<signal name="N135">
+<contactref element="U18" pad="13"/>
+<contactref element="U40" pad="2"/>
+</signal>
+<signal name="N136">
+<contactref element="U20" pad="3"/>
+<contactref element="U40" pad="17"/>
+<contactref element="U44" pad="1"/>
+</signal>
+<signal name="N137">
+<contactref element="U20" pad="4"/>
+<contactref element="U42" pad="1"/>
+<contactref element="U43" pad="1"/>
+</signal>
+<signal name="N138">
+<contactref element="U20" pad="7"/>
+<contactref element="U43" pad="4"/>
+</signal>
+<signal name="N139">
+<contactref element="U20" pad="15"/>
+<contactref element="U40" pad="7"/>
+</signal>
+<signal name="N140">
+<contactref element="U20" pad="17"/>
+<contactref element="U41" pad="3"/>
+</signal>
+<signal name="N141">
+<contactref element="U20" pad="18"/>
+<contactref element="U40" pad="4"/>
+</signal>
+<signal name="N142">
+<contactref element="U22" pad="1"/>
+<contactref element="U42" pad="12"/>
+</signal>
+<signal name="N143">
+<contactref element="U22" pad="2"/>
+<contactref element="U42" pad="11"/>
+</signal>
+<signal name="N144">
+<contactref element="U22" pad="3"/>
+<contactref element="U42" pad="10"/>
+</signal>
+<signal name="N145">
+<contactref element="U22" pad="5"/>
+<contactref element="U43" pad="10"/>
+</signal>
+<signal name="N146">
+<contactref element="U22" pad="6"/>
+<contactref element="U43" pad="9"/>
+</signal>
+<signal name="N147">
+<contactref element="U22" pad="9"/>
+<contactref element="U43" pad="3"/>
+</signal>
+<signal name="N148">
+<contactref element="U22" pad="11"/>
+<contactref element="U43" pad="12"/>
+<contactref element="U42" pad="2"/>
+</signal>
+<signal name="N149">
+<contactref element="U22" pad="12"/>
+<contactref element="U44" pad="11"/>
+</signal>
+<signal name="N150">
+<contactref element="U24" pad="2"/>
+<contactref element="U37" pad="3"/>
+</signal>
+<signal name="N151">
+<contactref element="U24" pad="3"/>
+<contactref element="U47" pad="9"/>
+<contactref element="U45" pad="12"/>
+</signal>
+<signal name="N152">
+<contactref element="U24" pad="4"/>
+<contactref element="U48" pad="12"/>
+</signal>
+<signal name="N153">
+<contactref element="U24" pad="11"/>
+<contactref element="U45" pad="9"/>
+<contactref element="U35" pad="1"/>
+</signal>
+<signal name="N154">
+<contactref element="U24" pad="15"/>
+<contactref element="U46" pad="11"/>
+</signal>
+<signal name="N155">
+<contactref element="U35" pad="2"/>
+<contactref element="U48" pad="2"/>
+</signal>
+<signal name="N156">
+<contactref element="U35" pad="3"/>
+<contactref element="U56" pad="12"/>
+</signal>
+<signal name="N157">
+<contactref element="U35" pad="4"/>
+<contactref element="U36" pad="15"/>
+<contactref element="U45" pad="6"/>
+</signal>
+<signal name="N158">
+<contactref element="U35" pad="5"/>
+<contactref element="U59" pad="9"/>
+</signal>
+<signal name="N159">
+<contactref element="U35" pad="6"/>
+<contactref element="U47" pad="10"/>
+<contactref element="U48" pad="13"/>
+</signal>
+<signal name="N160">
+<contactref element="U35" pad="7"/>
+<contactref element="U59" pad="5"/>
+</signal>
+<signal name="N161">
+<contactref element="U35" pad="9"/>
+<contactref element="U47" pad="1"/>
+<contactref element="U58" pad="2"/>
+</signal>
+<signal name="N162">
+<contactref element="U35" pad="11"/>
+<contactref element="U57" pad="14"/>
+<contactref element="U37" pad="2"/>
+</signal>
+<signal name="N163">
+<contactref element="U35" pad="12"/>
+<contactref element="U46" pad="6"/>
+<contactref element="U37" pad="12"/>
+</signal>
+<signal name="N164">
+<contactref element="U36" pad="1"/>
+<contactref element="U47" pad="2"/>
+</signal>
+<signal name="N165">
+<contactref element="U36" pad="18"/>
+<contactref element="U46" pad="12"/>
+</signal>
+<signal name="N166">
+<contactref element="U37" pad="1"/>
+<contactref element="U59" pad="13"/>
+</signal>
+<signal name="N167">
+<contactref element="U37" pad="5"/>
+<contactref element="U61" pad="1"/>
+</signal>
+<signal name="N168">
+<contactref element="U37" pad="6"/>
+<contactref element="U50" pad="5"/>
+</signal>
+<signal name="N169">
+<contactref element="U37" pad="7"/>
+<contactref element="U49" pad="9"/>
+</signal>
+<signal name="N170">
+<contactref element="U37" pad="9"/>
+<contactref element="U47" pad="12"/>
+<contactref element="U61" pad="13"/>
+</signal>
+<signal name="N171">
+<contactref element="U37" pad="11"/>
+<contactref element="U47" pad="15"/>
+</signal>
+<signal name="N172">
+<contactref element="U37" pad="14"/>
+<contactref element="U57" pad="9"/>
+</signal>
+<signal name="N173">
+<contactref element="U39" pad="1"/>
+<contactref element="U40" pad="11"/>
+</signal>
+<signal name="N174">
+<contactref element="U39" pad="2"/>
+<contactref element="U62" pad="6"/>
+</signal>
+<signal name="N175">
+<contactref element="U39" pad="3"/>
+<contactref element="U50" pad="10"/>
+<contactref element="U49" pad="3"/>
+</signal>
+<signal name="N176">
+<contactref element="U39" pad="4"/>
+<contactref element="U49" pad="13"/>
+</signal>
+<signal name="N177">
+<contactref element="U39" pad="5"/>
+<contactref element="U41" pad="15"/>
+</signal>
+<signal name="N178">
+<contactref element="U39" pad="7"/>
+<contactref element="U60" pad="6"/>
+</signal>
+<signal name="N179">
+<contactref element="U39" pad="9"/>
+<contactref element="U62" pad="12"/>
+</signal>
+<signal name="N180">
+<contactref element="U39" pad="10"/>
+<contactref element="U49" pad="7"/>
+<contactref element="U51" pad="12"/>
+</signal>
+<signal name="N181">
+<contactref element="U39" pad="12"/>
+<contactref element="U48" pad="7"/>
+</signal>
+<signal name="N182">
+<contactref element="U39" pad="13"/>
+<contactref element="U49" pad="14"/>
+</signal>
+<signal name="N183">
+<contactref element="U39" pad="14"/>
+<contactref element="U59" pad="10"/>
+<contactref element="U50" pad="1"/>
+</signal>
+<signal name="N184">
+<contactref element="U39" pad="15"/>
+<contactref element="U49" pad="1"/>
+</signal>
+<signal name="N185">
+<contactref element="U40" pad="5"/>
+<contactref element="U41" pad="6"/>
+<contactref element="U51" pad="13"/>
+</signal>
+<signal name="N186">
+<contactref element="U40" pad="12"/>
+<contactref element="U51" pad="3"/>
+<contactref element="U42" pad="4"/>
+</signal>
+<signal name="N187">
+<contactref element="U40" pad="13"/>
+<contactref element="U51" pad="6"/>
+</signal>
+<signal name="N188">
+<contactref element="U41" pad="4"/>
+<contactref element="U42" pad="3"/>
+</signal>
+<signal name="N189">
+<contactref element="U42" pad="5"/>
+<contactref element="U54" pad="4"/>
+</signal>
+<signal name="N190">
+<contactref element="U42" pad="6"/>
+<contactref element="U52" pad="12"/>
+</signal>
+<signal name="N191">
+<contactref element="U42" pad="8"/>
+<contactref element="U52" pad="19"/>
+</signal>
+<signal name="N192">
+<contactref element="U42" pad="9"/>
+<contactref element="U65" pad="10"/>
+</signal>
+<signal name="N193">
+<contactref element="U42" pad="13"/>
+<contactref element="U66" pad="6"/>
+</signal>
+<signal name="N194">
+<contactref element="U45" pad="3"/>
+<contactref element="U58" pad="11"/>
+</signal>
+<signal name="N195">
+<contactref element="U45" pad="4"/>
+<contactref element="U46" pad="3"/>
+<contactref element="U58" pad="12"/>
+</signal>
+<signal name="N196">
+<contactref element="U45" pad="11"/>
+<contactref element="U67" pad="9"/>
+</signal>
+<signal name="N197">
+<contactref element="U46" pad="1"/>
+<contactref element="U56" pad="13"/>
+</signal>
+<signal name="N198">
+<contactref element="U46" pad="2"/>
+<contactref element="U59" pad="12"/>
+</signal>
+<signal name="N199">
+<contactref element="U46" pad="4"/>
+<contactref element="U48" pad="3"/>
+<contactref element="U67" pad="13"/>
+</signal>
+<signal name="N200">
+<contactref element="U46" pad="5"/>
+<contactref element="U48" pad="17"/>
+</signal>
+<signal name="N201">
+<contactref element="U46" pad="8"/>
+<contactref element="U67" pad="14"/>
+<contactref element="U70" pad="8"/>
+</signal>
+<signal name="N202">
+<contactref element="U46" pad="9"/>
+<contactref element="U70" pad="9"/>
+<contactref element="U48" pad="11"/>
+</signal>
+<signal name="N203">
+<contactref element="U46" pad="10"/>
+<contactref element="U58" pad="9"/>
+<contactref element="U48" pad="1"/>
+</signal>
+<signal name="N204">
+<contactref element="U46" pad="13"/>
+<contactref element="U70" pad="5"/>
+</signal>
+<signal name="N205">
+<contactref element="U48" pad="5"/>
+<contactref element="U60" pad="5"/>
+</signal>
+<signal name="N206">
+<contactref element="U48" pad="6"/>
+<contactref element="U70" pad="10"/>
+</signal>
+<signal name="N207">
+<contactref element="U50" pad="11"/>
+<contactref element="U62" pad="4"/>
+<contactref element="U59" pad="4"/>
+</signal>
+<signal name="N208">
+<contactref element="U51" pad="5"/>
+<contactref element="U74" pad="12"/>
+<contactref element="U60" pad="18"/>
+</signal>
+<signal name="N209">
+<contactref element="U51" pad="15"/>
+<contactref element="U75" pad="11"/>
+<contactref element="U73" pad="6"/>
+</signal>
+<signal name="N210">
+<contactref element="U54" pad="5"/>
+<contactref element="U74" pad="9"/>
+<contactref element="U77" pad="6"/>
+</signal>
+<signal name="N211">
+<contactref element="U54" pad="8"/>
+<contactref element="U77" pad="11"/>
+<contactref element="U74" pad="10"/>
+</signal>
+<signal name="N212">
+<contactref element="U54" pad="13"/>
+<contactref element="U64" pad="4"/>
+</signal>
+<signal name="N213">
+<contactref element="U56" pad="2"/>
+<contactref element="U68" pad="16"/>
+</signal>
+<signal name="N214">
+<contactref element="U56" pad="3"/>
+<contactref element="U68" pad="19"/>
+</signal>
+<signal name="N215">
+<contactref element="U56" pad="6"/>
+<contactref element="U57" pad="13"/>
+<contactref element="U67" pad="5"/>
+</signal>
+<signal name="N216">
+<contactref element="U56" pad="8"/>
+<contactref element="U67" pad="10"/>
+</signal>
+<signal name="N217">
+<contactref element="U56" pad="11"/>
+<contactref element="U67" pad="1"/>
+</signal>
+<signal name="N218">
+<contactref element="U56" pad="14"/>
+<contactref element="U57" pad="11"/>
+</signal>
+<signal name="N219">
+<contactref element="U56" pad="17"/>
+<contactref element="U67" pad="4"/>
+<contactref element="U57" pad="3"/>
+</signal>
+<signal name="N220">
+<contactref element="U56" pad="19"/>
+<contactref element="U67" pad="11"/>
+<contactref element="U57" pad="12"/>
+</signal>
+<signal name="N221">
+<contactref element="U57" pad="1"/>
+<contactref element="U67" pad="6"/>
+</signal>
+<signal name="N222">
+<contactref element="U57" pad="2"/>
+<contactref element="U67" pad="3"/>
+</signal>
+<signal name="N223">
+<contactref element="U57" pad="4"/>
+<contactref element="U67" pad="12"/>
+</signal>
+<signal name="N224">
+<contactref element="U57" pad="5"/>
+<contactref element="U67" pad="15"/>
+</signal>
+<signal name="N225">
+<contactref element="U57" pad="6"/>
+<contactref element="U67" pad="7"/>
+</signal>
+<signal name="N226">
+<contactref element="U57" pad="7"/>
+<contactref element="U67" pad="2"/>
+</signal>
+<signal name="N227">
+<contactref element="U60" pad="1"/>
+<contactref element="U62" pad="8"/>
+</signal>
+<signal name="N228">
+<contactref element="U60" pad="2"/>
+<contactref element="U73" pad="11"/>
+</signal>
+<signal name="N229">
+<contactref element="U60" pad="3"/>
+<contactref element="U61" pad="7"/>
+</signal>
+<signal name="N230">
+<contactref element="U60" pad="4"/>
+<contactref element="U72" pad="4"/>
+</signal>
+<signal name="N231">
+<contactref element="U60" pad="7"/>
+<contactref element="U73" pad="4"/>
+<contactref element="U71" pad="3"/>
+</signal>
+<signal name="N232">
+<contactref element="U60" pad="8"/>
+<contactref element="U73" pad="13"/>
+</signal>
+<signal name="N233">
+<contactref element="U60" pad="9"/>
+<contactref element="U62" pad="5"/>
+<contactref element="U71" pad="4"/>
+</signal>
+<signal name="N234">
+<contactref element="U60" pad="11"/>
+<contactref element="U73" pad="5"/>
+</signal>
+<signal name="N235">
+<contactref element="U60" pad="12"/>
+<contactref element="U61" pad="14"/>
+</signal>
+<signal name="N236">
+<contactref element="U60" pad="13"/>
+<contactref element="U71" pad="14"/>
+</signal>
+<signal name="N237">
+<contactref element="U60" pad="14"/>
+<contactref element="U72" pad="1"/>
+<contactref element="U73" pad="10"/>
+</signal>
+<signal name="N238">
+<contactref element="U60" pad="15"/>
+<contactref element="U71" pad="6"/>
+</signal>
+<signal name="N239">
+<contactref element="U60" pad="16"/>
+<contactref element="U71" pad="2"/>
+</signal>
+<signal name="N240">
+<contactref element="U60" pad="17"/>
+<contactref element="U61" pad="3"/>
+<contactref element="U71" pad="7"/>
+</signal>
+<signal name="N241">
+<contactref element="U60" pad="19"/>
+<contactref element="U62" pad="3"/>
+<contactref element="U71" pad="10"/>
+</signal>
+<signal name="N242">
+<contactref element="U61" pad="2"/>
+<contactref element="U74" pad="11"/>
+</signal>
+<signal name="N243">
+<contactref element="U61" pad="4"/>
+<contactref element="U71" pad="5"/>
+</signal>
+<signal name="N244">
+<contactref element="U61" pad="5"/>
+<contactref element="U72" pad="14"/>
+</signal>
+<signal name="N245">
+<contactref element="U61" pad="6"/>
+<contactref element="U62" pad="2"/>
+<contactref element="U63" pad="10"/>
+</signal>
+<signal name="N246">
+<contactref element="U61" pad="9"/>
+<contactref element="U62" pad="11"/>
+</signal>
+<signal name="N247">
+<contactref element="U61" pad="10"/>
+<contactref element="U74" pad="8"/>
+</signal>
+<signal name="N248">
+<contactref element="U61" pad="11"/>
+<contactref element="U74" pad="2"/>
+<contactref element="U63" pad="11"/>
+</signal>
+<signal name="N249">
+<contactref element="U61" pad="12"/>
+<contactref element="U71" pad="1"/>
+</signal>
+<signal name="N250">
+<contactref element="U61" pad="15"/>
+<contactref element="U62" pad="10"/>
+</signal>
+<signal name="N251">
+<contactref element="U62" pad="1"/>
+<contactref element="U64" pad="6"/>
+</signal>
+<signal name="N252">
+<contactref element="U62" pad="9"/>
+<contactref element="U63" pad="9"/>
+<contactref element="U75" pad="3"/>
+</signal>
+<signal name="N253">
+<contactref element="U62" pad="13"/>
+<contactref element="U71" pad="11"/>
+<contactref element="U72" pad="18"/>
+</signal>
+<signal name="N254">
+<contactref element="U63" pad="1"/>
+<contactref element="U76" pad="15"/>
+<contactref element="U72" pad="15"/>
+</signal>
+<signal name="N255">
+<contactref element="U63" pad="4"/>
+<contactref element="U72" pad="13"/>
+<contactref element="U65" pad="7"/>
+</signal>
+<signal name="N256">
+<contactref element="U63" pad="7"/>
+<contactref element="U65" pad="15"/>
+<contactref element="U76" pad="17"/>
+</signal>
+<signal name="N257">
+<contactref element="U64" pad="1"/>
+<contactref element="U74" pad="4"/>
+</signal>
+<signal name="N258">
+<contactref element="U64" pad="2"/>
+<contactref element="U75" pad="2"/>
+<contactref element="U74" pad="13"/>
+</signal>
+<signal name="N259">
+<contactref element="U64" pad="5"/>
+<contactref element="U65" pad="11"/>
+<contactref element="U66" pad="11"/>
+</signal>
+<signal name="N260">
+<contactref element="U64" pad="8"/>
+<contactref element="U76" pad="18"/>
+<contactref element="U65" pad="14"/>
+</signal>
+<signal name="N261">
+<contactref element="U64" pad="11"/>
+<contactref element="U65" pad="1"/>
+<contactref element="U66" pad="10"/>
+</signal>
+<signal name="N262">
+<contactref element="U64" pad="14"/>
+<contactref element="U76" pad="1"/>
+<contactref element="U77" pad="7"/>
+</signal>
+<signal name="N263">
+<contactref element="U64" pad="16"/>
+<contactref element="U66" pad="4"/>
+</signal>
+<signal name="N264">
+<contactref element="U64" pad="17"/>
+<contactref element="U76" pad="4"/>
+<contactref element="U74" pad="3"/>
+</signal>
+<signal name="N265">
+<contactref element="U66" pad="1"/>
+<contactref element="U76" pad="14"/>
+</signal>
+<signal name="N266">
+<contactref element="U66" pad="2"/>
+<contactref element="U77" pad="15"/>
+<contactref element="U76" pad="3"/>
+</signal>
+<signal name="N267">
+<contactref element="U66" pad="3"/>
+<contactref element="U77" pad="5"/>
+<contactref element="U76" pad="7"/>
+</signal>
+<signal name="N268">
+<contactref element="U66" pad="5"/>
+<contactref element="U77" pad="12"/>
+</signal>
+<signal name="N269">
+<contactref element="U66" pad="8"/>
+<contactref element="U75" pad="6"/>
+<contactref element="U76" pad="16"/>
+</signal>
+<signal name="N270">
+<contactref element="U66" pad="9"/>
+<contactref element="U75" pad="15"/>
+</signal>
+<signal name="N271">
+<contactref element="U66" pad="12"/>
+<contactref element="U75" pad="5"/>
+</signal>
+<signal name="N272">
+<contactref element="U66" pad="13"/>
+<contactref element="U76" pad="13"/>
+</signal>
+<signal name="N273">
+<contactref element="U71" pad="9"/>
+<contactref element="U72" pad="6"/>
+</signal>
+<signal name="N274">
+<contactref element="U71" pad="12"/>
+<contactref element="U72" pad="17"/>
+</signal>
+<signal name="N275">
+<contactref element="U71" pad="13"/>
+<contactref element="U72" pad="9"/>
+</signal>
+<signal name="N276">
+<contactref element="U71" pad="15"/>
+<contactref element="U72" pad="3"/>
+</signal>
+<signal name="N277">
+<contactref element="U74" pad="1"/>
+<contactref element="U76" pad="19"/>
+</signal>
+<signal name="N278">
+<contactref element="U74" pad="5"/>
+<contactref element="U76" pad="12"/>
+</signal>
+<signal name="N279">
+<contactref element="U74" pad="6"/>
+<contactref element="U76" pad="6"/>
+</signal>
+</signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
+</board>
+</drawing>
+</eagle>

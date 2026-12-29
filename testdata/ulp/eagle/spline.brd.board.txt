@@ -1,0 +1,70 @@
+area -320000 -97536 9697536 16320000
+grid 1 50.000000 0 1
+headline ''
+layer 1 'Top' c4 f1 v1 u0
+layer 2 'Route2' c16 f1 v0 u0
+layer 3 'Route3' c17 f1 v0 u0
+layer 4 'Route4' c18 f1 v0 u0
+layer 5 'Route5' c19 f1 v0 u0
+layer 6 'Route6' c25 f1 v0 u0
+layer 7 'Route7' c26 f1 v0 u0
+layer 8 'Route8' c27 f1 v0 u0
+layer 9 'Route9' c28 f1 v0 u0
+layer 10 'Route10' c29 f1 v0 u0
+layer 11 'Route11' c30 f1 v0 u0
+layer 12 'Route12' c20 f1 v0 u0
+layer 13 'Route13' c21 f1 v0 u0
+layer 14 'Route14' c22 f1 v0 u0
+layer 15 'Route15' c23 f1 v0 u0
+layer 16 'Bottom' c1 f1 v1 u0
+layer 17 'Pads' c2 f1 v1 u0
+layer 18 'Vias' c2 f1 v1 u0
+layer 19 'Unrouted' c6 f1 v1 u0
+layer 20 'Dimension' c24 f1 v1 u1
+layer 21 'tPlace' c7 f1 v1 u0
+layer 22 'bPlace' c7 f1 v1 u0
+layer 23 'tOrigins' c15 f1 v1 u0
+layer 24 'bOrigins' c15 f1 v1 u0
+layer 25 'tNames' c7 f1 v1 u0
+layer 26 'bNames' c7 f1 v1 u0
+layer 27 'tValues' c7 f1 v1 u0
+layer 28 'bValues' c7 f1 v1 u0
+layer 29 'tStop' c7 f3 v0 u0
+layer 30 'bStop' c7 f6 v0 u0
+layer 31 'tCream' c7 f4 v0 u0
+layer 32 'bCream' c7 f5 v0 u0
+layer 33 'tFinish' c6 f3 v0 u0
+layer 34 'bFinish' c6 f6 v0 u0
+layer 35 'tGlue' c7 f4 v0 u0
+layer 36 'bGlue' c7 f5 v0 u0
+layer 37 'tTest' c7 f1 v0 u0
+layer 38 'bTest' c7 f1 v0 u0
+layer 39 'tKeepout' c4 f11 v1 u0
+layer 40 'bKeepout' c1 f11 v1 u0
+layer 41 'tRestrict' c4 f10 v1 u0
+layer 42 'bRestrict' c1 f10 v1 u0
+layer 43 'vRestrict' c2 f10 v1 u0
+layer 44 'Drills' c7 f1 v0 u0
+layer 45 'Holes' c7 f1 v0 u0
+layer 46 'Milling' c3 f1 v0 u0
+layer 47 'Measures' c7 f1 v0 u0
+layer 48 'Document' c7 f1 v1 u0
+layer 49 'Reference' c7 f1 v1 u0
+layer 51 'tDocu' c7 f1 v1 u0
+layer 52 'bDocu' c7 f1 v1 u0
+class 0 'default' w0 d0
+class 1 '' w0 d0
+class 2 '' w0 d0
+class 3 '' w0 d0
+class 4 '' w0 d0
+class 5 '' w0 d0
+class 6 '' w0 d0
+class 7 '' w0 d0
+class 8 '' w0 d0
+class 9 '' w0 d0
+class 10 '' w0 d0
+class 11 '' w0 d0
+class 12 '' w0 d0
+class 13 '' w0 d0
+class 14 '' w0 d0
+class 15 '' w0 d0

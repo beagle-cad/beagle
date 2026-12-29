@@ -1,0 +1,16 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+EDIT AMP.mod;
+ADD R@beagle-test (20.32 20.32);
+NET 'IN' (15.24 20.32) (5.08 20.32);
+NET 'OUT' (25.4 20.32) (35.56 20.32);
+ADD R@beagle-test (20.32 40.64);
+NET (15.24 40.64) (5.08 40.64);
+PORT 'AMP' 'IN' IN;
+PORT 'AMP' 'OUT' OUT;
+EDIT .s1;
+MODULE AMP (50.8 50.8);
+MODULE AMP (50.8 101.6);
+ADD R@beagle-test (12.7 55.88);

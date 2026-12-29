@@ -1,0 +1,13 @@
+# base: beagle-test.lbr
+EDIT DIP2.pac;
+GRID MM;
+SMD 1 0.5 R90 (5 0);
+SMD 1 0.5 R30 (8 0);
+MIRROR (5 0);
+MIRROR (8 0);
+MIRROR (1.27 0);
+CHANGE SHAPE OFFSET (-1.27 0);
+MIRROR (-1.27 0);
+LAYER 21;
+TEXT 'T' R45 (0 5);
+MIRROR (0 5);

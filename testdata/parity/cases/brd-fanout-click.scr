@@ -1,0 +1,2 @@
+# base: pair.brd
+GRID MM; FANOUT (50 20);

@@ -1,0 +1,13 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD R@beagle-test (25.4 25.4);
+ADD R@beagle-test (50.8 25.4);
+CLASS 1 'power' 0.4 0.6;
+NET (30.48 25.4) (45.72 25.4);
+CLASS 0;
+NET (20.32 25.4) (10.16 25.4);
+CLASS 2 'sig' 0.2 0.3 0.5;
+CLASS 3 'x';
+CLASS -3;

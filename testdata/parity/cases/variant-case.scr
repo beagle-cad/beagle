@@ -1,0 +1,6 @@
+# base: pair.sch
+# file: pair.brd
+# also: pair.brd
+VARIANT +abc;
+VARIANT ABC R1 NOPOPULATE;
+VARIANT Abc;

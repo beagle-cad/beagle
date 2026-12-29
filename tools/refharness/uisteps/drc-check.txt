@@ -1,0 +1,49 @@
+# Eagle's DRC dialog buttons, on the synthetic board: a value changed and
+# Apply (the dialog stays), then Check (runs the DRC; the errors window
+# opens): one of its Width errors after the change, and an Airwire,
+# approved.
+wait  - 
+activate
+click Edit:
+type DRC
+key enter
+wait DRC
+activate
+click TabItem:Sizes
+set Edit:#1 = 12mil
+click Button:Apply
+sleep 1000
+windows
+dump applied.txt
+snap applied.png
+click Button:Check
+sleep 5000
+windows
+wait DRC Errors
+dump errors.txt
+snap errors.png
+activate
+click TreeItem:Width (27)
+key right
+sleep 800
+dump errors-expanded.txt
+snap errors-expanded.png
+click TreeItem:Width#2
+sleep 800
+dump errors-selected.txt
+snap errors-selected.png
+click Button:Approve
+sleep 1000
+dump errors-approved.txt
+snap errors-approved.png
+click TreeItem:Airwire (52)
+key right
+sleep 800
+dump air-expanded.txt
+click TreeItem:Airwire#2
+sleep 800
+dump air-selected.txt
+click Button:Approve
+sleep 1000
+dump air-approved.txt
+snap air-approved.png

@@ -1,0 +1,3 @@
+# base: pair.sch
+FILTER RUN '(DeviceName = 7400*)';
+MOVE (> 0 0) (0 5.08);

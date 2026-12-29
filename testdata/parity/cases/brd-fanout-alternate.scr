@@ -1,0 +1,2 @@
+# base: pair.brd
+CHANGE WIDTH 0.05; FANOUT DEVICE R2 ALTERNATE;

@@ -1,0 +1,4 @@
+# base: synth-base.sch
+# GRID DEFAULT in a schematic: 0.1 inch, alt 0.01 inch.
+GRID MM 1 ALT MM 0.1;
+GRID DEFAULT;

@@ -1,0 +1,6 @@
+# base: synth-base.brd
+DISPLAY NONE;
+DISPLAY 1 16 17 18 20;
+DISPLAY -17;
+DISPLAY tPlace bPlace;
+DISPLAY -bPlace;

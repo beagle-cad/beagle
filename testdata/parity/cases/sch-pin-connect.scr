@@ -1,0 +1,24 @@
+# base: empty.sch
+# file: beagle-test.lbr
+# Pins that land on pins or net wires connect (Eagle 9.6.1): pin on pin
+# from ADD and from MOVE, a supply pin naming its net, a pin on a wire end,
+# a pin inside a wire (split, with a junction), and a supply pin placed on
+# a wire, which renames the net when confirmed ("Rename net segment 'N$5'
+# by supply pin 'GND'?"): yes, then no.
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD R@beagle-test R0 (0 0);
+ADD R@beagle-test R0 (10.16 0);
+ADD GND@beagle-test R0 (-5.08 -2.54);
+NET (0 20) (10 20);
+ADD R@beagle-test R0 (15.08 20);
+NET (0 40) (20 40);
+ADD R@beagle-test R0 (15.08 40);
+ADD R@beagle-test R0 (40 0);
+MOVE R5 (20.32 0);
+SET CONFIRM YES;
+NET (0 60) (10 60);
+ADD GND@beagle-test R0 (10 57.46);
+SET CONFIRM NO;
+NET (0 80) (10 80);
+ADD GND@beagle-test R0 (10 77.46);

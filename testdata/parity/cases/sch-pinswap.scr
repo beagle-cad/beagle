@@ -1,0 +1,9 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+SET WIRE_BEND 2;
+ADD 7400LSN@beagle-test (0 0);
+NET (-10.16 2.54) (-20.32 2.54);
+NET (-10.16 -2.54) (-20.32 -10.16);
+PINSWAP (-10.16 2.54) (-10.16 -2.54);

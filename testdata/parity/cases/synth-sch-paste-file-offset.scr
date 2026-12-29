@@ -1,0 +1,4 @@
+# base: synth-base.sch
+# file: beagle-test.lbr
+GRID MM;
+PASTE 100 '%WORK%/synth-base.sch';

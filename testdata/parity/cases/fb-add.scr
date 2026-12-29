@@ -1,0 +1,12 @@
+# base: pair.sch
+# file: pair.brd
+# file: beagle-test.lbr
+# also: pair.brd
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+SET WIRE_BEND 2;
+ADD R@beagle-test (76.2 50.8);
+EDIT .brd;
+GRID MM;
+MOVE 'R3' (60 20);
+RATSNEST;

@@ -1,0 +1,24 @@
+Netlist
+
+Exported from hier-amp.sch at 10/24/2026 1:40 PM
+
+EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Net      Part     Pad      Pin        Sheet
+
+AMP1:GND AMP1:R2  2        2          AMP:1
+
+AMP1:N$1 AMP1:R2  1        1          AMP:1
+
+AMP2:GND AMP2:R2  2        2          AMP:1
+
+AMP2:IN  AMP2:R1  1        1          AMP:1
+
+AMP2:N$1 AMP2:R2  1        1          AMP:1
+
+N$1      AMP1:R1  2        2          AMP:1
+         AMP2:R1  2        2          AMP:1
+
+SIG      AMP1:R1  1        1          AMP:1
+         R1       2        2          1
+

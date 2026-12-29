@@ -1,0 +1,4 @@
+# base: synth-base.sch
+GRID MM;
+GROUP ALL;
+NEWGROUP FOO;

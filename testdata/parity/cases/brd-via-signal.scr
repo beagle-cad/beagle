@@ -1,0 +1,21 @@
+# base: empty.brd
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD R0805@beagle-test 'R1' (10 10);
+ADD R0805@beagle-test 'R2' R90 (30 10);
+ADD R0805@beagle-test 'R3' MR180 (20 25);
+SIGNAL N1 R1 1 R2 1 R3 1;
+SIGNAL N2 R1 2 R2 2;
+VIA 'N1' 0.6 ROUND 1-16 (20 10);
+CHANGE DRILL 0.4 (20 10);
+VIA 'N2' SQUARE (25 5);
+RATSNEST;
+LAYER 1;
+ROUTE 0.4 (10.95 10) (20 10);
+RIPUP N2;
+NAME R9 (30 10);
+VALUE R9 4k7;
+MIRROR (10 10);
+ROTATE R45 (20 25);
+LOCK (10 10);

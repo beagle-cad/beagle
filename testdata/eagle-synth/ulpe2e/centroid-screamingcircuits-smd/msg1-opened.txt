@@ -1,0 +1,3 @@
+Error
+1 Board - testdata\eagle-synth\ulpe2e\centroid-screamingcircuits-smd\synth-base.brd
+Control Panel

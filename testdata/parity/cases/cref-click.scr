@@ -1,0 +1,10 @@
+# base: empty.brd
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD R0805@beagle-test 'R1' (10 10);
+ADD R0805@beagle-test 'R2' (30 10);
+ADD R0805@beagle-test 'R3' (20 25);
+ADD R0805@beagle-test 'R4' (40 25);
+SIGNAL 'N1' (9.05 10) (29.05 10) (19.05 25) (39.05 25);
+SIGNAL (10.95 10) (30.95 10);

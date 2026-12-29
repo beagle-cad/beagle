@@ -1,0 +1,5 @@
+# base: empty.brd
+GRID MM;
+LAYER 21;
+LINE 0.254 (10 10) +180 (30 10);
+MOVE (C 20 0) (20 -5);

@@ -1,0 +1,9 @@
+# base: synth-base.sch
+GRID MM;
+LAYER 91;
+LINE (0 0) (10 0);
+LAYER 97;
+TEXT hello (5 5);
+TEXT 'two words' R90 (10 5);
+CIRCLE (20 20) (25 20);
+RECT (30 30) (40 35);

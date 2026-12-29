@@ -1,0 +1,13 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD R@beagle-test (25.4 25.4);
+ADD R@beagle-test (50.8 25.4);
+ADD R@beagle-test R90 (76.2 25.4);
+SET WIRE_BEND 2;
+BUS 'D[0..3]' (0 0) (40.64 0);
+NET 'D0' (20.32 25.4) (20.32 10.16);
+LABEL (20.32 15.24) (22.86 15.24);
+LABEL (5 0) (5 2.54);
+JUNCTION (20.32 20.32);

@@ -1,0 +1,4 @@
+# base: synth-base.brd
+GRID MM;
+MOVE (75 73.01) (70 76);
+REPOSITION (75 68);

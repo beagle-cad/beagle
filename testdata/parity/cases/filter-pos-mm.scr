@@ -1,0 +1,4 @@
+# base: pair.sch
+GRID MM;
+FILTER RUN '(PositionX > 30)';
+MOVE (> 0 0) (0 5.08);

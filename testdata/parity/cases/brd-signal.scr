@@ -1,0 +1,4 @@
+# base: pair.brd
+GRID MM;
+SIGNAL 'X' R1 1 IC1 1;
+SIGNAL (39.05 20) (14.92 16.19);

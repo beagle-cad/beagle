@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+EDIT NEW.sym;
+GRID MM;
+PINARRAY TB D 0 7 ON ON ON OFF;

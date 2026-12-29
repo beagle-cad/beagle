@@ -1,0 +1,818 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.1">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="50" unitdist="mil" unit="mil" style="lines" multiple="1" display="no" altdistance="5" altunitdist="mil" altunit="mil"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+</layers>
+<board>
+<plain>
+<wire x1="0" y1="0" x2="41.91" y2="0" width="0" layer="20"/>
+<wire x1="41.91" y1="0" x2="41.91" y2="179.07" width="0" layer="20"/>
+<wire x1="41.91" y1="179.07" x2="0" y2="179.07" width="0" layer="20"/>
+<wire x1="0" y1="179.07" x2="0" y2="0" width="0" layer="20"/>
+</plain>
+<libraries>
+<library name="exp">
+<packages>
+<package name="PAD">
+<pad name="1" x="0" y="0" drill="0.8"/>
+</package>
+</packages>
+</library>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+</classes>
+<designrules name="default">
+<description language="en">&lt;b&gt;Beagle default design rules&lt;/b&gt;
+&lt;p&gt;
+Clearances, sizes and restrings suitable for common two-layer boards.
+Adjust them to your manufacturer's capabilities.</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="8mil"/>
+<param name="mdWirePad" value="8mil"/>
+<param name="mdWireVia" value="8mil"/>
+<param name="mdPadPad" value="8mil"/>
+<param name="mdPadVia" value="8mil"/>
+<param name="mdViaVia" value="8mil"/>
+<param name="mdSmdPad" value="8mil"/>
+<param name="mdSmdVia" value="8mil"/>
+<param name="mdSmdSmd" value="8mil"/>
+<param name="mdViaViaSameLayer" value="8mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="8mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="10mil"/>
+<param name="msDrill" value="24mil"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="10mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="10mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="1"/>
+<param name="psBottom" value="1"/>
+<param name="psFirst" value="1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
+<param name="useDiameter" value="13"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="25mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="1"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="0"/>
+<param name="PrefDir.2" value="0"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="0"/>
+<param name="PrefDir.16" value="a"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="50"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="35"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+<param name="cfNonPref" value="5"/>
+<param name="cfBase.1" value="0"/>
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+<param name="cfBase.1" value="30"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+<param name="cfNonPref" value="99"/>
+<param name="cfBase.1" value="40"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+<param name="cfBase.1" value="45"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+<param name="cfNonPref" value="90"/>
+<param name="cfBase.1" value="99"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="10"/>
+</pass>
+</autorouter>
+<elements>
+<element name="C2L12_0" library="exp" package="PAD" value="" x="15.24" y="16.51"/>
+<element name="C2L12_1" library="exp" package="PAD" value="" x="17.526" y="16.51"/>
+<element name="C2L12_2" library="exp" package="PAD" value="" x="19.812" y="16.51"/>
+<element name="X2L12_0" library="exp" package="PAD" value="" x="16.383" y="12.7"/>
+<element name="X2L12_1" library="exp" package="PAD" value="" x="16.383" y="20.32"/>
+<element name="C3L12_0" library="exp" package="PAD" value="" x="15.24" y="45.72"/>
+<element name="C3L12_1" library="exp" package="PAD" value="" x="17.526" y="45.72"/>
+<element name="C3L12_2" library="exp" package="PAD" value="" x="19.812" y="45.72"/>
+<element name="C3L12_3" library="exp" package="PAD" value="" x="22.098" y="45.72"/>
+<element name="X3L12_0" library="exp" package="PAD" value="" x="16.383" y="41.91"/>
+<element name="X3L12_1" library="exp" package="PAD" value="" x="16.383" y="49.53"/>
+<element name="C4L12_0" library="exp" package="PAD" value="" x="15.24" y="74.93"/>
+<element name="C4L12_1" library="exp" package="PAD" value="" x="17.526" y="74.93"/>
+<element name="C4L12_2" library="exp" package="PAD" value="" x="19.812" y="74.93"/>
+<element name="C4L12_3" library="exp" package="PAD" value="" x="22.098" y="74.93"/>
+<element name="C4L12_4" library="exp" package="PAD" value="" x="24.384" y="74.93"/>
+<element name="X4L12_0" library="exp" package="PAD" value="" x="18.669" y="71.12"/>
+<element name="X4L12_1" library="exp" package="PAD" value="" x="18.669" y="78.74"/>
+<element name="C6L12_0" library="exp" package="PAD" value="" x="15.24" y="104.14"/>
+<element name="C6L12_1" library="exp" package="PAD" value="" x="17.526" y="104.14"/>
+<element name="C6L12_2" library="exp" package="PAD" value="" x="19.812" y="104.14"/>
+<element name="C6L12_3" library="exp" package="PAD" value="" x="22.098" y="104.14"/>
+<element name="C6L12_4" library="exp" package="PAD" value="" x="24.384" y="104.14"/>
+<element name="C6L12_5" library="exp" package="PAD" value="" x="26.67" y="104.14"/>
+<element name="C6L12_6" library="exp" package="PAD" value="" x="28.956" y="104.14"/>
+<element name="X6L12_0" library="exp" package="PAD" value="" x="20.955" y="100.33"/>
+<element name="X6L12_1" library="exp" package="PAD" value="" x="20.955" y="107.95"/>
+<element name="C6L30_0" library="exp" package="PAD" value="" x="15.24" y="133.35"/>
+<element name="C6L30_1" library="exp" package="PAD" value="" x="17.526" y="133.35"/>
+<element name="C6L30_2" library="exp" package="PAD" value="" x="19.812" y="133.35"/>
+<element name="C6L30_3" library="exp" package="PAD" value="" x="22.098" y="133.35"/>
+<element name="C6L30_4" library="exp" package="PAD" value="" x="24.384" y="133.35"/>
+<element name="C6L30_5" library="exp" package="PAD" value="" x="26.67" y="133.35"/>
+<element name="C6L30_6" library="exp" package="PAD" value="" x="28.956" y="133.35"/>
+<element name="X6L30_0" library="exp" package="PAD" value="" x="20.955" y="123.825"/>
+<element name="X6L30_1" library="exp" package="PAD" value="" x="20.955" y="142.875"/>
+<element name="C2L6_0" library="exp" package="PAD" value="" x="15.24" y="162.56"/>
+<element name="C2L6_1" library="exp" package="PAD" value="" x="17.526" y="162.56"/>
+<element name="C2L6_2" library="exp" package="PAD" value="" x="19.812" y="162.56"/>
+<element name="X2L6_0" library="exp" package="PAD" value="" x="16.383" y="160.655"/>
+<element name="X2L6_1" library="exp" package="PAD" value="" x="16.383" y="164.465"/>
+<element name="X0" library="exp" package="PAD" value="" x="3.81" y="5.08"/>
+<element name="X1" library="exp" package="PAD" value="" x="3.81" y="27.94"/>
+<element name="X2" library="exp" package="PAD" value="" x="5.715" y="5.08"/>
+<element name="X3" library="exp" package="PAD" value="" x="5.715" y="27.94"/>
+<element name="X4" library="exp" package="PAD" value="" x="7.62" y="5.08"/>
+<element name="X5" library="exp" package="PAD" value="" x="7.62" y="27.94"/>
+<element name="X6" library="exp" package="PAD" value="" x="9.525" y="5.08"/>
+<element name="X7" library="exp" package="PAD" value="" x="9.525" y="27.94"/>
+<element name="X8" library="exp" package="PAD" value="" x="11.43" y="5.08"/>
+<element name="X9" library="exp" package="PAD" value="" x="11.43" y="27.94"/>
+<element name="X10" library="exp" package="PAD" value="" x="13.335" y="5.08"/>
+<element name="X11" library="exp" package="PAD" value="" x="13.335" y="27.94"/>
+<element name="X12" library="exp" package="PAD" value="" x="15.24" y="5.08"/>
+<element name="X13" library="exp" package="PAD" value="" x="15.24" y="27.94"/>
+<element name="X14" library="exp" package="PAD" value="" x="17.145" y="5.08"/>
+<element name="X15" library="exp" package="PAD" value="" x="17.145" y="27.94"/>
+<element name="X16" library="exp" package="PAD" value="" x="19.05" y="5.08"/>
+<element name="X17" library="exp" package="PAD" value="" x="19.05" y="27.94"/>
+<element name="X18" library="exp" package="PAD" value="" x="20.955" y="5.08"/>
+<element name="X19" library="exp" package="PAD" value="" x="20.955" y="27.94"/>
+<element name="X20" library="exp" package="PAD" value="" x="22.86" y="5.08"/>
+<element name="X21" library="exp" package="PAD" value="" x="22.86" y="27.94"/>
+<element name="X22" library="exp" package="PAD" value="" x="24.765" y="5.08"/>
+<element name="X23" library="exp" package="PAD" value="" x="24.765" y="27.94"/>
+<element name="X24" library="exp" package="PAD" value="" x="26.67" y="5.08"/>
+<element name="X25" library="exp" package="PAD" value="" x="26.67" y="27.94"/>
+<element name="X26" library="exp" package="PAD" value="" x="28.575" y="5.08"/>
+<element name="X27" library="exp" package="PAD" value="" x="28.575" y="27.94"/>
+<element name="X28" library="exp" package="PAD" value="" x="30.48" y="5.08"/>
+<element name="X29" library="exp" package="PAD" value="" x="30.48" y="27.94"/>
+<element name="X30" library="exp" package="PAD" value="" x="32.385" y="5.08"/>
+<element name="X31" library="exp" package="PAD" value="" x="32.385" y="27.94"/>
+<element name="X32" library="exp" package="PAD" value="" x="34.29" y="5.08"/>
+<element name="X33" library="exp" package="PAD" value="" x="34.29" y="27.94"/>
+<element name="X34" library="exp" package="PAD" value="" x="36.195" y="5.08"/>
+<element name="X35" library="exp" package="PAD" value="" x="36.195" y="27.94"/>
+<element name="X36" library="exp" package="PAD" value="" x="38.1" y="5.08"/>
+<element name="X37" library="exp" package="PAD" value="" x="38.1" y="27.94"/>
+<element name="X38" library="exp" package="PAD" value="" x="3.81" y="6.985"/>
+<element name="X39" library="exp" package="PAD" value="" x="38.1" y="6.985"/>
+<element name="X40" library="exp" package="PAD" value="" x="3.81" y="8.89"/>
+<element name="X41" library="exp" package="PAD" value="" x="38.1" y="8.89"/>
+<element name="X42" library="exp" package="PAD" value="" x="3.81" y="10.795"/>
+<element name="X43" library="exp" package="PAD" value="" x="38.1" y="10.795"/>
+<element name="X44" library="exp" package="PAD" value="" x="3.81" y="12.7"/>
+<element name="X45" library="exp" package="PAD" value="" x="38.1" y="12.7"/>
+<element name="X46" library="exp" package="PAD" value="" x="3.81" y="14.605"/>
+<element name="X47" library="exp" package="PAD" value="" x="38.1" y="14.605"/>
+<element name="X48" library="exp" package="PAD" value="" x="3.81" y="16.51"/>
+<element name="X49" library="exp" package="PAD" value="" x="38.1" y="16.51"/>
+<element name="X50" library="exp" package="PAD" value="" x="3.81" y="18.415"/>
+<element name="X51" library="exp" package="PAD" value="" x="38.1" y="18.415"/>
+<element name="X52" library="exp" package="PAD" value="" x="3.81" y="20.32"/>
+<element name="X53" library="exp" package="PAD" value="" x="38.1" y="20.32"/>
+<element name="X54" library="exp" package="PAD" value="" x="3.81" y="22.225"/>
+<element name="X55" library="exp" package="PAD" value="" x="38.1" y="22.225"/>
+<element name="X56" library="exp" package="PAD" value="" x="3.81" y="24.13"/>
+<element name="X57" library="exp" package="PAD" value="" x="38.1" y="24.13"/>
+<element name="X58" library="exp" package="PAD" value="" x="3.81" y="26.035"/>
+<element name="X59" library="exp" package="PAD" value="" x="38.1" y="26.035"/>
+<element name="X60" library="exp" package="PAD" value="" x="13.335" y="16.51"/>
+<element name="X61" library="exp" package="PAD" value="" x="11.43" y="16.51"/>
+<element name="X62" library="exp" package="PAD" value="" x="9.525" y="16.51"/>
+<element name="X63" library="exp" package="PAD" value="" x="7.62" y="16.51"/>
+<element name="X64" library="exp" package="PAD" value="" x="5.715" y="16.51"/>
+<element name="X65" library="exp" package="PAD" value="" x="21.717" y="16.51"/>
+<element name="X66" library="exp" package="PAD" value="" x="23.622" y="16.51"/>
+<element name="X67" library="exp" package="PAD" value="" x="25.527" y="16.51"/>
+<element name="X68" library="exp" package="PAD" value="" x="27.432" y="16.51"/>
+<element name="X69" library="exp" package="PAD" value="" x="29.337" y="16.51"/>
+<element name="X70" library="exp" package="PAD" value="" x="31.242" y="16.51"/>
+<element name="X71" library="exp" package="PAD" value="" x="33.147" y="16.51"/>
+<element name="X72" library="exp" package="PAD" value="" x="35.052" y="16.51"/>
+<element name="X73" library="exp" package="PAD" value="" x="36.957" y="16.51"/>
+<element name="X74" library="exp" package="PAD" value="" x="3.81" y="34.29"/>
+<element name="X75" library="exp" package="PAD" value="" x="3.81" y="57.15"/>
+<element name="X76" library="exp" package="PAD" value="" x="5.715" y="34.29"/>
+<element name="X77" library="exp" package="PAD" value="" x="5.715" y="57.15"/>
+<element name="X78" library="exp" package="PAD" value="" x="7.62" y="34.29"/>
+<element name="X79" library="exp" package="PAD" value="" x="7.62" y="57.15"/>
+<element name="X80" library="exp" package="PAD" value="" x="9.525" y="34.29"/>
+<element name="X81" library="exp" package="PAD" value="" x="9.525" y="57.15"/>
+<element name="X82" library="exp" package="PAD" value="" x="11.43" y="34.29"/>
+<element name="X83" library="exp" package="PAD" value="" x="11.43" y="57.15"/>
+<element name="X84" library="exp" package="PAD" value="" x="13.335" y="34.29"/>
+<element name="X85" library="exp" package="PAD" value="" x="13.335" y="57.15"/>
+<element name="X86" library="exp" package="PAD" value="" x="15.24" y="34.29"/>
+<element name="X87" library="exp" package="PAD" value="" x="15.24" y="57.15"/>
+<element name="X88" library="exp" package="PAD" value="" x="17.145" y="34.29"/>
+<element name="X89" library="exp" package="PAD" value="" x="17.145" y="57.15"/>
+<element name="X90" library="exp" package="PAD" value="" x="19.05" y="34.29"/>
+<element name="X91" library="exp" package="PAD" value="" x="19.05" y="57.15"/>
+<element name="X92" library="exp" package="PAD" value="" x="20.955" y="34.29"/>
+<element name="X93" library="exp" package="PAD" value="" x="20.955" y="57.15"/>
+<element name="X94" library="exp" package="PAD" value="" x="22.86" y="34.29"/>
+<element name="X95" library="exp" package="PAD" value="" x="22.86" y="57.15"/>
+<element name="X96" library="exp" package="PAD" value="" x="24.765" y="34.29"/>
+<element name="X97" library="exp" package="PAD" value="" x="24.765" y="57.15"/>
+<element name="X98" library="exp" package="PAD" value="" x="26.67" y="34.29"/>
+<element name="X99" library="exp" package="PAD" value="" x="26.67" y="57.15"/>
+<element name="X100" library="exp" package="PAD" value="" x="28.575" y="34.29"/>
+<element name="X101" library="exp" package="PAD" value="" x="28.575" y="57.15"/>
+<element name="X102" library="exp" package="PAD" value="" x="30.48" y="34.29"/>
+<element name="X103" library="exp" package="PAD" value="" x="30.48" y="57.15"/>
+<element name="X104" library="exp" package="PAD" value="" x="32.385" y="34.29"/>
+<element name="X105" library="exp" package="PAD" value="" x="32.385" y="57.15"/>
+<element name="X106" library="exp" package="PAD" value="" x="34.29" y="34.29"/>
+<element name="X107" library="exp" package="PAD" value="" x="34.29" y="57.15"/>
+<element name="X108" library="exp" package="PAD" value="" x="36.195" y="34.29"/>
+<element name="X109" library="exp" package="PAD" value="" x="36.195" y="57.15"/>
+<element name="X110" library="exp" package="PAD" value="" x="38.1" y="34.29"/>
+<element name="X111" library="exp" package="PAD" value="" x="38.1" y="57.15"/>
+<element name="X112" library="exp" package="PAD" value="" x="3.81" y="36.195"/>
+<element name="X113" library="exp" package="PAD" value="" x="38.1" y="36.195"/>
+<element name="X114" library="exp" package="PAD" value="" x="3.81" y="38.1"/>
+<element name="X115" library="exp" package="PAD" value="" x="38.1" y="38.1"/>
+<element name="X116" library="exp" package="PAD" value="" x="3.81" y="40.005"/>
+<element name="X117" library="exp" package="PAD" value="" x="38.1" y="40.005"/>
+<element name="X118" library="exp" package="PAD" value="" x="3.81" y="41.91"/>
+<element name="X119" library="exp" package="PAD" value="" x="38.1" y="41.91"/>
+<element name="X120" library="exp" package="PAD" value="" x="3.81" y="43.815"/>
+<element name="X121" library="exp" package="PAD" value="" x="38.1" y="43.815"/>
+<element name="X122" library="exp" package="PAD" value="" x="3.81" y="45.72"/>
+<element name="X123" library="exp" package="PAD" value="" x="38.1" y="45.72"/>
+<element name="X124" library="exp" package="PAD" value="" x="3.81" y="47.625"/>
+<element name="X125" library="exp" package="PAD" value="" x="38.1" y="47.625"/>
+<element name="X126" library="exp" package="PAD" value="" x="3.81" y="49.53"/>
+<element name="X127" library="exp" package="PAD" value="" x="38.1" y="49.53"/>
+<element name="X128" library="exp" package="PAD" value="" x="3.81" y="51.435"/>
+<element name="X129" library="exp" package="PAD" value="" x="38.1" y="51.435"/>
+<element name="X130" library="exp" package="PAD" value="" x="3.81" y="53.34"/>
+<element name="X131" library="exp" package="PAD" value="" x="38.1" y="53.34"/>
+<element name="X132" library="exp" package="PAD" value="" x="3.81" y="55.245"/>
+<element name="X133" library="exp" package="PAD" value="" x="38.1" y="55.245"/>
+<element name="X134" library="exp" package="PAD" value="" x="13.335" y="45.72"/>
+<element name="X135" library="exp" package="PAD" value="" x="11.43" y="45.72"/>
+<element name="X136" library="exp" package="PAD" value="" x="9.525" y="45.72"/>
+<element name="X137" library="exp" package="PAD" value="" x="7.62" y="45.72"/>
+<element name="X138" library="exp" package="PAD" value="" x="5.715" y="45.72"/>
+<element name="X139" library="exp" package="PAD" value="" x="24.003" y="45.72"/>
+<element name="X140" library="exp" package="PAD" value="" x="25.908" y="45.72"/>
+<element name="X141" library="exp" package="PAD" value="" x="27.813" y="45.72"/>
+<element name="X142" library="exp" package="PAD" value="" x="29.718" y="45.72"/>
+<element name="X143" library="exp" package="PAD" value="" x="31.623" y="45.72"/>
+<element name="X144" library="exp" package="PAD" value="" x="33.528" y="45.72"/>
+<element name="X145" library="exp" package="PAD" value="" x="35.433" y="45.72"/>
+<element name="X146" library="exp" package="PAD" value="" x="37.338" y="45.72"/>
+<element name="X147" library="exp" package="PAD" value="" x="3.81" y="63.5"/>
+<element name="X148" library="exp" package="PAD" value="" x="3.81" y="86.36"/>
+<element name="X149" library="exp" package="PAD" value="" x="5.715" y="63.5"/>
+<element name="X150" library="exp" package="PAD" value="" x="5.715" y="86.36"/>
+<element name="X151" library="exp" package="PAD" value="" x="7.62" y="63.5"/>
+<element name="X152" library="exp" package="PAD" value="" x="7.62" y="86.36"/>
+<element name="X153" library="exp" package="PAD" value="" x="9.525" y="63.5"/>
+<element name="X154" library="exp" package="PAD" value="" x="9.525" y="86.36"/>
+<element name="X155" library="exp" package="PAD" value="" x="11.43" y="63.5"/>
+<element name="X156" library="exp" package="PAD" value="" x="11.43" y="86.36"/>
+<element name="X157" library="exp" package="PAD" value="" x="13.335" y="63.5"/>
+<element name="X158" library="exp" package="PAD" value="" x="13.335" y="86.36"/>
+<element name="X159" library="exp" package="PAD" value="" x="15.24" y="63.5"/>
+<element name="X160" library="exp" package="PAD" value="" x="15.24" y="86.36"/>
+<element name="X161" library="exp" package="PAD" value="" x="17.145" y="63.5"/>
+<element name="X162" library="exp" package="PAD" value="" x="17.145" y="86.36"/>
+<element name="X163" library="exp" package="PAD" value="" x="19.05" y="63.5"/>
+<element name="X164" library="exp" package="PAD" value="" x="19.05" y="86.36"/>
+<element name="X165" library="exp" package="PAD" value="" x="20.955" y="63.5"/>
+<element name="X166" library="exp" package="PAD" value="" x="20.955" y="86.36"/>
+<element name="X167" library="exp" package="PAD" value="" x="22.86" y="63.5"/>
+<element name="X168" library="exp" package="PAD" value="" x="22.86" y="86.36"/>
+<element name="X169" library="exp" package="PAD" value="" x="24.765" y="63.5"/>
+<element name="X170" library="exp" package="PAD" value="" x="24.765" y="86.36"/>
+<element name="X171" library="exp" package="PAD" value="" x="26.67" y="63.5"/>
+<element name="X172" library="exp" package="PAD" value="" x="26.67" y="86.36"/>
+<element name="X173" library="exp" package="PAD" value="" x="28.575" y="63.5"/>
+<element name="X174" library="exp" package="PAD" value="" x="28.575" y="86.36"/>
+<element name="X175" library="exp" package="PAD" value="" x="30.48" y="63.5"/>
+<element name="X176" library="exp" package="PAD" value="" x="30.48" y="86.36"/>
+<element name="X177" library="exp" package="PAD" value="" x="32.385" y="63.5"/>
+<element name="X178" library="exp" package="PAD" value="" x="32.385" y="86.36"/>
+<element name="X179" library="exp" package="PAD" value="" x="34.29" y="63.5"/>
+<element name="X180" library="exp" package="PAD" value="" x="34.29" y="86.36"/>
+<element name="X181" library="exp" package="PAD" value="" x="36.195" y="63.5"/>
+<element name="X182" library="exp" package="PAD" value="" x="36.195" y="86.36"/>
+<element name="X183" library="exp" package="PAD" value="" x="38.1" y="63.5"/>
+<element name="X184" library="exp" package="PAD" value="" x="38.1" y="86.36"/>
+<element name="X185" library="exp" package="PAD" value="" x="3.81" y="65.405"/>
+<element name="X186" library="exp" package="PAD" value="" x="38.1" y="65.405"/>
+<element name="X187" library="exp" package="PAD" value="" x="3.81" y="67.31"/>
+<element name="X188" library="exp" package="PAD" value="" x="38.1" y="67.31"/>
+<element name="X189" library="exp" package="PAD" value="" x="3.81" y="69.215"/>
+<element name="X190" library="exp" package="PAD" value="" x="38.1" y="69.215"/>
+<element name="X191" library="exp" package="PAD" value="" x="3.81" y="71.12"/>
+<element name="X192" library="exp" package="PAD" value="" x="38.1" y="71.12"/>
+<element name="X193" library="exp" package="PAD" value="" x="3.81" y="73.025"/>
+<element name="X194" library="exp" package="PAD" value="" x="38.1" y="73.025"/>
+<element name="X195" library="exp" package="PAD" value="" x="3.81" y="74.93"/>
+<element name="X196" library="exp" package="PAD" value="" x="38.1" y="74.93"/>
+<element name="X197" library="exp" package="PAD" value="" x="3.81" y="76.835"/>
+<element name="X198" library="exp" package="PAD" value="" x="38.1" y="76.835"/>
+<element name="X199" library="exp" package="PAD" value="" x="3.81" y="78.74"/>
+<element name="X200" library="exp" package="PAD" value="" x="38.1" y="78.74"/>
+<element name="X201" library="exp" package="PAD" value="" x="3.81" y="80.645"/>
+<element name="X202" library="exp" package="PAD" value="" x="38.1" y="80.645"/>
+<element name="X203" library="exp" package="PAD" value="" x="3.81" y="82.55"/>
+<element name="X204" library="exp" package="PAD" value="" x="38.1" y="82.55"/>
+<element name="X205" library="exp" package="PAD" value="" x="3.81" y="84.455"/>
+<element name="X206" library="exp" package="PAD" value="" x="38.1" y="84.455"/>
+<element name="X207" library="exp" package="PAD" value="" x="13.335" y="74.93"/>
+<element name="X208" library="exp" package="PAD" value="" x="11.43" y="74.93"/>
+<element name="X209" library="exp" package="PAD" value="" x="9.525" y="74.93"/>
+<element name="X210" library="exp" package="PAD" value="" x="7.62" y="74.93"/>
+<element name="X211" library="exp" package="PAD" value="" x="5.715" y="74.93"/>
+<element name="X212" library="exp" package="PAD" value="" x="26.289" y="74.93"/>
+<element name="X213" library="exp" package="PAD" value="" x="28.194" y="74.93"/>
+<element name="X214" library="exp" package="PAD" value="" x="30.099" y="74.93"/>
+<element name="X215" library="exp" package="PAD" value="" x="32.004" y="74.93"/>
+<element name="X216" library="exp" package="PAD" value="" x="33.909" y="74.93"/>
+<element name="X217" library="exp" package="PAD" value="" x="35.814" y="74.93"/>
+<element name="X218" library="exp" package="PAD" value="" x="37.719" y="74.93"/>
+<element name="X219" library="exp" package="PAD" value="" x="3.81" y="92.71"/>
+<element name="X220" library="exp" package="PAD" value="" x="3.81" y="115.57"/>
+<element name="X221" library="exp" package="PAD" value="" x="5.715" y="92.71"/>
+<element name="X222" library="exp" package="PAD" value="" x="5.715" y="115.57"/>
+<element name="X223" library="exp" package="PAD" value="" x="7.62" y="92.71"/>
+<element name="X224" library="exp" package="PAD" value="" x="7.62" y="115.57"/>
+<element name="X225" library="exp" package="PAD" value="" x="9.525" y="92.71"/>
+<element name="X226" library="exp" package="PAD" value="" x="9.525" y="115.57"/>
+<element name="X227" library="exp" package="PAD" value="" x="11.43" y="92.71"/>
+<element name="X228" library="exp" package="PAD" value="" x="11.43" y="115.57"/>
+<element name="X229" library="exp" package="PAD" value="" x="13.335" y="92.71"/>
+<element name="X230" library="exp" package="PAD" value="" x="13.335" y="115.57"/>
+<element name="X231" library="exp" package="PAD" value="" x="15.24" y="92.71"/>
+<element name="X232" library="exp" package="PAD" value="" x="15.24" y="115.57"/>
+<element name="X233" library="exp" package="PAD" value="" x="17.145" y="92.71"/>
+<element name="X234" library="exp" package="PAD" value="" x="17.145" y="115.57"/>
+<element name="X235" library="exp" package="PAD" value="" x="19.05" y="92.71"/>
+<element name="X236" library="exp" package="PAD" value="" x="19.05" y="115.57"/>
+<element name="X237" library="exp" package="PAD" value="" x="20.955" y="92.71"/>
+<element name="X238" library="exp" package="PAD" value="" x="20.955" y="115.57"/>
+<element name="X239" library="exp" package="PAD" value="" x="22.86" y="92.71"/>
+<element name="X240" library="exp" package="PAD" value="" x="22.86" y="115.57"/>
+<element name="X241" library="exp" package="PAD" value="" x="24.765" y="92.71"/>
+<element name="X242" library="exp" package="PAD" value="" x="24.765" y="115.57"/>
+<element name="X243" library="exp" package="PAD" value="" x="26.67" y="92.71"/>
+<element name="X244" library="exp" package="PAD" value="" x="26.67" y="115.57"/>
+<element name="X245" library="exp" package="PAD" value="" x="28.575" y="92.71"/>
+<element name="X246" library="exp" package="PAD" value="" x="28.575" y="115.57"/>
+<element name="X247" library="exp" package="PAD" value="" x="30.48" y="92.71"/>
+<element name="X248" library="exp" package="PAD" value="" x="30.48" y="115.57"/>
+<element name="X249" library="exp" package="PAD" value="" x="32.385" y="92.71"/>
+<element name="X250" library="exp" package="PAD" value="" x="32.385" y="115.57"/>
+<element name="X251" library="exp" package="PAD" value="" x="34.29" y="92.71"/>
+<element name="X252" library="exp" package="PAD" value="" x="34.29" y="115.57"/>
+<element name="X253" library="exp" package="PAD" value="" x="36.195" y="92.71"/>
+<element name="X254" library="exp" package="PAD" value="" x="36.195" y="115.57"/>
+<element name="X255" library="exp" package="PAD" value="" x="38.1" y="92.71"/>
+<element name="X256" library="exp" package="PAD" value="" x="38.1" y="115.57"/>
+<element name="X257" library="exp" package="PAD" value="" x="3.81" y="94.615"/>
+<element name="X258" library="exp" package="PAD" value="" x="38.1" y="94.615"/>
+<element name="X259" library="exp" package="PAD" value="" x="3.81" y="96.52"/>
+<element name="X260" library="exp" package="PAD" value="" x="38.1" y="96.52"/>
+<element name="X261" library="exp" package="PAD" value="" x="3.81" y="98.425"/>
+<element name="X262" library="exp" package="PAD" value="" x="38.1" y="98.425"/>
+<element name="X263" library="exp" package="PAD" value="" x="3.81" y="100.33"/>
+<element name="X264" library="exp" package="PAD" value="" x="38.1" y="100.33"/>
+<element name="X265" library="exp" package="PAD" value="" x="3.81" y="102.235"/>
+<element name="X266" library="exp" package="PAD" value="" x="38.1" y="102.235"/>
+<element name="X267" library="exp" package="PAD" value="" x="3.81" y="104.14"/>
+<element name="X268" library="exp" package="PAD" value="" x="38.1" y="104.14"/>
+<element name="X269" library="exp" package="PAD" value="" x="3.81" y="106.045"/>
+<element name="X270" library="exp" package="PAD" value="" x="38.1" y="106.045"/>
+<element name="X271" library="exp" package="PAD" value="" x="3.81" y="107.95"/>
+<element name="X272" library="exp" package="PAD" value="" x="38.1" y="107.95"/>
+<element name="X273" library="exp" package="PAD" value="" x="3.81" y="109.855"/>
+<element name="X274" library="exp" package="PAD" value="" x="38.1" y="109.855"/>
+<element name="X275" library="exp" package="PAD" value="" x="3.81" y="111.76"/>
+<element name="X276" library="exp" package="PAD" value="" x="38.1" y="111.76"/>
+<element name="X277" library="exp" package="PAD" value="" x="3.81" y="113.665"/>
+<element name="X278" library="exp" package="PAD" value="" x="38.1" y="113.665"/>
+<element name="X279" library="exp" package="PAD" value="" x="13.335" y="104.14"/>
+<element name="X280" library="exp" package="PAD" value="" x="11.43" y="104.14"/>
+<element name="X281" library="exp" package="PAD" value="" x="9.525" y="104.14"/>
+<element name="X282" library="exp" package="PAD" value="" x="7.62" y="104.14"/>
+<element name="X283" library="exp" package="PAD" value="" x="5.715" y="104.14"/>
+<element name="X284" library="exp" package="PAD" value="" x="30.861" y="104.14"/>
+<element name="X285" library="exp" package="PAD" value="" x="32.766" y="104.14"/>
+<element name="X286" library="exp" package="PAD" value="" x="34.671" y="104.14"/>
+<element name="X287" library="exp" package="PAD" value="" x="36.576" y="104.14"/>
+<element name="X288" library="exp" package="PAD" value="" x="3.81" y="121.92"/>
+<element name="X289" library="exp" package="PAD" value="" x="3.81" y="144.78"/>
+<element name="X290" library="exp" package="PAD" value="" x="5.715" y="121.92"/>
+<element name="X291" library="exp" package="PAD" value="" x="5.715" y="144.78"/>
+<element name="X292" library="exp" package="PAD" value="" x="7.62" y="121.92"/>
+<element name="X293" library="exp" package="PAD" value="" x="7.62" y="144.78"/>
+<element name="X294" library="exp" package="PAD" value="" x="9.525" y="121.92"/>
+<element name="X295" library="exp" package="PAD" value="" x="9.525" y="144.78"/>
+<element name="X296" library="exp" package="PAD" value="" x="11.43" y="121.92"/>
+<element name="X297" library="exp" package="PAD" value="" x="11.43" y="144.78"/>
+<element name="X298" library="exp" package="PAD" value="" x="13.335" y="121.92"/>
+<element name="X299" library="exp" package="PAD" value="" x="13.335" y="144.78"/>
+<element name="X300" library="exp" package="PAD" value="" x="15.24" y="121.92"/>
+<element name="X301" library="exp" package="PAD" value="" x="15.24" y="144.78"/>
+<element name="X302" library="exp" package="PAD" value="" x="17.145" y="121.92"/>
+<element name="X303" library="exp" package="PAD" value="" x="17.145" y="144.78"/>
+<element name="X304" library="exp" package="PAD" value="" x="19.05" y="121.92"/>
+<element name="X305" library="exp" package="PAD" value="" x="19.05" y="144.78"/>
+<element name="X306" library="exp" package="PAD" value="" x="20.955" y="121.92"/>
+<element name="X307" library="exp" package="PAD" value="" x="20.955" y="144.78"/>
+<element name="X308" library="exp" package="PAD" value="" x="22.86" y="121.92"/>
+<element name="X309" library="exp" package="PAD" value="" x="22.86" y="144.78"/>
+<element name="X310" library="exp" package="PAD" value="" x="24.765" y="121.92"/>
+<element name="X311" library="exp" package="PAD" value="" x="24.765" y="144.78"/>
+<element name="X312" library="exp" package="PAD" value="" x="26.67" y="121.92"/>
+<element name="X313" library="exp" package="PAD" value="" x="26.67" y="144.78"/>
+<element name="X314" library="exp" package="PAD" value="" x="28.575" y="121.92"/>
+<element name="X315" library="exp" package="PAD" value="" x="28.575" y="144.78"/>
+<element name="X316" library="exp" package="PAD" value="" x="30.48" y="121.92"/>
+<element name="X317" library="exp" package="PAD" value="" x="30.48" y="144.78"/>
+<element name="X318" library="exp" package="PAD" value="" x="32.385" y="121.92"/>
+<element name="X319" library="exp" package="PAD" value="" x="32.385" y="144.78"/>
+<element name="X320" library="exp" package="PAD" value="" x="34.29" y="121.92"/>
+<element name="X321" library="exp" package="PAD" value="" x="34.29" y="144.78"/>
+<element name="X322" library="exp" package="PAD" value="" x="36.195" y="121.92"/>
+<element name="X323" library="exp" package="PAD" value="" x="36.195" y="144.78"/>
+<element name="X324" library="exp" package="PAD" value="" x="38.1" y="121.92"/>
+<element name="X325" library="exp" package="PAD" value="" x="38.1" y="144.78"/>
+<element name="X326" library="exp" package="PAD" value="" x="3.81" y="123.825"/>
+<element name="X327" library="exp" package="PAD" value="" x="38.1" y="123.825"/>
+<element name="X328" library="exp" package="PAD" value="" x="3.81" y="125.73"/>
+<element name="X329" library="exp" package="PAD" value="" x="38.1" y="125.73"/>
+<element name="X330" library="exp" package="PAD" value="" x="3.81" y="127.635"/>
+<element name="X331" library="exp" package="PAD" value="" x="38.1" y="127.635"/>
+<element name="X332" library="exp" package="PAD" value="" x="3.81" y="129.54"/>
+<element name="X333" library="exp" package="PAD" value="" x="38.1" y="129.54"/>
+<element name="X334" library="exp" package="PAD" value="" x="3.81" y="131.445"/>
+<element name="X335" library="exp" package="PAD" value="" x="38.1" y="131.445"/>
+<element name="X336" library="exp" package="PAD" value="" x="3.81" y="133.35"/>
+<element name="X337" library="exp" package="PAD" value="" x="38.1" y="133.35"/>
+<element name="X338" library="exp" package="PAD" value="" x="3.81" y="135.255"/>
+<element name="X339" library="exp" package="PAD" value="" x="38.1" y="135.255"/>
+<element name="X340" library="exp" package="PAD" value="" x="3.81" y="137.16"/>
+<element name="X341" library="exp" package="PAD" value="" x="38.1" y="137.16"/>
+<element name="X342" library="exp" package="PAD" value="" x="3.81" y="139.065"/>
+<element name="X343" library="exp" package="PAD" value="" x="38.1" y="139.065"/>
+<element name="X344" library="exp" package="PAD" value="" x="3.81" y="140.97"/>
+<element name="X345" library="exp" package="PAD" value="" x="38.1" y="140.97"/>
+<element name="X346" library="exp" package="PAD" value="" x="3.81" y="142.875"/>
+<element name="X347" library="exp" package="PAD" value="" x="38.1" y="142.875"/>
+<element name="X348" library="exp" package="PAD" value="" x="13.335" y="133.35"/>
+<element name="X349" library="exp" package="PAD" value="" x="11.43" y="133.35"/>
+<element name="X350" library="exp" package="PAD" value="" x="9.525" y="133.35"/>
+<element name="X351" library="exp" package="PAD" value="" x="7.62" y="133.35"/>
+<element name="X352" library="exp" package="PAD" value="" x="5.715" y="133.35"/>
+<element name="X353" library="exp" package="PAD" value="" x="30.861" y="133.35"/>
+<element name="X354" library="exp" package="PAD" value="" x="32.766" y="133.35"/>
+<element name="X355" library="exp" package="PAD" value="" x="34.671" y="133.35"/>
+<element name="X356" library="exp" package="PAD" value="" x="36.576" y="133.35"/>
+<element name="X357" library="exp" package="PAD" value="" x="3.81" y="151.13"/>
+<element name="X358" library="exp" package="PAD" value="" x="3.81" y="173.99"/>
+<element name="X359" library="exp" package="PAD" value="" x="5.715" y="151.13"/>
+<element name="X360" library="exp" package="PAD" value="" x="5.715" y="173.99"/>
+<element name="X361" library="exp" package="PAD" value="" x="7.62" y="151.13"/>
+<element name="X362" library="exp" package="PAD" value="" x="7.62" y="173.99"/>
+<element name="X363" library="exp" package="PAD" value="" x="9.525" y="151.13"/>
+<element name="X364" library="exp" package="PAD" value="" x="9.525" y="173.99"/>
+<element name="X365" library="exp" package="PAD" value="" x="11.43" y="151.13"/>
+<element name="X366" library="exp" package="PAD" value="" x="11.43" y="173.99"/>
+<element name="X367" library="exp" package="PAD" value="" x="13.335" y="151.13"/>
+<element name="X368" library="exp" package="PAD" value="" x="13.335" y="173.99"/>
+<element name="X369" library="exp" package="PAD" value="" x="15.24" y="151.13"/>
+<element name="X370" library="exp" package="PAD" value="" x="15.24" y="173.99"/>
+<element name="X371" library="exp" package="PAD" value="" x="17.145" y="151.13"/>
+<element name="X372" library="exp" package="PAD" value="" x="17.145" y="173.99"/>
+<element name="X373" library="exp" package="PAD" value="" x="19.05" y="151.13"/>
+<element name="X374" library="exp" package="PAD" value="" x="19.05" y="173.99"/>
+<element name="X375" library="exp" package="PAD" value="" x="20.955" y="151.13"/>
+<element name="X376" library="exp" package="PAD" value="" x="20.955" y="173.99"/>
+<element name="X377" library="exp" package="PAD" value="" x="22.86" y="151.13"/>
+<element name="X378" library="exp" package="PAD" value="" x="22.86" y="173.99"/>
+<element name="X379" library="exp" package="PAD" value="" x="24.765" y="151.13"/>
+<element name="X380" library="exp" package="PAD" value="" x="24.765" y="173.99"/>
+<element name="X381" library="exp" package="PAD" value="" x="26.67" y="151.13"/>
+<element name="X382" library="exp" package="PAD" value="" x="26.67" y="173.99"/>
+<element name="X383" library="exp" package="PAD" value="" x="28.575" y="151.13"/>
+<element name="X384" library="exp" package="PAD" value="" x="28.575" y="173.99"/>
+<element name="X385" library="exp" package="PAD" value="" x="30.48" y="151.13"/>
+<element name="X386" library="exp" package="PAD" value="" x="30.48" y="173.99"/>
+<element name="X387" library="exp" package="PAD" value="" x="32.385" y="151.13"/>
+<element name="X388" library="exp" package="PAD" value="" x="32.385" y="173.99"/>
+<element name="X389" library="exp" package="PAD" value="" x="34.29" y="151.13"/>
+<element name="X390" library="exp" package="PAD" value="" x="34.29" y="173.99"/>
+<element name="X391" library="exp" package="PAD" value="" x="36.195" y="151.13"/>
+<element name="X392" library="exp" package="PAD" value="" x="36.195" y="173.99"/>
+<element name="X393" library="exp" package="PAD" value="" x="38.1" y="151.13"/>
+<element name="X394" library="exp" package="PAD" value="" x="38.1" y="173.99"/>
+<element name="X395" library="exp" package="PAD" value="" x="3.81" y="153.035"/>
+<element name="X396" library="exp" package="PAD" value="" x="38.1" y="153.035"/>
+<element name="X397" library="exp" package="PAD" value="" x="3.81" y="154.94"/>
+<element name="X398" library="exp" package="PAD" value="" x="38.1" y="154.94"/>
+<element name="X399" library="exp" package="PAD" value="" x="3.81" y="156.845"/>
+<element name="X400" library="exp" package="PAD" value="" x="38.1" y="156.845"/>
+<element name="X401" library="exp" package="PAD" value="" x="3.81" y="158.75"/>
+<element name="X402" library="exp" package="PAD" value="" x="38.1" y="158.75"/>
+<element name="X403" library="exp" package="PAD" value="" x="3.81" y="160.655"/>
+<element name="X404" library="exp" package="PAD" value="" x="38.1" y="160.655"/>
+<element name="X405" library="exp" package="PAD" value="" x="3.81" y="162.56"/>
+<element name="X406" library="exp" package="PAD" value="" x="38.1" y="162.56"/>
+<element name="X407" library="exp" package="PAD" value="" x="3.81" y="164.465"/>
+<element name="X408" library="exp" package="PAD" value="" x="38.1" y="164.465"/>
+<element name="X409" library="exp" package="PAD" value="" x="3.81" y="166.37"/>
+<element name="X410" library="exp" package="PAD" value="" x="38.1" y="166.37"/>
+<element name="X411" library="exp" package="PAD" value="" x="3.81" y="168.275"/>
+<element name="X412" library="exp" package="PAD" value="" x="38.1" y="168.275"/>
+<element name="X413" library="exp" package="PAD" value="" x="3.81" y="170.18"/>
+<element name="X414" library="exp" package="PAD" value="" x="38.1" y="170.18"/>
+<element name="X415" library="exp" package="PAD" value="" x="3.81" y="172.085"/>
+<element name="X416" library="exp" package="PAD" value="" x="38.1" y="172.085"/>
+<element name="X417" library="exp" package="PAD" value="" x="13.335" y="162.56"/>
+<element name="X418" library="exp" package="PAD" value="" x="11.43" y="162.56"/>
+<element name="X419" library="exp" package="PAD" value="" x="9.525" y="162.56"/>
+<element name="X420" library="exp" package="PAD" value="" x="7.62" y="162.56"/>
+<element name="X421" library="exp" package="PAD" value="" x="5.715" y="162.56"/>
+<element name="X422" library="exp" package="PAD" value="" x="21.717" y="162.56"/>
+<element name="X423" library="exp" package="PAD" value="" x="23.622" y="162.56"/>
+<element name="X424" library="exp" package="PAD" value="" x="25.527" y="162.56"/>
+<element name="X425" library="exp" package="PAD" value="" x="27.432" y="162.56"/>
+<element name="X426" library="exp" package="PAD" value="" x="29.337" y="162.56"/>
+<element name="X427" library="exp" package="PAD" value="" x="31.242" y="162.56"/>
+<element name="X428" library="exp" package="PAD" value="" x="33.147" y="162.56"/>
+<element name="X429" library="exp" package="PAD" value="" x="35.052" y="162.56"/>
+<element name="X430" library="exp" package="PAD" value="" x="36.957" y="162.56"/>
+</elements>
+<signals>
+<signal name="C2L12">
+<contactref element="C2L12_0" pad="1"/>
+<contactref element="C2L12_1" pad="1"/>
+<contactref element="C2L12_2" pad="1"/>
+</signal>
+<signal name="X2L12">
+<contactref element="X2L12_0" pad="1"/>
+<contactref element="X2L12_1" pad="1"/>
+</signal>
+<signal name="C3L12">
+<contactref element="C3L12_0" pad="1"/>
+<contactref element="C3L12_1" pad="1"/>
+<contactref element="C3L12_2" pad="1"/>
+<contactref element="C3L12_3" pad="1"/>
+</signal>
+<signal name="X3L12">
+<contactref element="X3L12_0" pad="1"/>
+<contactref element="X3L12_1" pad="1"/>
+</signal>
+<signal name="C4L12">
+<contactref element="C4L12_0" pad="1"/>
+<contactref element="C4L12_1" pad="1"/>
+<contactref element="C4L12_2" pad="1"/>
+<contactref element="C4L12_3" pad="1"/>
+<contactref element="C4L12_4" pad="1"/>
+</signal>
+<signal name="X4L12">
+<contactref element="X4L12_0" pad="1"/>
+<contactref element="X4L12_1" pad="1"/>
+</signal>
+<signal name="C6L12">
+<contactref element="C6L12_0" pad="1"/>
+<contactref element="C6L12_1" pad="1"/>
+<contactref element="C6L12_2" pad="1"/>
+<contactref element="C6L12_3" pad="1"/>
+<contactref element="C6L12_4" pad="1"/>
+<contactref element="C6L12_5" pad="1"/>
+<contactref element="C6L12_6" pad="1"/>
+</signal>
+<signal name="X6L12">
+<contactref element="X6L12_0" pad="1"/>
+<contactref element="X6L12_1" pad="1"/>
+</signal>
+<signal name="C6L30">
+<contactref element="C6L30_0" pad="1"/>
+<contactref element="C6L30_1" pad="1"/>
+<contactref element="C6L30_2" pad="1"/>
+<contactref element="C6L30_3" pad="1"/>
+<contactref element="C6L30_4" pad="1"/>
+<contactref element="C6L30_5" pad="1"/>
+<contactref element="C6L30_6" pad="1"/>
+</signal>
+<signal name="X6L30">
+<contactref element="X6L30_0" pad="1"/>
+<contactref element="X6L30_1" pad="1"/>
+</signal>
+<signal name="C2L6">
+<contactref element="C2L6_0" pad="1"/>
+<contactref element="C2L6_1" pad="1"/>
+<contactref element="C2L6_2" pad="1"/>
+</signal>
+<signal name="X2L6">
+<contactref element="X2L6_0" pad="1"/>
+<contactref element="X2L6_1" pad="1"/>
+</signal>
+
+</signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
+</board>
+</drawing>
+</eagle>

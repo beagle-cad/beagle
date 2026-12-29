@@ -1,0 +1,9 @@
+# base: pair.brd
+GRID MM;
+SET WIRE_BEND 1;
+LAYER 21;
+LINE (60 0) (63 10);
+SET WIRE_BEND 1;
+LINE (70 0) (80 3);
+SET WIRE_BEND 3;
+LINE (90 0) (93 10);

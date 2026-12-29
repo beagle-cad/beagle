@@ -1,0 +1,6 @@
+# base: variant.sch
+# file: variant.brd
+# also: variant.brd
+VARIANT '';
+NAME R2 R7;
+VARIANT V1;

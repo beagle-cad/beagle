@@ -1,0 +1,5 @@
+# base: synth-base.brd
+# MOVE typed at the GND via by C2, where one track ends (paramctl
+# move-via: Eagle takes the track, its ends kept).
+GRID MM;
+MOVE (38 63) (40.54 63);

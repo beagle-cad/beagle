@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+EDIT NEW.pac;
+GRID MM;
+SMDARRAY LR S 1 6 4 1 MM ON ON ON OFF;

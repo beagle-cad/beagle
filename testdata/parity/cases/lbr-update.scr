@@ -1,0 +1,3 @@
+# base: beagle-test.lbr
+# file: upd/beagle-test.lbr
+UPDATE '%WORK%/upd/beagle-test.lbr';

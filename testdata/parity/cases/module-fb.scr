@@ -1,0 +1,12 @@
+# base: module-pair.sch
+# file: beagle-test.lbr
+# also: module-pair.brd
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+EDIT SUB.mod;
+ADD R@beagle-test (60.96 40.64);
+NET (66.04 40.64) (80 40.64);
+NAME R1 R7;
+VALUE R7 10k;
+EDIT .s1;
+NAME 'SUB2' 'SX';

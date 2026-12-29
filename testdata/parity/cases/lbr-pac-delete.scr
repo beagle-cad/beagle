@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+EDIT DIP2.pac;
+GRID MM;
+DELETE (2.54 0);

@@ -1,0 +1,64 @@
+#usage "Beagle's board probe: prints the board's objects and their members "
+       "(internal units) to the file given as the argument, one line each, "
+       "for comparing Beagle's User Language with Eagle's (tools/ulpcmp)."
+
+void wire(string what, UL_WIRE W)
+{
+  printf("%s wire %d %d %d %d w%d l%d s%d c%d curve %.4f", what, W.x1, W.y1, W.x2, W.y2, W.width, W.layer, W.style, W.cap, W.curve);
+  if (W.arc)
+    printf(" arc %d %d %d %d r%d c(%d %d) a %.4f %.4f", W.arc.x1, W.arc.y1, W.arc.x2, W.arc.y2, W.arc.radius, W.arc.xc, W.arc.yc, W.arc.angle1, W.arc.angle2);
+  printf("\n");
+}
+
+void text(string what, UL_TEXT T)
+{
+  printf("%s text '%s' %d %d s%d l%d a%.1f m%d sp%d f%d r%d al%d\n", what, T.value, T.x, T.y, T.size, T.layer, T.angle, T.mirror, T.spin, T.font, T.ratio, T.align);
+}
+
+void contact(string what, UL_CONTACT C)
+{
+  printf("%s contact %s %d %d sig '%s'", what, C.name, C.x, C.y, C.signal);
+  if (C.pad)
+    printf(" pad d%d dr%d sh%d a%.1f f%d el%d", C.pad.diameter[LAYER_TOP], C.pad.drill, C.pad.shape[LAYER_TOP], C.pad.angle, C.pad.flags, C.pad.elongation);
+  if (C.smd)
+    printf(" smd %d %d l%d r%d a%.1f f%d", C.smd.dx, C.smd.dy, C.smd.layer, C.smd.roundness, C.smd.angle, C.smd.flags);
+  printf("\n");
+}
+
+board(B) {
+  output(argv[1], "wt") {
+    printf("area %d %d %d %d\n", B.area.x1, B.area.y1, B.area.x2, B.area.y2);
+    printf("grid %d %f %d %d\n", B.grid.unit, B.grid.distance, B.grid.on, B.grid.multiple);
+    printf("headline '%s'\n", B.headline);
+    B.layers(L) printf("layer %d '%s' c%d f%d v%d u%d\n", L.number, L.name, L.color, L.fill, L.visible, L.used);
+    B.classes(C) printf("class %d '%s' w%d d%d\n", C.number, C.name, C.width, C.drill);
+    B.attributes(A) printf("attribute %s '%s'\n", A.name, A.value);
+    B.wires(W) wire("plain", W);
+    B.texts(T) text("plain", T);
+    B.circles(C) printf("plain circle %d %d r%d w%d l%d\n", C.x, C.y, C.radius, C.width, C.layer);
+    B.rectangles(R) printf("plain rect %d %d %d %d l%d a%.1f\n", R.x1, R.y1, R.x2, R.y2, R.layer, R.angle);
+    B.holes(H) printf("plain hole %d %d d%d\n", H.x, H.y, H.drill);
+    B.polygons(P) printf("plain polygon l%d w%d i%d r%d o%d\n", P.layer, P.width, P.isolate, P.rank, P.orphans);
+    B.elements(E) {
+      printf("element %s '%s' pkg %s %d %d a%.1f m%d sm%d sp%d lk%d pop%d\n", E.name, E.value, E.footprint.name, E.x, E.y, E.angle, E.mirror, E.smashed, E.spin, E.locked, E.populate);
+      E.attributes(A) printf("  attribute %s '%s' d%d\n", A.name, A.value, A.display);
+      E.texts(T) text("  ", T);
+      E.footprint.contacts(C) contact("  ", C);
+      E.footprint.wires(W) wire("  pkg", W);
+      E.footprint.texts(T) text("  pkg", T);
+      E.footprint.circles(C) printf("  pkg circle %d %d r%d w%d l%d\n", C.x, C.y, C.radius, C.width, C.layer);
+      E.footprint.rectangles(R) printf("  pkg rect %d %d %d %d l%d a%.1f\n", R.x1, R.y1, R.x2, R.y2, R.layer, R.angle);
+      E.footprint.holes(H) printf("  pkg hole %d %d d%d\n", H.x, H.y, H.drill);
+    }
+    B.signals(S) {
+      printf("signal %s class %d aw%d\n", S.name, S.class.number, S.airwireshidden);
+      S.contactrefs(C) printf("  contactref %s %s\n", C.element.name, C.contact.name);
+      S.wires(W) wire("  ", W);
+      S.vias(V) printf("  via %d %d d%d dr%d %d-%d sh%d f%d\n", V.x, V.y, V.diameter[LAYER_TOP], V.drill, V.start, V.end, V.shape[LAYER_TOP], V.flags);
+      S.polygons(P) {
+        printf("  polygon l%d w%d i%d r%d s%d p%d o%d th%d\n", P.layer, P.width, P.isolate, P.rank, P.spacing, P.pour, P.orphans, P.thermals);
+        P.wires(W) wire("    outline", W);
+      }
+    }
+  }
+}

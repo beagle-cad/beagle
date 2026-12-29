@@ -1,0 +1,258 @@
+library 'beagle-test.lbr' grid 3 0.100000
+layer 1 'Top' c4 f1 v1 u1
+layer 2 'Route2' c16 f1 v1 u0
+layer 3 'Route3' c17 f1 v1 u0
+layer 4 'Route4' c18 f1 v1 u0
+layer 5 'Route5' c19 f1 v1 u0
+layer 6 'Route6' c25 f1 v1 u0
+layer 7 'Route7' c26 f1 v1 u0
+layer 8 'Route8' c27 f1 v1 u0
+layer 9 'Route9' c28 f1 v1 u0
+layer 10 'Route10' c29 f1 v1 u0
+layer 11 'Route11' c30 f1 v1 u0
+layer 12 'Route12' c20 f1 v1 u0
+layer 13 'Route13' c21 f1 v1 u0
+layer 14 'Route14' c22 f1 v1 u0
+layer 15 'Route15' c23 f1 v1 u0
+layer 16 'Bottom' c1 f1 v1 u0
+layer 17 'Pads' c2 f1 v1 u1
+layer 18 'Vias' c2 f1 v1 u0
+layer 19 'Unrouted' c6 f1 v1 u0
+layer 20 'Dimension' c15 f1 v1 u0
+layer 21 'tPlace' c7 f1 v1 u1
+layer 22 'bPlace' c7 f1 v1 u0
+layer 23 'tOrigins' c15 f1 v1 u0
+layer 24 'bOrigins' c15 f1 v1 u0
+layer 25 'tNames' c7 f1 v1 u1
+layer 26 'bNames' c7 f1 v1 u0
+layer 27 'tValues' c7 f1 v1 u1
+layer 28 'bValues' c7 f1 v1 u0
+layer 29 'tStop' c7 f3 v1 u1
+layer 30 'bStop' c7 f6 v1 u1
+layer 31 'tCream' c7 f4 v1 u1
+layer 32 'bCream' c7 f5 v1 u0
+layer 33 'tFinish' c6 f3 v1 u0
+layer 34 'bFinish' c6 f6 v1 u0
+layer 35 'tGlue' c7 f4 v1 u0
+layer 36 'bGlue' c7 f5 v1 u0
+layer 37 'tTest' c7 f1 v1 u0
+layer 38 'bTest' c7 f1 v1 u0
+layer 39 'tKeepout' c4 f11 v1 u0
+layer 40 'bKeepout' c1 f11 v1 u0
+layer 41 'tRestrict' c4 f10 v1 u0
+layer 42 'bRestrict' c1 f10 v1 u0
+layer 43 'vRestrict' c2 f10 v1 u0
+layer 44 'Drills' c7 f1 v1 u1
+layer 45 'Holes' c7 f1 v1 u0
+layer 46 'Milling' c3 f1 v1 u0
+layer 47 'Measures' c7 f1 v1 u0
+layer 48 'Document' c7 f1 v1 u0
+layer 49 'Reference' c7 f1 v1 u0
+layer 50 'dxf' c7 f1 v1 u0
+layer 51 'tDocu' c7 f1 v1 u1
+layer 52 'bDocu' c7 f1 v1 u0
+layer 53 'tGND_GNDA' c7 f9 v1 u0
+layer 54 'bGND_GNDA' c1 f9 v1 u0
+layer 56 'wert' c7 f1 v1 u0
+layer 57 'tCAD' c7 f1 v1 u0
+layer 59 'tCarbon' c7 f1 v1 u0
+layer 60 'bCarbon' c7 f1 v1 u0
+layer 88 'SimResults' c9 f1 v0 u0
+layer 89 'SimProbes' c9 f1 v0 u0
+layer 90 'Modules' c5 f1 v1 u0
+layer 91 'Nets' c2 f1 v1 u0
+layer 92 'Busses' c1 f1 v1 u0
+layer 93 'Pins' c2 f1 v0 u1
+layer 94 'Symbols' c4 f1 v1 u1
+layer 95 'Names' c7 f1 v1 u1
+layer 96 'Values' c7 f1 v1 u1
+layer 97 'Info' c7 f1 v1 u0
+layer 98 'Guide' c6 f1 v1 u0
+layer 99 'SpiceOrder' c7 f1 v1 u0
+layer 100 'Muster' c7 f1 v1 u0
+layer 101 'Patch_Top' c12 f4 v1 u0
+layer 102 'Vscore' c7 f1 v1 u0
+layer 103 'tMap' c7 f1 v1 u0
+layer 104 'Name' c7 f1 v1 u0
+layer 105 'tPlate' c7 f1 v1 u0
+layer 106 'bPlate' c7 f1 v1 u0
+layer 107 'Crop' c7 f1 v1 u0
+layer 108 'tplace-old' c10 f1 v1 u0
+layer 109 'ref-old' c11 f1 v1 u0
+layer 110 'fp0' c7 f1 v0 u0
+layer 111 'LPC17xx' c7 f1 v0 u0
+layer 112 'tSilk' c7 f1 v0 u0
+layer 113 'IDFDebug' c4 f1 v0 u0
+layer 114 'Badge_Outline' c7 f1 v1 u0
+layer 115 'ReferenceISLANDS' c7 f1 v1 u0
+layer 116 'Patch_BOT' c9 f4 v1 u0
+layer 117 'PM_Ref' c7 f1 v1 u0
+layer 118 'Rect_Pads' c7 f1 v1 u0
+layer 119 'PF_Ref' c7 f1 v1 u0
+layer 120 'WFL_Ref' c7 f1 v1 u0
+layer 121 '_tsilk' c7 f1 v1 u0
+layer 122 '_bsilk' c7 f1 v1 u0
+layer 123 'tTestmark' c7 f1 v0 u0
+layer 124 'bTestmark' c7 f1 v0 u0
+layer 125 '_tNames' c7 f1 v1 u0
+layer 126 '_bNames' c7 f1 v0 u0
+layer 127 '_tValues' c7 f1 v0 u0
+layer 128 '_bValues' c7 f1 v0 u0
+layer 129 'Mask' c7 f1 v1 u0
+layer 130 'SMDSTROOK' c7 f1 v1 u0
+layer 131 'tAdjust' c7 f1 v0 u0
+layer 132 'bAdjust' c7 f1 v0 u0
+layer 133 'bottom_silk' c7 f1 v1 u0
+layer 134 'silk_top' c7 f1 v1 u0
+layer 135 'silk_bottom' c7 f1 v1 u0
+layer 136 'silktop' c7 f1 v1 u0
+layer 137 'silkbottom' c7 f1 v1 u0
+layer 144 'Drill_legend' c7 f1 v1 u0
+layer 145 'DrillLegend_01-16' c7 f1 v1 u0
+layer 146 'DrillLegend_01-20' c7 f1 v1 u0
+layer 150 'Notes' c7 f1 v0 u0
+layer 151 'HeatSink' c7 f1 v1 u0
+layer 152 '_bDocu' c7 f1 v0 u0
+layer 153 'FabDoc1' c7 f1 v0 u0
+layer 154 'FabDoc2' c7 f1 v0 u0
+layer 155 'FabDoc3' c7 f1 v0 u0
+layer 199 'Contour' c7 f1 v1 u0
+layer 200 '200bmp' c1 f10 v1 u0
+layer 201 '201bmp' c2 f10 v1 u0
+layer 202 '202bmp' c3 f10 v1 u0
+layer 203 '203bmp' c4 f10 v1 u0
+layer 204 '204bmp' c5 f10 v1 u0
+layer 205 '205bmp' c6 f10 v1 u0
+layer 206 '206bmp' c7 f10 v1 u0
+layer 207 '207bmp' c8 f10 v1 u0
+layer 208 '208bmp' c9 f10 v1 u0
+layer 209 '209bmp' c7 f1 v1 u0
+layer 210 '210bmp' c7 f1 v1 u0
+layer 211 '211bmp' c7 f1 v1 u0
+layer 212 '212bmp' c7 f1 v1 u0
+layer 213 '213bmp' c7 f1 v1 u0
+layer 214 '214bmp' c7 f1 v1 u0
+layer 215 '215bmp' c7 f1 v1 u0
+layer 216 '216bmp' c7 f1 v1 u0
+layer 217 '217bmp' c18 f1 v1 u0
+layer 218 '218bmp' c19 f1 v1 u0
+layer 219 '219bmp' c20 f1 v1 u0
+layer 220 '220bmp' c21 f1 v1 u0
+layer 221 '221bmp' c22 f1 v1 u0
+layer 222 '222bmp' c23 f1 v1 u0
+layer 223 '223bmp' c24 f1 v1 u0
+layer 224 '224bmp' c25 f1 v1 u0
+layer 225 '225bmp' c7 f1 v1 u0
+layer 226 '226bmp' c7 f1 v1 u0
+layer 227 '227bmp' c7 f1 v1 u0
+layer 228 '228bmp' c7 f1 v1 u0
+layer 229 '229bmp' c7 f1 v1 u0
+layer 230 '230bmp' c7 f1 v1 u0
+layer 231 '231bmp' c7 f1 v1 u0
+layer 232 'Eagle3D_PG2' c7 f1 v1 u0
+layer 233 'Eagle3D_PG3' c7 f1 v1 u0
+layer 248 'Housing' c7 f1 v0 u0
+layer 249 'Edge' c7 f1 v0 u0
+layer 250 'Descript' c3 f1 v1 u0
+layer 251 'SMDround' c12 f11 v1 u0
+layer 254 'cooling' c7 f1 v1 u0
+layer 255 'routoute' c7 f1 v1 u0
+footprint DIL14 'Test 14-pin DIP.' area -3007360 -1702784 2869184 1702784
+  contact 1 -2438400 -1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 2 -1625600 -1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 3 -812800 -1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 4 0 -1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 5 812800 -1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 6 1625600 -1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 7 2438400 -1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 8 2438400 1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 9 1625600 1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 10 812800 1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 11 0 1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 12 -812800 1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 13 -1625600 1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+  contact 14 -2438400 1219200 pad d418560 dr256000 sh3 a90.0 f5 el100
+   wire -2844800 -812800 2844800 -812800 w48768 l21 s0 curve 0.0000
+   wire 2844800 -812800 2844800 812800 w48768 l21 s0 curve 0.0000
+   wire 2844800 812800 -2844800 812800 w48768 l21 s0 curve 0.0000
+   wire -2844800 812800 -2844800 -812800 w48768 l21 s0 curve 0.0000
+  text '>NAME' -2844800 1016000 s406400 l25 a0.0 r8
+  text '>VALUE' -2844800 -1422400 s406400 l27 a0.0 r8
+footprint DIP2 '' area -837184 -430784 837184 430784
+  contact 1 -406400 0 pad d418560 dr256000 sh1 a0.0 f5 el0
+  contact 2 406400 0 pad d418560 dr256000 sh0 a0.0 f5 el0
+   wire -812800 406400 812800 406400 w48768 l21 s0 curve 0.0000
+   wire 812800 406400 812800 -406400 w48768 l21 s0 curve 0.0000
+   wire 812800 -406400 -812800 -406400 w48768 l21 s0 curve 0.0000
+   wire -812800 -406400 -812800 406400 w48768 l21 s0 curve 0.0000
+footprint R0805 'Test resistor footprint.' area -568960 -975360 1934114 991616
+  contact 1 -304000 0 smd 416000 480000 l1 r0 a0.0 f7
+  contact 2 304000 0 smd 416000 480000 l1 r0 a0.0 f7
+   wire -131200 203200 131200 203200 w48768 l51 s0 curve 0.0000
+   wire -131200 -203200 131200 -203200 w48768 l51 s0 curve 0.0000
+  text '>NAME' -406400 406400 s406400 l25 a0.0 r8
+  text '>VALUE' -406400 -812800 s406400 l27 a0.0 r8
+symbol C area -2194560 -1408853 2461635 1510182
+  pin 1 dir6 fn0 len0 vis0 swap1 -812800 0 a0.0
+  pin 2 dir6 fn0 len0 vis0 swap1 812800 0 a180.0
+   wire -203200 -487680 -203200 487680 w81280 l94 s0 curve 0.0000
+   wire 203200 -487680 203200 487680 w81280 l94 s0 curve 0.0000
+  text '>NAME' -812800 690880 s568960 l95 a0.0
+  text '>VALUE' -812800 -1219200 s568960 l96 a0.0
+symbol GND area -1002453 -1002453 2461635 2194560
+  pin GND dir8 fn0 len1 vis0 swap0 0 812800 a270.0
+   wire -609600 0 609600 0 w81280 l94 s0 curve 0.0000
+  text '>VALUE' -812800 -812800 s568960 l96 a0.0
+symbol NAND area -4632960 -2628053 4632960 2648102
+  pin I0 dir1 fn0 len2 vis1 swap1 -3251200 812800 a0.0
+  pin I1 dir1 fn0 len2 vis1 swap1 -3251200 -812800 a0.0
+  pin O dir2 fn1 len2 vis1 swap0 3251200 0 a180.0
+   wire -1625600 1625600 0 1625600 w130048 l94 s0 curve 0.0000
+   wire 0 1625600 1625600 0 w130048 l94 s0 curve 0.0000
+   wire 1625600 0 0 -1625600 w130048 l94 s0 curve 0.0000
+   wire 0 -1625600 -1625600 -1625600 w130048 l94 s0 curve 0.0000
+   wire -1625600 -1625600 -1625600 1625600 w130048 l94 s0 curve 0.0000
+  text '>NAME' -1625600 1828800 s568960 l95 a0.0
+  text '>VALUE' -1625600 -2438400 s568960 l96 a0.0
+symbol PWRN area -601472 -3820160 2608113 3820160
+  pin GND dir5 fn0 len2 vis1 swap0 0 -2438400 a90.0
+  pin VCC dir5 fn0 len2 vis1 swap0 0 2438400 a270.0
+  text '>NAME' -406400 -406400 s568960 l95 a0.0
+symbol R area -3007360 -1246293 3007360 1298854
+  pin 1 dir6 fn0 len1 vis0 swap1 -1625600 0 a0.0
+  pin 2 dir6 fn0 len1 vis0 swap1 1625600 0 a180.0
+   wire -812800 284480 812800 284480 w81280 l94 s0 curve 0.0000
+   wire 812800 284480 812800 -284480 w81280 l94 s0 curve 0.0000
+   wire 812800 -284480 -812800 -284480 w81280 l94 s0 curve 0.0000
+   wire -812800 -284480 -812800 284480 w81280 l94 s0 curve 0.0000
+  text '>NAME' -1219200 479552 s568960 l95 a0.0
+  text '>VALUE' -1219200 -1056640 s568960 l96 a0.0
+deviceset 7400 prefix 'IC' value 'Off' 'Test dual NAND gate.'
+  gate A sym NAND add2 swap1 0 3251200
+  gate B sym NAND add2 swap1 0 -3251200
+  gate P sym PWRN add3 swap0 8128000 0
+  device 'N' pkg 'DIL14' tech 'HC LS'
+    connect A.I0 1
+    connect A.I1 2
+    connect A.O 3
+    connect B.I0 4
+    connect B.I1 5
+    connect B.O 6
+    connect P.GND 7
+    connect P.VCC 14
+deviceset C prefix 'C' value 'On' ''
+  gate G$1 sym C add2 swap0 0 0
+  device '-0805' pkg 'R0805' tech ''''
+    connect G$1.1 1
+    connect G$1.2 2
+  device '-DIP' pkg 'DIP2' tech ''''
+    connect G$1.1 1
+    connect G$1.2 2
+deviceset GND prefix 'GND' value 'Off' ''
+  gate 1 sym GND add2 swap0 0 0
+  device '''' pkg '' tech ''''
+deviceset R prefix 'R' value 'On' ''
+  gate G$1 sym R add2 swap0 0 0
+  device '''' pkg 'R0805' tech ''''
+    connect G$1.1 1
+    connect G$1.2 2

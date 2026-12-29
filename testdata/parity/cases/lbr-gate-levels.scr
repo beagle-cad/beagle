@@ -1,0 +1,7 @@
+# base: empty.lbr
+# file: beagle-test.lbr
+COPY 7400.dev@%WORK%/beagle-test.lbr;
+EDIT 7400.dev;
+GRID MM;
+CHANGE ADDLEVEL MUST (0 10.16);
+CHANGE SWAPLEVEL 2 (0 -10.16);

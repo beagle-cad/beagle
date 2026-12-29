@@ -1,0 +1,38 @@
+# Eagle's Net classes dialog, Classes tab, on the synthetic board (its
+# class POWER, its nets CLK, SE..., IRQ): selecting a class, moving nets
+# between "No Member" and "Member" (> < >> <<), the search fields, Add and
+# Remove; then OK and WRITE (the saved file shows the result).
+wait  -
+activate
+click Edit:
+type CLASS
+key enter
+wait Net classes
+activate
+click ListItem:POWER
+dump 01-pwr.txt
+click ListItem:CLK
+dump 02-clk-selected.txt
+click Button:>
+dump 03-clk-moved.txt
+click ListItem:CLK
+click Button:<
+dump 04-clk-back.txt
+set Edit:#1 = SE
+dump 05-search-se.txt
+snap 05-search-se.png
+set Edit:#1 =
+click ListItem:IRQ
+click Button:>
+click Button:Add
+dump 06-added.txt
+snap 06-added.png
+click Button:Remove
+dump 07-removed.txt
+click Button:OK
+wait  -
+activate
+click Edit:
+type WRITE;
+key enter
+sleep 2000

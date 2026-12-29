@@ -1,0 +1,3 @@
+Error
+1 Board - testdata\eagle-synth\ulpe2e\siwave\synth-base.brd
+Control Panel

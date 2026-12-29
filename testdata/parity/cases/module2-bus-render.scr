@@ -1,0 +1,11 @@
+# base: empty.sch
+GRID MM;
+EDIT SUB.mod;
+EDIT .s1;
+MODULE SUB (50.8 50.8);
+MODULE SUB R90 (127 50.8);
+PORT 'SUB1' 'D[0..1]' IN (30 50.8);
+PORT 'SUB1' 'E[0..3]' OUT (70 50.8);
+PORT 'SUB1' 'F[0..1]' IO (50.8 70);
+PORT 'SUB1' 'G[0..1]' PAS (50.8 30);
+PORT 'SUB1' 'H' IN (30 55.88);

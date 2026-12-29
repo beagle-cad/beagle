@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+EDIT DIP2.pac;
+DESCRIPTION 'Package <i>desc</i>';
+DESCRIPTION * 'Library desc';

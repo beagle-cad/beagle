@@ -1,0 +1,3 @@
+# base: variant.sch
+VARIANT '';
+COPY (25.4 25.4) (25.4 40.64);

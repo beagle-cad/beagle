@@ -1,0 +1,10 @@
+# base: module-sub.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+EDIT .s2;
+ADD R@beagle-test (20.32 20.32);
+ADD R@beagle-test (40.64 20.32);
+NET 'Q' (25.4 20.32) (35.56 20.32);
+EDIT .s2 SUB.m1;
+PREFIX 'ZZ';

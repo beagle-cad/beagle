@@ -1,0 +1,4 @@
+# base: synth-base.sch
+GRID MM;
+SMASH (S 251.46 154.94);
+SMASH (251.46 154.94);

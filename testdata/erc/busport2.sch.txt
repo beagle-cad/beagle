@@ -1,0 +1,3 @@
+E	1	0	119	No module bus existing for port D[0..1]	1	27635200	32512000	bus	D[0..1]				
+E	2	0	213	Direction 'in' of port D0 not compatible with pins on net within module	1	27635200	32512000	D0	in				
+E	2	0	214	Bus B[0..2] is not compatible with port D[0..1]	1	27635200	32512000	B[0..2]	D[0..1]				

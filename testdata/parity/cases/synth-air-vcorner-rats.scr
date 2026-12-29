@@ -1,0 +1,7 @@
+# base: synth-base.brd
+# MOVE takes the GND stub from C2's pad to its via by its middle (a V, as
+# synth-brd-move-via-one-pad without the CHANGE), then RATSNEST: do the
+# airwires end at the V's corner (a joint of two tracks)?
+GRID MM;
+MOVE (38 63) (40.54 63);
+RATSNEST;

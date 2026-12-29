@@ -1,0 +1,29 @@
+# NetScript
+# 
+# Exported from hier-amp.sch at 10/24/2026 1:40 PM
+# 
+# EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+# 
+Change Class 0;
+Signal 'AMP1:GND' 'AMP1:R2'  '2' \
+                  ;
+Change Class 0;
+Signal 'AMP1:N$1' 'AMP1:R2'  '1' \
+                  ;
+Change Class 0;
+Signal 'AMP2:GND' 'AMP2:R2'  '2' \
+                  ;
+Change Class 0;
+Signal 'AMP2:IN'  'AMP2:R1'  '1' \
+                  ;
+Change Class 0;
+Signal 'AMP2:N$1' 'AMP2:R2'  '1' \
+                  ;
+Change Class 0;
+Signal 'N$1'      'AMP1:R1'  '2' \
+                  'AMP2:R1'  '2' \
+                  ;
+Change Class 0;
+Signal 'SIG'      'AMP1:R1'  '1' \
+                  'R1'       '2' \
+                  ;

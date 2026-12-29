@@ -1,0 +1,20 @@
+# base: empty.sch
+# file: beagle-test.lbr
+# also: empty.brd
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+SET WIRE_BEND 2;
+ADD R@beagle-test (25.4 25.4);
+ADD R@beagle-test (50.8 25.4);
+ADD 7400LSN@beagle-test (0 50.8);
+ADD GND@beagle-test (66.04 15.24);
+NET (30.48 25.4) (45.72 25.4);
+NET (55.88 25.4) (66.04 25.4) (66.04 17.78);
+SET CONFIRM YES;
+BOARD;
+EDIT .brd;
+GRID MM;
+MOVE 'IC1' (20 20);
+MOVE 'R1' (40 20);
+MOVE 'R2' (50 20);
+RATSNEST;

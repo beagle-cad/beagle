@@ -1,0 +1,10 @@
+# base: empty.brd
+GRID MM;
+LAYER 1;
+SET WIRE_BEND 2;
+LINE 0.4 (0 0) (20 0) (20 20);
+SLICE R (10 -5) (10 5);
+LINE 0.4 (30 0) (50 0) (50 20);
+SLICE L (40 -5) (40 5);
+LINE 0.4 (0 30) (20 30) +90 (20 50);
+SLICE (0 40) (30 40);

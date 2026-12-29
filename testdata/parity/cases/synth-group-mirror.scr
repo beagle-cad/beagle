@@ -1,0 +1,7 @@
+# base: synth-base.brd
+GRID MM;
+DISPLAY ALL;
+GROUP (30 30) (50 30) (50 50) (30 50) (>30 30);
+MIRROR (>40 40);
+GROUP ALL;
+MOVE (>50 50) (55 55);

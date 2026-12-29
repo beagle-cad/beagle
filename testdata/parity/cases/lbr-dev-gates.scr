@@ -1,0 +1,10 @@
+# base: beagle-test.lbr
+EDIT NEW.dev;
+GRID MM;
+ADD R 'G1' Next 0 (0 0);
+ADD NAND (10 0);
+ADD NAND Must 1 (20 0);
+ADD PWRN Request (30 0);
+ADD NAND Can 2 R90 (40 0);
+ADD NAND Always (50 0);
+NAME 'Z' (10 0);

@@ -1,0 +1,16 @@
+E	1	0	104	POWER pin K12 P connected to I2	1	16256000	40640000	K12	P	I2			
+E	1	0	103	NC pin K14 P connected to I3	1	16256000	48768000	K14	P	I3			
+E	2	0	209	Only INPUT pins on net I4	1	8128000	56896000	I4					
+E	1	0	106	Only one pin on net I4	1	8128000	56896000	I4					
+E	1	0	106	Only one pin on net T1	1	8128000	8128000	T1					
+E	2	0	209	Only INPUT pins on net VCC	1	8128000	32512000	VCC					
+E	1	0	106	Only one pin on net VCC	1	8128000	32512000	VCC					
+E	1	0	106	Only one pin on net VCC	1	16256000	32512000	VCC					
+E	1	0	108	Missing junction in net B0	1	8128000	65024000	B0					
+E	1	0	108	Missing junction in net B1	1	8128000	73152000	B1					
+E	1	0	108	Missing junction in net B2	1	8128000	81280000	B2					
+E	1	0	108	Missing junction in net B3	1	8128000	89408000	B3					
+E	1	0	111	Net T1 overlaps pin	1	16256000	8128000	T1					
+E	1	0	111	Net T2 overlaps pin	1	16662400	16256000	T2					
+E	1	0	111	Net T3 overlaps pin	1	16662400	24384000	T3					
+E	1	0	111	Net T3 overlaps pin	1	16662400	24384000	T3					

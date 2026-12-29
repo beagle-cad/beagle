@@ -1,0 +1,9 @@
+# base: synth-base.brd
+# As synth-brd-move-wire-junction on free ground: the branch end and a 45
+# degree neighbour shorter than the move at the other end.
+GRID MM;
+LAYER 1;
+SET WIRE_BEND 2;
+LINE 'X' 0.254 (152.5 147.5) (150 150) (150 151.7);
+LINE 'X' 0.254 (150 150) (138.5 150) (136.92 151.58) (136.92 157.5);
+MOVE (144.25 150) (146.79 152.54);

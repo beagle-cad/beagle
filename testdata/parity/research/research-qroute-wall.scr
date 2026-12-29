@@ -1,0 +1,5 @@
+# base: pair.brd
+GRID MM;
+LAYER 1;
+LINE 'OBST' 0.254 (45 15) (45 25);
+QROUTEAIRWIRE (43 20);

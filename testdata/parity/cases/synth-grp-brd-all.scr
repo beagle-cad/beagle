@@ -1,0 +1,4 @@
+# base: synth-base.brd
+GRID MM;
+GROUP ALL;
+NEWGROUP FOO 0;

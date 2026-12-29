@@ -1,0 +1,2 @@
+# base: pair.brd
+CHANGE WIDTH 0.3; CHANGE DRILL 0.5; FANOUT DEVICE R1;

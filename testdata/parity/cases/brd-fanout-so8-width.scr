@@ -1,0 +1,2 @@
+# base: fanout.brd
+CHANGE WIDTH 0.2; FANOUT DEVICE U1 ALTERNATE;

@@ -1,0 +1,7 @@
+# base: pair.sch
+# file: pair.brd
+# also: pair.brd
+VARIANT +V1;
+VARIANT V1;
+VARIANT V1 IC1 NOPOPULATE '' HC;
+VARIANT V1 IC1 POPULATE;

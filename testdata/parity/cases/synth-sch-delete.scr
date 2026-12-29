@@ -1,0 +1,4 @@
+# base: synth-base.sch
+GRID MM;
+DELETE R7;
+DELETE (31.75 104.14);

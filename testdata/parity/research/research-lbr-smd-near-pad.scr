@@ -1,0 +1,7 @@
+# base: beagle-test.lbr
+EDIT R0805.pac;
+GRID MM;
+PAD (5 5);
+SMD (5.3 5);
+LAYER 21;
+CIRCLE (20 20) (21 20);

@@ -1,0 +1,5 @@
+# base: beagle-test.lbr
+EDIT R0805.pac;
+GRID MM;
+LAYER 21;
+LINE 0.254 (0 0) (10 5);

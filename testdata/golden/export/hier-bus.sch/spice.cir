@@ -1,0 +1,35 @@
+* SpiceNetList
+* 
+* Exported from hier-bus.sch at 10/24/2026 2:56 PM
+* 
+* EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+* 
+.TEMP=25.000000
+* --------- .OPTIONS ---------
+* --------- .PARAMS ---------
+
+* --------- devices ---------
+_SUB3:R2 V,W1 
+_SUB1:R1 SUB1:A 
+_SUB2:R2 SUB2:D1 
+_SUB4:R2 U1 
+_SUB4:R1 SUB4:A 
+_SUB1:R2 SUB1:D1 
+_SUB2:R1 SUB2:A 
+_SUB3:R1 SUB3:A 
+
+* --------- simulation ---------
+.print DC V(U1) V(SUB2:D1) V(SUB1:A) V(SUB2:A) V(SUB4:A) V(SUB1:D1) V(V,W1) V(SUB3:A)
+.print AC V(U1) V(SUB2:D1) V(SUB1:A) V(SUB2:A) V(SUB4:A) V(SUB1:D1) V(V,W1) V(SUB3:A)
+.print TRAN V(U1) V(SUB2:D1) V(SUB1:A) V(SUB2:A) V(SUB4:A) V(SUB1:D1) V(V,W1) V(SUB3:A)
+.END
+
+
+
+
+
+
+
+
+
+

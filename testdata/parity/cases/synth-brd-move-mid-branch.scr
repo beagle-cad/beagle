@@ -1,0 +1,10 @@
+# base: synth-base.brd
+# A track moved by its middle, one end where two more tracks branch off.
+GRID MM;
+LAYER 1;
+SET WIRE_BEND 2;
+LINE 'X' 0.254 (150 150) (160 150);
+LINE 'X' 0.254 (160 150) (165 145);
+LINE 'X' 0.254 (160 150) (160 155);
+LINE 'X' 0.254 (150 150) (148 152) (148 160);
+MOVE (155 150) (155 152);

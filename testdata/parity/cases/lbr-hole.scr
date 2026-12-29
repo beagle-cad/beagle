@@ -1,0 +1,5 @@
+# base: beagle-test.lbr
+EDIT DIP2.pac;
+GRID MM;
+HOLE (5 5);
+HOLE 1.5 (8 5);

@@ -1,0 +1,3 @@
+# base: bgastudy-6-one.brd
+ATTRIBUTE U9 BGA '';
+AUTO BGA;

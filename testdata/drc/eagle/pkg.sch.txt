@@ -1,0 +1,11 @@
+E	1	0	101	Unconnected pin C1 1	1	18694400	13004800	C1	1				
+E	1	0	101	Unconnected pin C1 2	1	20320000	13004800	C1	2				
+E	1	0	101	Unconnected pin R1 1	1	6502400	8128000	R1	1				
+E	2	0	202	Unconnected INPUT pin IC1A I0	1	-3251200	17068800	IC1A	I0				
+E	2	0	202	Unconnected INPUT pin IC1A I1	1	-3251200	15443200	IC1A	I1				
+E	1	0	114	Part IC1 has uninvoked gate B with unconnected input pin I0	1	0	16266024	IC1	B	I0			
+E	1	0	114	Part IC1 has uninvoked gate B with unconnected input pin I1	1	0	16266024	IC1	B	I1			
+E	2	0	205	No SUPPLY for implicit POWER pin IC1P VCC	1	0	16266024	IC1P	VCC				
+E	1	0	113	Part R1 has no value	1	8128000	8476691	R1					
+E	1	0	113	Part R2 has no value	1	16256000	8476691	R2					
+E	1	0	113	Part C1 has no value	1	19507200	13004800	C1					

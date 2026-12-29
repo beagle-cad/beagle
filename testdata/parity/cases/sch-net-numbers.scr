@@ -1,0 +1,14 @@
+# base: empty.sch
+# file: beagle-test.lbr
+# Net numbers (Eagle 9.6.1): a first wire from a pin that ends on another
+# net joins that net and uses no number; a net whose first wire ends in the
+# open gets a number, which stays used when a later wire of the same NET
+# joins it to another unnamed net (that one keeps its name).
+GRID MM; SET WIRE_BEND 2;
+USE '%WORK%/beagle-test.lbr';
+ADD R@beagle-test R0 (0 0);
+NET (0 20) (10 20);
+NET (5.08 0) (10 20);
+NET (40 40) (50 40);
+NET (-5.08 0) (-10 -10) (40 40);
+NET (60 60) (70 60);

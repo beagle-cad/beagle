@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+EDIT NEW.pac;
+GRID MM;
+PADARRAY LR A 1 4 100 300 MIL ON ON ON OFF;

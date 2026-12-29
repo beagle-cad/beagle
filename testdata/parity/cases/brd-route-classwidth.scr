@@ -1,0 +1,7 @@
+# base: pair-class.brd
+# ROUTE on an airwire of class PWR (0.6 mm) after CHANGE WIDTH 0.3:
+# Eagle takes the class width (Auto set route width and drill off).
+GRID MM;
+SET WIRE_BEND 2;
+CHANGE WIDTH 0.3;
+ROUTE (40.95 20) (45 20);

@@ -1,0 +1,18 @@
+# base: empty.sch
+# file: beagle-test.lbr
+SET CONFIRM YES;
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+EDIT SUB.mod;
+BUS 'D[0..1]' (10.16 10.16) (10.16 40.64);
+ADD R@beagle-test (30.48 20.32);
+NET 'D0' (10.16 20.32) (25.4 20.32);
+ADD R@beagle-test (30.48 30.48);
+NET 'D1' (10.16 30.48) (25.4 30.48);
+NET 'A' (35.56 20.32) (45.72 20.32);
+EDIT .s1;
+MODULE SUB (50.8 50.8);
+PORT 'SUB1' 'D[0..1]' IN (35 50.8);
+PORT 'SUB1' 'A' (65 50.8);
+NET 'X0' (10.16 50.8) (30.48 50.8);
+NET 'X0' (71.12 40.64) (71.12 50.8);

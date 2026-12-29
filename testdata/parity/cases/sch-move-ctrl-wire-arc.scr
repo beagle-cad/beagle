@@ -1,0 +1,7 @@
+# base: empty.sch
+GRID MM;
+LAYER 94;
+LINE 0.254 (10 10) (30 10);
+MOVE (C 20 10) (20 15);
+RECT (40 40) (50 50);
+MOVE (C 50 50) (55 60);

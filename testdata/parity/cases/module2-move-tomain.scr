@@ -1,0 +1,4 @@
+# base: module-sub.sch
+GRID MM;
+EDIT SUB.m1 .s1;
+LAYER 200 MARK;

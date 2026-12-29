@@ -1,0 +1,42 @@
+# NetScript
+# 
+# Exported from hier-bus.sch at 10/24/2026 2:56 PM
+# 
+# EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+# 
+Change Class 0;
+Signal 'SUB1:A'   'SUB1:R1'  '2' \
+                  ;
+Change Class 0;
+Signal 'SUB1:D0'  'SUB1:R1'  '1' \
+                  ;
+Change Class 0;
+Signal 'SUB1:D1'  'SUB1:R2'  '1' \
+                  ;
+Change Class 0;
+Signal 'SUB2:A'   'SUB2:R1'  '2' \
+                  ;
+Change Class 0;
+Signal 'SUB2:D0'  'SUB2:R1'  '1' \
+                  ;
+Change Class 0;
+Signal 'SUB2:D1'  'SUB2:R2'  '1' \
+                  ;
+Change Class 0;
+Signal 'SUB3:A'   'SUB3:R1'  '2' \
+                  ;
+Change Class 0;
+Signal 'SUB4:A'   'SUB4:R1'  '2' \
+                  ;
+Change Class 0;
+Signal 'U0'       'SUB4:R1'  '1' \
+                  ;
+Change Class 0;
+Signal 'U1'       'SUB4:R2'  '1' \
+                  ;
+Change Class 0;
+Signal 'V,W0'     'SUB3:R1'  '1' \
+                  ;
+Change Class 0;
+Signal 'V,W1'     'SUB3:R2'  '1' \
+                  ;

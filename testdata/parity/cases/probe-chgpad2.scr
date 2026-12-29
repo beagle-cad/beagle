@@ -1,0 +1,3 @@
+# base: pair.brd
+GRID MM;
+CHANGE DRILL 1.2 (12.38 16.19);

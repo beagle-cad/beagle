@@ -1,0 +1,6 @@
+# base: synth-base.sch
+GRID MM;
+NET (5 5) (15 5);
+NET (5 15) (15 15);
+DELETE (100 100);
+UNDO;

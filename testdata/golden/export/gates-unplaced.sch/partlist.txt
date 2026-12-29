@@ -1,0 +1,11 @@
+Partlist
+
+Exported from gates-unplaced.sch at 10/24/2026 1:40 PM
+
+EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Assembly variant: 
+
+Part     Value          Device     Package  Library     Sheet
+
+IC1      7400LSN        7400LSN    DIL14    beagle-test 1

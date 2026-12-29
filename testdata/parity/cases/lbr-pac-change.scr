@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+EDIT DIP2.pac;
+GRID MM;
+CHANGE DRILL 1.0 (1.27 0);

@@ -1,0 +1,22 @@
+E	1	0	101	Unconnected pin K9 1	1	16256000	24384000	K9	1				
+E	1	0	101	Unconnected pin K9 2	1	19507200	24384000	K9	2				
+E	1	0	101	Unconnected pin K19 P	1	16256000	43891200	K19	P				
+E	1	0	108	Missing junction in net F2	1	13004800	32512000	F2					
+E	1	0	108	Missing junction in net G2	1	13004800	40640000	G2					
+E	1	0	108	Missing junction in net H2	1	13004800	48768000	H2					
+E	1	0	108	Missing junction in net L2	1	13004800	56896000	L2					
+E	1	0	108	Missing junction in net Q2	1	13004800	65024000	Q2					
+E	1	0	108	Missing junction in net V1	1	13004800	73152000	V1					
+E	1	0	110	Close but unconnected wires in nets CA and CB	1	16256000	8128000	CA	CB				
+E	1	0	110	Close but unconnected wires in nets ZA and AB	1	16256000	16256000	ZA	AB				
+E	1	0	110	Close but unconnected wires in nets F1 and F2	1	16256000	32512000	F1	F2				
+E	1	0	110	Close but unconnected wires in nets G2 and G1	1	16256000	40640000	G2	G1				
+E	1	0	110	Close but unconnected wires in nets G2 and G1	1	16256000	40640000	G2	G1				
+E	1	0	110	Close but unconnected wires in nets G1 and G2	1	16256000	40640000	G1	G2				
+E	1	0	110	Close but unconnected wires in nets G1 and G2	1	16256000	40640000	G1	G2				
+E	1	0	110	Close but unconnected wires in nets H1 and H2	1	16174720	48768000	H1	H2				
+E	1	0	110	Close but unconnected wires in nets Q1 and Q2	1	16247872	65024000	Q1	Q2				
+E	1	0	110	Close but unconnected wires in nets V2 and V1	1	16256000	73152000	V2	V1				
+E	1	0	111	Net CA overlaps pin	1	16256000	8128000	CA					
+E	1	0	111	Net ZA overlaps pin	1	16256000	16256000	ZA					
+E	1	0	111	Net E1 overlaps pin	1	16256000	24384000	E1					

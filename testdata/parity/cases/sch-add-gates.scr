@@ -1,0 +1,5 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD 7400LSN@beagle-test (0 0) (30.48 0) (60.96 0);

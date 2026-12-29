@@ -1,0 +1,23 @@
+Pinlist
+
+Exported from hier-amp.sch at 10/24/2026 1:40 PM
+
+EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Part     Pad      Pin        Dir      Net
+
+AMP1:R1  1        1          pas      SIG
+         2        2          pas      N$1
+
+AMP1:R2  1        1          pas      AMP1:N$1
+         2        2          pas      AMP1:GND
+
+AMP2:R1  1        1          pas      AMP2:IN
+         2        2          pas      N$1
+
+AMP2:R2  1        1          pas      AMP2:N$1
+         2        2          pas      AMP2:GND
+
+R1       1        1          pas               *** unconnected ***
+         2        2          pas      SIG
+

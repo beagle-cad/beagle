@@ -1,0 +1,721 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.1">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="50" unitdist="mil" unit="mil" style="lines" multiple="1" display="no" altdistance="5" altunitdist="mil" altunit="mil"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+</layers>
+<board>
+<plain>
+<wire x1="0" y1="0" x2="80" y2="0" width="0" layer="20"/>
+<wire x1="80" y1="0" x2="80" y2="55" width="0" layer="20"/>
+<wire x1="80" y1="55" x2="0" y2="55" width="0" layer="20"/>
+<wire x1="0" y1="55" x2="0" y2="0" width="0" layer="20"/>
+<text x="1.5" y="1.5" size="1.2" layer="21">synth-single-sided</text>
+</plain>
+<libraries>
+<library name="synth">
+<description>Synthetic test parts (Beagle)</description>
+<packages>
+<package name="AXIAL10">
+<description>Axial lead, 10.16 mm lead spacing</description>
+<pad name="1" x="-5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="2" x="5.08" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-3.38" y1="-1.2" x2="3.38" y2="-1.2" width="0.127" layer="21"/>
+<wire x1="3.38" y1="-1.2" x2="3.38" y2="1.2" width="0.127" layer="21"/>
+<wire x1="3.38" y1="1.2" x2="-3.38" y2="1.2" width="0.127" layer="21"/>
+<wire x1="-3.38" y1="1.2" x2="-3.38" y2="-1.2" width="0.127" layer="21"/>
+<text x="0" y="1.8" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="HDR1X6">
+<description>Pin header, 1x6, 2.54 mm</description>
+<pad name="1" x="-6.35" y="0" drill="1" diameter="1.7" shape="square"/>
+<pad name="2" x="-3.81" y="0" drill="1" diameter="1.7"/>
+<pad name="3" x="-1.27" y="0" drill="1" diameter="1.7"/>
+<pad name="4" x="1.27" y="0" drill="1" diameter="1.7"/>
+<pad name="5" x="3.81" y="0" drill="1" diameter="1.7"/>
+<pad name="6" x="6.35" y="0" drill="1" diameter="1.7"/>
+<wire x1="-7.62" y1="-1.27" x2="7.62" y2="-1.27" width="0.127" layer="21"/>
+<wire x1="7.62" y1="-1.27" x2="7.62" y2="1.27" width="0.127" layer="21"/>
+<wire x1="7.62" y1="1.27" x2="-7.62" y2="1.27" width="0.127" layer="21"/>
+<wire x1="-7.62" y1="1.27" x2="-7.62" y2="-1.27" width="0.127" layer="21"/>
+<text x="0" y="2.07" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="HDR2X10">
+<description>Pin header, 2x10, 2.54 mm</description>
+<pad name="1" x="-11.43" y="-1.27" drill="1" diameter="1.7" shape="square"/>
+<pad name="2" x="-11.43" y="1.27" drill="1" diameter="1.7"/>
+<pad name="3" x="-8.89" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="4" x="-8.89" y="1.27" drill="1" diameter="1.7"/>
+<pad name="5" x="-6.35" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="6" x="-6.35" y="1.27" drill="1" diameter="1.7"/>
+<pad name="7" x="-3.81" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="8" x="-3.81" y="1.27" drill="1" diameter="1.7"/>
+<pad name="9" x="-1.27" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="10" x="-1.27" y="1.27" drill="1" diameter="1.7"/>
+<pad name="11" x="1.27" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="12" x="1.27" y="1.27" drill="1" diameter="1.7"/>
+<pad name="13" x="3.81" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="14" x="3.81" y="1.27" drill="1" diameter="1.7"/>
+<pad name="15" x="6.35" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="16" x="6.35" y="1.27" drill="1" diameter="1.7"/>
+<pad name="17" x="8.89" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="18" x="8.89" y="1.27" drill="1" diameter="1.7"/>
+<pad name="19" x="11.43" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="20" x="11.43" y="1.27" drill="1" diameter="1.7"/>
+<wire x1="-12.7" y1="-2.54" x2="12.7" y2="-2.54" width="0.127" layer="21"/>
+<wire x1="12.7" y1="-2.54" x2="12.7" y2="2.54" width="0.127" layer="21"/>
+<wire x1="12.7" y1="2.54" x2="-12.7" y2="2.54" width="0.127" layer="21"/>
+<wire x1="-12.7" y1="2.54" x2="-12.7" y2="-2.54" width="0.127" layer="21"/>
+<text x="0" y="3.34" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="MH3">
+<description>Mounting hole, 3.2 mm</description>
+<hole x="0" y="0" drill="3.2"/>
+</package>
+<package name="RADIAL2">
+<description>Radial lead, 2.54 mm lead spacing</description>
+<pad name="1" x="-1.27" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="1.27" y="0" drill="0.8" diameter="1.6"/>
+<circle x="0" y="0" radius="2.6" width="0.127" layer="21"/>
+<text x="0" y="3.2" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="SIP9">
+<description>Single in-line, 9 leads, 2.54 mm</description>
+<pad name="1" x="-10.16" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="-7.62" y="0" drill="0.8" diameter="1.6"/>
+<pad name="3" x="-5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="4" x="-2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="5" x="0" y="0" drill="0.8" diameter="1.6"/>
+<pad name="6" x="2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="7" x="5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="8" x="7.62" y="0" drill="0.8" diameter="1.6"/>
+<pad name="9" x="10.16" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-11.43" y1="-1.3" x2="11.43" y2="-1.3" width="0.127" layer="21"/>
+<wire x1="11.43" y1="-1.3" x2="11.43" y2="1.3" width="0.127" layer="21"/>
+<wire x1="11.43" y1="1.3" x2="-11.43" y2="1.3" width="0.127" layer="21"/>
+<wire x1="-11.43" y1="1.3" x2="-11.43" y2="-1.3" width="0.127" layer="21"/>
+<text x="0" y="2" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="TERM2">
+<description>Screw terminal, 2 ways, 5.08 mm</description>
+<pad name="1" x="-2.54" y="0" drill="1.3" diameter="2.6"/>
+<pad name="2" x="2.54" y="0" drill="1.3" diameter="2.6"/>
+<wire x1="-5.08" y1="-3.8" x2="5.08" y2="-3.8" width="0.127" layer="21"/>
+<wire x1="5.08" y1="-3.8" x2="5.08" y2="3.8" width="0.127" layer="21"/>
+<wire x1="5.08" y1="3.8" x2="-5.08" y2="3.8" width="0.127" layer="21"/>
+<wire x1="-5.08" y1="3.8" x2="-5.08" y2="-3.8" width="0.127" layer="21"/>
+<text x="0" y="4.4" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="TO220">
+<description>Three-lead power package, upright</description>
+<pad name="1" x="-2.54" y="0" drill="1.1" diameter="1.9"/>
+<pad name="2" x="0" y="0" drill="1.1" diameter="1.9"/>
+<pad name="3" x="2.54" y="0" drill="1.1" diameter="1.9"/>
+<wire x1="-5.1" y1="-2.3" x2="5.1" y2="-2.3" width="0.127" layer="21"/>
+<wire x1="5.1" y1="-2.3" x2="5.1" y2="2.3" width="0.127" layer="21"/>
+<wire x1="5.1" y1="2.3" x2="-5.1" y2="2.3" width="0.127" layer="21"/>
+<wire x1="-5.1" y1="2.3" x2="-5.1" y2="-2.3" width="0.127" layer="21"/>
+<text x="0" y="3.2" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+</packages>
+</library>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+<class number="1" name="power" width="0.4064" drill="0">
+</class>
+</classes>
+<designrules name="default">
+<description language="en">&lt;b&gt;Beagle default design rules&lt;/b&gt;
+&lt;p&gt;
+Clearances, sizes and restrings suitable for common two-layer boards.
+Adjust them to your manufacturer's capabilities.</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="6mil"/>
+<param name="mdWirePad" value="6mil"/>
+<param name="mdWireVia" value="6mil"/>
+<param name="mdPadPad" value="6mil"/>
+<param name="mdPadVia" value="6mil"/>
+<param name="mdViaVia" value="6mil"/>
+<param name="mdSmdPad" value="6mil"/>
+<param name="mdSmdVia" value="6mil"/>
+<param name="mdSmdSmd" value="6mil"/>
+<param name="mdViaViaSameLayer" value="6mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="6mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="6mil"/>
+<param name="msDrill" value="0.35mm"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="8mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="8mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="-1"/>
+<param name="psBottom" value="-1"/>
+<param name="psFirst" value="-1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
+<param name="useDiameter" value="13"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="50mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="0"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="0"/>
+<param name="PrefDir.2" value="0"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="0"/>
+<param name="PrefDir.16" value="a"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="5"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="0"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfNonPref" value="0"/>
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="25"/>
+</pass>
+</autorouter>
+<elements>
+<element name="J1" library="synth" package="TERM2" value="IN" x="8" y="47" smashed="yes"/>
+<element name="U1" library="synth" package="TO220" value="REG" x="24" y="47" smashed="yes"/>
+<element name="C1" library="synth" package="RADIAL2" value="10u" x="16" y="40" smashed="yes"/>
+<element name="C2" library="synth" package="RADIAL2" value="10u" x="32" y="40" smashed="yes"/>
+<element name="R1" library="synth" package="SIP9" value="8x10k" x="50" y="47" smashed="yes"/>
+<element name="J2" library="synth" package="HDR2X10" value="IO20" x="70" y="28" smashed="yes" rot="R90"/>
+<element name="J3" library="synth" package="HDR1X6" value="OUT" x="14" y="6" smashed="yes"/>
+<element name="J4" library="synth" package="HDR1X6" value="OUT" x="34" y="6" smashed="yes"/>
+<element name="J5" library="synth" package="HDR1X6" value="OUT" x="54" y="6" smashed="yes"/>
+<element name="R2" library="synth" package="AXIAL10" value="1k" x="14" y="17" smashed="yes"/>
+<element name="R3" library="synth" package="AXIAL10" value="1k" x="27.5" y="17" smashed="yes"/>
+<element name="R4" library="synth" package="AXIAL10" value="1k" x="41" y="17" smashed="yes"/>
+<element name="R5" library="synth" package="AXIAL10" value="1k" x="54.5" y="17" smashed="yes"/>
+<element name="R6" library="synth" package="AXIAL10" value="1k" x="14" y="25" smashed="yes"/>
+<element name="R7" library="synth" package="AXIAL10" value="1k" x="27.5" y="25" smashed="yes"/>
+<element name="R8" library="synth" package="AXIAL10" value="1k" x="41" y="25" smashed="yes"/>
+<element name="R9" library="synth" package="AXIAL10" value="1k" x="54.5" y="25" smashed="yes"/>
+<element name="H1" library="synth" package="MH3" value="MH" x="4" y="4" smashed="yes"/>
+<element name="H2" library="synth" package="MH3" value="MH" x="76" y="4" smashed="yes"/>
+<element name="H3" library="synth" package="MH3" value="MH" x="76" y="51" smashed="yes"/>
+</elements>
+<signals>
+<signal name="+5V" class="1">
+<contactref element="U1" pad="3"/>
+<contactref element="C2" pad="1"/>
+<contactref element="R1" pad="1"/>
+<contactref element="J2" pad="2"/>
+<wire x1="31.75" y1="38.735" x2="30.7975" y2="39.6875" width="0.4064" layer="16"/>
+<wire x1="33.655" y1="38.735" x2="31.75" y2="38.735" width="0.4064" layer="16"/>
+<wire x1="39.6875" y1="44.7675" x2="33.655" y2="38.735" width="0.4064" layer="16"/>
+<wire x1="39.6875" y1="46.99" x2="39.6875" y2="44.7675" width="0.4064" layer="16"/>
+<wire x1="30.7975" y1="39.6875" x2="30.73" y2="40" width="0.4064" layer="16"/>
+<wire x1="67.6275" y1="15.5575" x2="68.58" y2="16.51" width="0.4064" layer="16"/>
+<wire x1="52.705" y1="15.5575" x2="67.6275" y2="15.5575" width="0.4064" layer="16"/>
+<wire x1="33.655" y1="34.6075" x2="52.705" y2="15.5575" width="0.4064" layer="16"/>
+<wire x1="33.655" y1="38.735" x2="33.655" y2="34.6075" width="0.4064" layer="16"/>
+<wire x1="68.58" y1="16.51" x2="68.73" y2="16.57" width="0.4064" layer="16"/>
+<wire x1="39.6875" y1="46.99" x2="26.67" y2="46.99" width="0.4064" layer="16"/>
+<wire x1="26.67" y1="46.99" x2="26.54" y2="47" width="0.4064" layer="16"/>
+<wire x1="39.6875" y1="46.99" x2="39.84" y2="47" width="0.4064" layer="16"/>
+</signal>
+<signal name="GND" class="1">
+<contactref element="J1" pad="2"/>
+<contactref element="U1" pad="2"/>
+<contactref element="C1" pad="2"/>
+<contactref element="C2" pad="2"/>
+<contactref element="J2" pad="1"/>
+<contactref element="J4" pad="3"/>
+<contactref element="J4" pad="4"/>
+<contactref element="J4" pad="5"/>
+<contactref element="J4" pad="6"/>
+<wire x1="23.8125" y1="46.355" x2="22.86" y2="45.4025" width="0.4064" layer="16"/>
+<wire x1="22.86" y1="45.4025" x2="18.7325" y2="41.275" width="0.4064" layer="16"/>
+<wire x1="18.7325" y1="41.275" x2="17.4625" y2="40.005" width="0.4064" layer="16"/>
+<wire x1="23.8125" y1="46.99" x2="23.8125" y2="46.355" width="0.4064" layer="16"/>
+<wire x1="17.4625" y1="40.005" x2="17.27" y2="40" width="0.4064" layer="16"/>
+<wire x1="23.8125" y1="46.99" x2="24" y2="47" width="0.4064" layer="16"/>
+<wire x1="27.6225" y1="45.4025" x2="33.02" y2="40.005" width="0.4064" layer="16"/>
+<wire x1="22.86" y1="45.4025" x2="27.6225" y2="45.4025" width="0.4064" layer="16"/>
+<wire x1="33.02" y1="40.005" x2="33.27" y2="40" width="0.4064" layer="16"/>
+<wire x1="12.065" y1="48.5775" x2="10.795" y2="47.3075" width="0.4064" layer="16"/>
+<wire x1="22.5425" y1="48.5775" x2="12.065" y2="48.5775" width="0.4064" layer="16"/>
+<wire x1="23.8125" y1="47.3075" x2="22.5425" y2="48.5775" width="0.4064" layer="16"/>
+<wire x1="10.795" y1="47.3075" x2="10.54" y2="47" width="0.4064" layer="16"/>
+<wire x1="23.8125" y1="47.3075" x2="24" y2="47" width="0.4064" layer="16"/>
+<wire x1="35.2425" y1="6.0325" x2="34.6075" y2="6.0325" width="0.4064" layer="16"/>
+<wire x1="34.6075" y1="6.0325" x2="33.02" y2="6.0325" width="0.4064" layer="16"/>
+<wire x1="33.02" y1="6.0325" x2="32.73" y2="6" width="0.4064" layer="16"/>
+<wire x1="35.2425" y1="6.0325" x2="35.27" y2="6" width="0.4064" layer="16"/>
+<wire x1="35.56" y1="6.0325" x2="37.7825" y2="6.0325" width="0.4064" layer="16"/>
+<wire x1="37.7825" y1="6.0325" x2="37.81" y2="6" width="0.4064" layer="16"/>
+<wire x1="35.56" y1="6.0325" x2="35.27" y2="6" width="0.4064" layer="16"/>
+<wire x1="38.1" y1="6.0325" x2="40.3225" y2="6.0325" width="0.4064" layer="16"/>
+<wire x1="40.3225" y1="6.0325" x2="40.35" y2="6" width="0.4064" layer="16"/>
+<wire x1="38.1" y1="6.0325" x2="37.81" y2="6" width="0.4064" layer="16"/>
+<wire x1="71.12" y1="14.9225" x2="71.12" y2="16.51" width="0.4064" layer="16"/>
+<wire x1="70.1675" y1="14.9225" x2="71.12" y2="14.9225" width="0.4064" layer="16"/>
+<wire x1="62.5475" y1="7.3025" x2="70.1675" y2="14.9225" width="0.4064" layer="16"/>
+<wire x1="41.91" y1="7.3025" x2="62.5475" y2="7.3025" width="0.4064" layer="16"/>
+<wire x1="40.64" y1="6.0325" x2="41.91" y2="7.3025" width="0.4064" layer="16"/>
+<wire x1="71.12" y1="16.51" x2="71.27" y2="16.57" width="0.4064" layer="16"/>
+<wire x1="40.64" y1="6.0325" x2="40.35" y2="6" width="0.4064" layer="16"/>
+<wire x1="34.6075" y1="25.4" x2="18.7325" y2="41.275" width="0.4064" layer="16"/>
+<wire x1="34.6075" y1="6.0325" x2="34.6075" y2="25.4" width="0.4064" layer="16"/>
+<wire x1="34.6075" y1="6.0325" x2="35.27" y2="6" width="0.4064" layer="16"/>
+</signal>
+<signal name="IN0">
+<contactref element="J2" pad="3"/>
+<contactref element="R2" pad="1"/>
+<wire x1="8.92" y1="17" x2="71.27" y2="19.11" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="IN1">
+<contactref element="J2" pad="4"/>
+<contactref element="R3" pad="1"/>
+<wire x1="22.42" y1="17" x2="68.73" y2="19.11" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="IN2">
+<contactref element="J2" pad="5"/>
+<contactref element="R4" pad="1"/>
+<wire x1="35.92" y1="17" x2="71.27" y2="21.65" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="IN3">
+<contactref element="J2" pad="6"/>
+<contactref element="R5" pad="1"/>
+<wire x1="51.435" y1="14.9225" x2="49.53" y2="16.8275" width="0.1524" layer="16"/>
+<wire x1="68.8975" y1="14.9225" x2="51.435" y2="14.9225" width="0.1524" layer="16"/>
+<wire x1="69.85" y1="15.875" x2="68.8975" y2="14.9225" width="0.1524" layer="16"/>
+<wire x1="69.85" y1="21.59" x2="69.85" y2="15.875" width="0.1524" layer="16"/>
+<wire x1="68.8975" y1="21.59" x2="69.85" y2="21.59" width="0.1524" layer="16"/>
+<wire x1="49.53" y1="16.8275" x2="49.42" y2="17" width="0.1524" layer="16"/>
+<wire x1="68.8975" y1="21.59" x2="68.73" y2="21.65" width="0.1524" layer="16"/>
+</signal>
+<signal name="IN4">
+<contactref element="J2" pad="7"/>
+<contactref element="R6" pad="1"/>
+<wire x1="8.92" y1="25" x2="71.27" y2="24.19" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="IN5">
+<contactref element="J2" pad="8"/>
+<contactref element="R7" pad="1"/>
+<wire x1="23.495" y1="26.035" x2="22.5425" y2="25.0825" width="0.1524" layer="16"/>
+<wire x1="33.02" y1="26.035" x2="23.495" y2="26.035" width="0.1524" layer="16"/>
+<wire x1="33.9725" y1="25.0825" x2="33.02" y2="26.035" width="0.1524" layer="16"/>
+<wire x1="33.9725" y1="7.3025" x2="33.9725" y2="25.0825" width="0.1524" layer="16"/>
+<wire x1="32.385" y1="7.3025" x2="33.9725" y2="7.3025" width="0.1524" layer="16"/>
+<wire x1="31.4325" y1="6.35" x2="32.385" y2="7.3025" width="0.1524" layer="16"/>
+<wire x1="31.4325" y1="5.3975" x2="31.4325" y2="6.35" width="0.1524" layer="16"/>
+<wire x1="31.75" y1="5.3975" x2="31.4325" y2="5.3975" width="0.1524" layer="16"/>
+<wire x1="32.385" y1="4.7625" x2="31.75" y2="5.3975" width="0.1524" layer="16"/>
+<wire x1="61.595" y1="4.7625" x2="32.385" y2="4.7625" width="0.1524" layer="16"/>
+<wire x1="72.39" y1="15.5575" x2="61.595" y2="4.7625" width="0.1524" layer="16"/>
+<wire x1="72.39" y1="22.86" x2="72.39" y2="15.5575" width="0.1524" layer="16"/>
+<wire x1="70.8025" y1="22.86" x2="72.39" y2="22.86" width="0.1524" layer="16"/>
+<wire x1="69.5325" y1="24.13" x2="70.8025" y2="22.86" width="0.1524" layer="16"/>
+<wire x1="68.8975" y1="24.13" x2="69.5325" y2="24.13" width="0.1524" layer="16"/>
+<wire x1="22.5425" y1="25.0825" x2="22.42" y2="25" width="0.1524" layer="16"/>
+<wire x1="68.8975" y1="24.13" x2="68.73" y2="24.19" width="0.1524" layer="16"/>
+</signal>
+<signal name="IN6">
+<contactref element="J2" pad="9"/>
+<contactref element="R8" pad="1"/>
+<wire x1="35.92" y1="25" x2="71.27" y2="26.73" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="IN7">
+<contactref element="J2" pad="10"/>
+<contactref element="R9" pad="1"/>
+<wire x1="50.4825" y1="23.8125" x2="49.53" y2="24.765" width="0.1524" layer="16"/>
+<wire x1="65.7225" y1="23.8125" x2="50.4825" y2="23.8125" width="0.1524" layer="16"/>
+<wire x1="68.58" y1="26.67" x2="65.7225" y2="23.8125" width="0.1524" layer="16"/>
+<wire x1="49.53" y1="24.765" x2="49.42" y2="25" width="0.1524" layer="16"/>
+<wire x1="68.58" y1="26.67" x2="68.73" y2="26.73" width="0.1524" layer="16"/>
+</signal>
+<signal name="PU0">
+<contactref element="R2" pad="2"/>
+<contactref element="R1" pad="2"/>
+<contactref element="J3" pad="1"/>
+<wire x1="9.8425" y1="7.62" x2="19.05" y2="16.8275" width="0.1524" layer="16"/>
+<wire x1="8.89" y1="7.62" x2="9.8425" y2="7.62" width="0.1524" layer="16"/>
+<wire x1="7.9375" y1="6.6675" x2="8.89" y2="7.62" width="0.1524" layer="16"/>
+<wire x1="7.9375" y1="6.0325" x2="7.9375" y2="6.6675" width="0.1524" layer="16"/>
+<wire x1="19.05" y1="16.8275" x2="19.08" y2="17" width="0.1524" layer="16"/>
+<wire x1="7.9375" y1="6.0325" x2="7.65" y2="6" width="0.1524" layer="16"/>
+<wire x1="19.08" y1="17" x2="42.38" y2="47" width="0" layer="19" extent="1-1"/>
+</signal>
+<signal name="PU1">
+<contactref element="R3" pad="2"/>
+<contactref element="R1" pad="3"/>
+<contactref element="J3" pad="2"/>
+<wire x1="22.86" y1="7.3025" x2="30.7975" y2="15.24" width="0.1524" layer="16"/>
+<wire x1="30.7975" y1="15.24" x2="32.385" y2="16.8275" width="0.1524" layer="16"/>
+<wire x1="20.0025" y1="7.3025" x2="22.86" y2="7.3025" width="0.1524" layer="16"/>
+<wire x1="19.05" y1="6.35" x2="20.0025" y2="7.3025" width="0.1524" layer="16"/>
+<wire x1="19.05" y1="4.445" x2="19.05" y2="6.35" width="0.1524" layer="16"/>
+<wire x1="11.43" y1="4.445" x2="19.05" y2="4.445" width="0.1524" layer="16"/>
+<wire x1="10.16" y1="5.715" x2="11.43" y2="4.445" width="0.1524" layer="16"/>
+<wire x1="32.385" y1="16.8275" x2="32.58" y2="17" width="0.1524" layer="16"/>
+<wire x1="10.16" y1="5.715" x2="10.19" y2="6" width="0.1524" layer="16"/>
+<wire x1="42.8625" y1="49.2125" x2="44.7675" y2="47.3075" width="0.1524" layer="16"/>
+<wire x1="5.3975" y1="49.2125" x2="42.8625" y2="49.2125" width="0.1524" layer="16"/>
+<wire x1="3.81" y1="47.625" x2="5.3975" y2="49.2125" width="0.1524" layer="16"/>
+<wire x1="3.81" y1="35.2425" x2="3.81" y2="47.625" width="0.1524" layer="16"/>
+<wire x1="10.4775" y1="35.2425" x2="3.81" y2="35.2425" width="0.1524" layer="16"/>
+<wire x1="30.48" y1="15.24" x2="10.4775" y2="35.2425" width="0.1524" layer="16"/>
+<wire x1="30.7975" y1="15.24" x2="30.48" y2="15.24" width="0.1524" layer="16"/>
+<wire x1="44.7675" y1="47.3075" x2="44.92" y2="47" width="0.1524" layer="16"/>
+</signal>
+<signal name="PU2">
+<contactref element="R4" pad="2"/>
+<contactref element="R1" pad="4"/>
+<contactref element="J3" pad="3"/>
+<wire x1="48.5775" y1="14.605" x2="46.355" y2="16.8275" width="0.1524" layer="16"/>
+<wire x1="69.215" y1="14.605" x2="48.5775" y2="14.605" width="0.1524" layer="16"/>
+<wire x1="70.1675" y1="15.5575" x2="69.215" y2="14.605" width="0.1524" layer="16"/>
+<wire x1="70.1675" y1="22.86" x2="70.1675" y2="15.5575" width="0.1524" layer="16"/>
+<wire x1="54.2925" y1="22.86" x2="70.1675" y2="22.86" width="0.1524" layer="16"/>
+<wire x1="53.6575" y1="23.495" x2="54.2925" y2="22.86" width="0.1524" layer="16"/>
+<wire x1="46.0375" y1="23.495" x2="53.6575" y2="23.495" width="0.1524" layer="16"/>
+<wire x1="44.7675" y1="24.765" x2="46.0375" y2="23.495" width="0.1524" layer="16"/>
+<wire x1="44.7675" y1="45.4025" x2="44.7675" y2="24.765" width="0.1524" layer="16"/>
+<wire x1="45.72" y1="45.4025" x2="44.7675" y2="45.4025" width="0.1524" layer="16"/>
+<wire x1="47.3075" y1="46.99" x2="46.0375" y2="45.72" width="0.1524" layer="16"/>
+<wire x1="46.0375" y1="45.72" x2="45.72" y2="45.4025" width="0.1524" layer="16"/>
+<wire x1="46.355" y1="16.8275" x2="46.08" y2="17" width="0.1524" layer="16"/>
+<wire x1="47.3075" y1="46.99" x2="47.46" y2="47" width="0.1524" layer="16"/>
+<wire x1="20.32" y1="13.335" x2="13.0175" y2="6.0325" width="0.1524" layer="16"/>
+<wire x1="20.32" y1="17.78" x2="20.32" y2="13.335" width="0.1524" layer="16"/>
+<wire x1="20.0025" y1="17.78" x2="20.32" y2="17.78" width="0.1524" layer="16"/>
+<wire x1="3.175" y1="34.6075" x2="20.0025" y2="17.78" width="0.1524" layer="16"/>
+<wire x1="3.175" y1="49.53" x2="3.175" y2="34.6075" width="0.1524" layer="16"/>
+<wire x1="4.445" y1="49.53" x2="3.175" y2="49.53" width="0.1524" layer="16"/>
+<wire x1="4.7625" y1="49.8475" x2="4.445" y2="49.53" width="0.1524" layer="16"/>
+<wire x1="48.895" y1="49.8475" x2="4.7625" y2="49.8475" width="0.1524" layer="16"/>
+<wire x1="51.1175" y1="47.625" x2="48.895" y2="49.8475" width="0.1524" layer="16"/>
+<wire x1="51.1175" y1="45.72" x2="51.1175" y2="47.625" width="0.1524" layer="16"/>
+<wire x1="46.0375" y1="45.72" x2="51.1175" y2="45.72" width="0.1524" layer="16"/>
+<wire x1="13.0175" y1="6.0325" x2="12.73" y2="6" width="0.1524" layer="16"/>
+</signal>
+<signal name="PU3">
+<contactref element="R5" pad="2"/>
+<contactref element="R1" pad="5"/>
+<contactref element="J3" pad="4"/>
+<wire x1="53.6575" y1="22.86" x2="59.3725" y2="17.145" width="0.1524" layer="16"/>
+<wire x1="46.0375" y1="22.86" x2="53.6575" y2="22.86" width="0.1524" layer="16"/>
+<wire x1="44.45" y1="24.4475" x2="46.0375" y2="22.86" width="0.1524" layer="16"/>
+<wire x1="44.45" y1="45.72" x2="44.45" y2="24.4475" width="0.1524" layer="16"/>
+<wire x1="45.4025" y1="45.72" x2="44.45" y2="45.72" width="0.1524" layer="16"/>
+<wire x1="46.355" y1="46.6725" x2="45.4025" y2="45.72" width="0.1524" layer="16"/>
+<wire x1="46.355" y1="48.26" x2="46.355" y2="46.6725" width="0.1524" layer="16"/>
+<wire x1="48.895" y1="48.26" x2="46.355" y2="48.26" width="0.1524" layer="16"/>
+<wire x1="49.8475" y1="47.3075" x2="48.895" y2="48.26" width="0.1524" layer="16"/>
+<wire x1="59.3725" y1="17.145" x2="59.58" y2="17" width="0.1524" layer="16"/>
+<wire x1="49.8475" y1="47.3075" x2="50" y2="47" width="0.1524" layer="16"/>
+<wire x1="15.5575" y1="7.9375" x2="15.5575" y2="6.0325" width="0.1524" layer="16"/>
+<wire x1="20.6375" y1="13.0175" x2="15.5575" y2="7.9375" width="0.1524" layer="16"/>
+<wire x1="20.6375" y1="18.0975" x2="20.6375" y2="13.0175" width="0.1524" layer="16"/>
+<wire x1="20.32" y1="18.0975" x2="20.6375" y2="18.0975" width="0.1524" layer="16"/>
+<wire x1="3.4925" y1="34.925" x2="20.32" y2="18.0975" width="0.1524" layer="16"/>
+<wire x1="3.4925" y1="48.895" x2="3.4925" y2="34.925" width="0.1524" layer="16"/>
+<wire x1="4.445" y1="48.895" x2="3.4925" y2="48.895" width="0.1524" layer="16"/>
+<wire x1="5.08" y1="49.53" x2="4.445" y2="48.895" width="0.1524" layer="16"/>
+<wire x1="45.085" y1="49.53" x2="5.08" y2="49.53" width="0.1524" layer="16"/>
+<wire x1="46.355" y1="48.26" x2="45.085" y2="49.53" width="0.1524" layer="16"/>
+<wire x1="15.5575" y1="6.0325" x2="15.27" y2="6" width="0.1524" layer="16"/>
+</signal>
+<signal name="PU4">
+<contactref element="R6" pad="2"/>
+<contactref element="R1" pad="6"/>
+<contactref element="J3" pad="5"/>
+<wire x1="19.3675" y1="19.685" x2="19.3675" y2="24.765" width="0.1524" layer="16"/>
+<wire x1="19.685" y1="19.685" x2="19.3675" y2="19.685" width="0.1524" layer="16"/>
+<wire x1="21.2725" y1="18.0975" x2="19.685" y2="19.685" width="0.1524" layer="16"/>
+<wire x1="21.2725" y1="7.62" x2="21.2725" y2="18.0975" width="0.1524" layer="16"/>
+<wire x1="19.685" y1="7.62" x2="21.2725" y2="7.62" width="0.1524" layer="16"/>
+<wire x1="18.0975" y1="6.0325" x2="19.685" y2="7.62" width="0.1524" layer="16"/>
+<wire x1="19.3675" y1="24.765" x2="19.08" y2="25" width="0.1524" layer="16"/>
+<wire x1="18.0975" y1="6.0325" x2="17.81" y2="6" width="0.1524" layer="16"/>
+<wire x1="49.53" y1="50.165" x2="52.3875" y2="47.3075" width="0.1524" layer="16"/>
+<wire x1="3.175" y1="50.165" x2="49.53" y2="50.165" width="0.1524" layer="16"/>
+<wire x1="1.27" y1="48.26" x2="3.175" y2="50.165" width="0.1524" layer="16"/>
+<wire x1="1.27" y1="1.27" x2="1.27" y2="48.26" width="0.1524" layer="16"/>
+<wire x1="5.08" y1="1.27" x2="1.27" y2="1.27" width="0.1524" layer="16"/>
+<wire x1="8.89" y1="5.08" x2="5.08" y2="1.27" width="0.1524" layer="16"/>
+<wire x1="8.89" y1="6.985" x2="8.89" y2="5.08" width="0.1524" layer="16"/>
+<wire x1="9.525" y1="6.985" x2="8.89" y2="6.985" width="0.1524" layer="16"/>
+<wire x1="9.8425" y1="7.3025" x2="9.525" y2="6.985" width="0.1524" layer="16"/>
+<wire x1="10.4775" y1="7.3025" x2="9.8425" y2="7.3025" width="0.1524" layer="16"/>
+<wire x1="11.43" y1="6.35" x2="10.4775" y2="7.3025" width="0.1524" layer="16"/>
+<wire x1="11.43" y1="5.08" x2="11.43" y2="6.35" width="0.1524" layer="16"/>
+<wire x1="12.065" y1="5.08" x2="11.43" y2="5.08" width="0.1524" layer="16"/>
+<wire x1="12.3825" y1="4.7625" x2="12.065" y2="5.08" width="0.1524" layer="16"/>
+<wire x1="16.8275" y1="4.7625" x2="12.3825" y2="4.7625" width="0.1524" layer="16"/>
+<wire x1="17.78" y1="5.715" x2="16.8275" y2="4.7625" width="0.1524" layer="16"/>
+<wire x1="52.3875" y1="47.3075" x2="52.54" y2="47" width="0.1524" layer="16"/>
+<wire x1="17.78" y1="5.715" x2="17.81" y2="6" width="0.1524" layer="16"/>
+</signal>
+<signal name="PU5">
+<contactref element="R7" pad="2"/>
+<contactref element="R1" pad="7"/>
+<contactref element="J3" pad="6"/>
+<wire x1="32.7025" y1="18.0975" x2="32.7025" y2="24.765" width="0.1524" layer="16"/>
+<wire x1="33.02" y1="18.0975" x2="32.7025" y2="18.0975" width="0.1524" layer="16"/>
+<wire x1="33.655" y1="17.4625" x2="33.02" y2="18.0975" width="0.1524" layer="16"/>
+<wire x1="33.655" y1="7.62" x2="33.655" y2="17.4625" width="0.1524" layer="16"/>
+<wire x1="23.8125" y1="7.62" x2="33.655" y2="7.62" width="0.1524" layer="16"/>
+<wire x1="22.225" y1="6.0325" x2="23.8125" y2="7.62" width="0.1524" layer="16"/>
+<wire x1="20.6375" y1="6.0325" x2="22.225" y2="6.0325" width="0.1524" layer="16"/>
+<wire x1="32.7025" y1="24.765" x2="32.58" y2="25" width="0.1524" layer="16"/>
+<wire x1="20.6375" y1="6.0325" x2="20.35" y2="6" width="0.1524" layer="16"/>
+<wire x1="56.515" y1="48.5775" x2="55.245" y2="47.3075" width="0.1524" layer="16"/>
+<wire x1="63.8175" y1="48.5775" x2="56.515" y2="48.5775" width="0.1524" layer="16"/>
+<wire x1="73.3425" y1="39.0525" x2="63.8175" y2="48.5775" width="0.1524" layer="16"/>
+<wire x1="73.3425" y1="4.7625" x2="73.3425" y2="39.0525" width="0.1524" layer="16"/>
+<wire x1="63.5" y1="4.7625" x2="73.3425" y2="4.7625" width="0.1524" layer="16"/>
+<wire x1="62.5475" y1="3.81" x2="63.5" y2="4.7625" width="0.1524" layer="16"/>
+<wire x1="27.6225" y1="3.81" x2="62.5475" y2="3.81" width="0.1524" layer="16"/>
+<wire x1="23.8125" y1="7.62" x2="27.6225" y2="3.81" width="0.1524" layer="16"/>
+<wire x1="55.245" y1="47.3075" x2="55.08" y2="47" width="0.1524" layer="16"/>
+</signal>
+<signal name="PU6">
+<contactref element="R8" pad="2"/>
+<contactref element="R1" pad="8"/>
+<contactref element="J4" pad="1"/>
+<wire x1="57.4675" y1="36.195" x2="46.355" y2="25.0825" width="0.1524" layer="16"/>
+<wire x1="57.4675" y1="46.99" x2="57.4675" y2="36.195" width="0.1524" layer="16"/>
+<wire x1="46.355" y1="25.0825" x2="46.08" y2="25" width="0.1524" layer="16"/>
+<wire x1="57.4675" y1="46.99" x2="57.62" y2="47" width="0.1524" layer="16"/>
+<wire x1="29.5275" y1="4.1275" x2="27.94" y2="5.715" width="0.1524" layer="16"/>
+<wire x1="62.23" y1="4.1275" x2="29.5275" y2="4.1275" width="0.1524" layer="16"/>
+<wire x1="73.025" y1="14.9225" x2="62.23" y2="4.1275" width="0.1524" layer="16"/>
+<wire x1="73.025" y1="38.1" x2="73.025" y2="14.9225" width="0.1524" layer="16"/>
+<wire x1="68.2625" y1="38.1" x2="73.025" y2="38.1" width="0.1524" layer="16"/>
+<wire x1="61.2775" y1="45.085" x2="68.2625" y2="38.1" width="0.1524" layer="16"/>
+<wire x1="61.2775" y1="48.26" x2="61.2775" y2="45.085" width="0.1524" layer="16"/>
+<wire x1="58.7375" y1="48.26" x2="61.2775" y2="48.26" width="0.1524" layer="16"/>
+<wire x1="57.785" y1="47.3075" x2="58.7375" y2="48.26" width="0.1524" layer="16"/>
+<wire x1="27.94" y1="5.715" x2="27.65" y2="6" width="0.1524" layer="16"/>
+<wire x1="57.785" y1="47.3075" x2="57.62" y2="47" width="0.1524" layer="16"/>
+</signal>
+<signal name="PU7">
+<contactref element="R9" pad="2"/>
+<contactref element="R1" pad="9"/>
+<contactref element="J4" pad="2"/>
+<wire x1="59.69" y1="46.99" x2="59.69" y2="27.94" width="0.1524" layer="16"/>
+<wire x1="59.69" y1="27.94" x2="59.69" y2="25.0825" width="0.1524" layer="16"/>
+<wire x1="60.0075" y1="46.99" x2="59.69" y2="46.99" width="0.1524" layer="16"/>
+<wire x1="59.69" y1="25.0825" x2="59.58" y2="25" width="0.1524" layer="16"/>
+<wire x1="60.0075" y1="46.99" x2="60.16" y2="47" width="0.1524" layer="16"/>
+<wire x1="31.75" y1="4.445" x2="30.48" y2="5.715" width="0.1524" layer="16"/>
+<wire x1="61.9125" y1="4.445" x2="31.75" y2="4.445" width="0.1524" layer="16"/>
+<wire x1="72.7075" y1="15.24" x2="61.9125" y2="4.445" width="0.1524" layer="16"/>
+<wire x1="72.7075" y1="27.94" x2="72.7075" y2="15.24" width="0.1524" layer="16"/>
+<wire x1="59.69" y1="27.94" x2="72.7075" y2="27.94" width="0.1524" layer="16"/>
+<wire x1="30.48" y1="5.715" x2="30.19" y2="6" width="0.1524" layer="16"/>
+</signal>
+<signal name="VIN" class="1">
+<contactref element="J1" pad="1"/>
+<contactref element="U1" pad="1"/>
+<contactref element="C1" pad="1"/>
+<wire x1="7.62" y1="46.99" x2="14.2875" y2="40.3225" width="0.4064" layer="16"/>
+<wire x1="14.2875" y1="40.3225" x2="14.605" y2="40.005" width="0.4064" layer="16"/>
+<wire x1="5.715" y1="46.99" x2="7.62" y2="46.99" width="0.4064" layer="16"/>
+<wire x1="14.605" y1="40.005" x2="14.73" y2="40" width="0.4064" layer="16"/>
+<wire x1="5.715" y1="46.99" x2="5.46" y2="47" width="0.4064" layer="16"/>
+<wire x1="14.605" y1="40.3225" x2="21.2725" y2="46.99" width="0.4064" layer="16"/>
+<wire x1="14.2875" y1="40.3225" x2="14.605" y2="40.3225" width="0.4064" layer="16"/>
+<wire x1="21.2725" y1="46.99" x2="21.46" y2="47" width="0.4064" layer="16"/>
+<wire x1="14.2875" y1="40.3225" x2="14.73" y2="40" width="0.4064" layer="16"/>
+</signal>
+</signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
+</board>
+</drawing>
+</eagle>

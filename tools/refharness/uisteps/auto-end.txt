@@ -1,0 +1,33 @@
+# Eagle's Routing Variants Dialog after routing: selecting a variant, the
+# End Job (then WRITE: the variant is on the board).
+wait  -
+activate
+click Edit:
+type AUTO
+key enter
+wait Autorouter Main Setup
+activate
+toggle CheckBox:Variant with TopRouter
+click ComboBox: Down
+sleep 800
+key up
+key enter
+click Button:Continue...
+wait Routing Variants
+activate
+click Button:Start
+sleep 15000
+click ListItem:3 completed
+sleep 1000
+dump selected-3.txt
+snap selected-3.png
+click ListItem:3 completed
+click Button:End Job
+sleep 3000
+windows
+wait  -
+activate
+click Edit:
+type WRITE;
+key enter
+sleep 3000

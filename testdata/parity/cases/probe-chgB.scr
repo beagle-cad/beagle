@@ -1,0 +1,4 @@
+# base: pair.brd
+GRID MM;
+VIA (45 25);
+CHANGE DRILL 0.05 (45 25);

@@ -1,0 +1,16 @@
+E	1	0	108	Missing junction in net J1	1	16256000	8128000	J1					
+E	1	0	108	Missing junction in net J4	1	16256000	32512000	J4					
+E	1	0	108	Missing junction in net J5	1	16256000	40640000	J5					
+E	1	0	108	Missing junction in net J6	1	16256000	48768000	J6					
+E	1	0	108	Missing junction in net J9	1	16256000	73152000	J9					
+E	1	0	109	Close but unconnected wires in net J9	1	16256000	73152000	J9					
+E	1	0	109	Close but unconnected wires in net J9	1	16256000	73152000	J9					
+E	1	0	109	Close but unconnected wires in net J9	1	16256000	73152000	J9					
+E	1	0	109	Close but unconnected wires in net J9	1	16256000	73152000	J9					
+E	1	0	112	Pins overlap	1	16662400	40640000						
+E	1	0	111	Net J7 overlaps pin	1	16662400	56896000	J7					
+E	1	0	111	Net J8 overlaps pin	1	16662400	65024000	J8					
+E	1	0	115	Segment of net J9 has no visual connection (like Label, Bus or Supply pin) to other segments of the same net	1	16256000	74777600	J9					
+E	1	0	115	Segment of net J9 has no visual connection (like Label, Bus or Supply pin) to other segments of the same net	1	12192000	73152000	J9					
+E	2	0	212	Segment of net J3 has fallen apart	1	16256000	26009600	J3					
+E	2	0	212	Segment of net J8 has fallen apart	1	16256000	66649600	J8					

@@ -1,0 +1,4 @@
+# base: spline.brd
+GRID MM;
+MOVE (0 0) (5 -5);
+DELETE (10 50);

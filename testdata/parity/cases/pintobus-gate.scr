@@ -1,0 +1,9 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD 7400LSN@beagle-test (50.8 50.8);
+BUS 'I0,I1,X' (20.32 30.48) (20.32 71.12);
+BUS 'O' (81.28 30.48) (81.28 71.12);
+GROUP ALL;
+PINTOBUS IC1A;

@@ -1,0 +1,6 @@
+# base: empty.brd
+GRID MM;
+LAYER 21;
+SET WIRE_BEND 2;
+LINE (0 0) (2 0);
+PATTERN CIRCULAR 4 90 (1 0) (20 0) (30 0);

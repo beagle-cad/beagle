@@ -1,0 +1,3 @@
+# base: bgastudy-8-r180.brd
+ATTRIBUTE U9 BGA '';
+AUTO BGA;

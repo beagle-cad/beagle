@@ -1,0 +1,12 @@
+# base: empty.brd
+GRID MM;
+LAYER 21;
+LINE 0.3 (0 0) (10 0);
+CIRCLE 0.2 (5 5) (7 5);
+RECT (20 20) (30 30);
+UNDO;
+UNDO;
+REDO;
+TEXT 'x' (1 1);
+UNDO;
+HOLE 1 (3 3);

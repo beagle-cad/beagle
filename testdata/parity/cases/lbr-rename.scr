@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+RENAME R0805.pac RES0805.pac;
+RENAME NAND.sym NAND2.sym;
+RENAME C.dev CAP.dev;

@@ -1,0 +1,220 @@
+area 0 0 32000000 25600000
+grid 1 50.000000 0 1
+headline ''
+layer 1 'Top' c4 f1 v1 u1
+layer 2 'Route2' c16 f1 v0 u0
+layer 3 'Route3' c17 f1 v0 u0
+layer 4 'Route4' c18 f1 v0 u0
+layer 5 'Route5' c19 f1 v0 u0
+layer 6 'Route6' c25 f1 v0 u0
+layer 7 'Route7' c26 f1 v0 u0
+layer 8 'Route8' c27 f1 v0 u0
+layer 9 'Route9' c28 f1 v0 u0
+layer 10 'Route10' c29 f1 v0 u0
+layer 11 'Route11' c30 f1 v0 u0
+layer 12 'Route12' c20 f1 v0 u0
+layer 13 'Route13' c21 f1 v0 u0
+layer 14 'Route14' c22 f1 v0 u0
+layer 15 'Route15' c23 f1 v0 u0
+layer 16 'Bottom' c1 f1 v1 u0
+layer 17 'Pads' c2 f1 v1 u1
+layer 18 'Vias' c2 f1 v1 u0
+layer 19 'Unrouted' c6 f1 v1 u1
+layer 20 'Dimension' c24 f1 v1 u1
+layer 21 'tPlace' c7 f1 v1 u1
+layer 22 'bPlace' c7 f1 v1 u0
+layer 23 'tOrigins' c15 f1 v1 u1
+layer 24 'bOrigins' c15 f1 v1 u0
+layer 25 'tNames' c7 f1 v1 u1
+layer 26 'bNames' c7 f1 v1 u0
+layer 27 'tValues' c7 f1 v1 u1
+layer 28 'bValues' c7 f1 v1 u0
+layer 29 'tStop' c7 f3 v0 u1
+layer 30 'bStop' c7 f6 v0 u1
+layer 31 'tCream' c7 f4 v0 u1
+layer 32 'bCream' c7 f5 v0 u0
+layer 33 'tFinish' c6 f3 v0 u0
+layer 34 'bFinish' c6 f6 v0 u0
+layer 35 'tGlue' c7 f4 v0 u0
+layer 36 'bGlue' c7 f5 v0 u0
+layer 37 'tTest' c7 f1 v0 u0
+layer 38 'bTest' c7 f1 v0 u0
+layer 39 'tKeepout' c4 f11 v1 u0
+layer 40 'bKeepout' c1 f11 v1 u0
+layer 41 'tRestrict' c4 f10 v1 u0
+layer 42 'bRestrict' c1 f10 v1 u0
+layer 43 'vRestrict' c2 f10 v1 u0
+layer 44 'Drills' c7 f1 v0 u1
+layer 45 'Holes' c7 f1 v0 u0
+layer 46 'Milling' c3 f1 v0 u0
+layer 47 'Measures' c7 f1 v0 u0
+layer 48 'Document' c7 f1 v1 u0
+layer 49 'Reference' c7 f1 v1 u0
+layer 50 'dxf' c7 f1 v0 u0
+layer 51 'tDocu' c7 f1 v1 u1
+layer 52 'bDocu' c7 f1 v1 u0
+layer 53 'tGND_GNDA' c7 f9 v0 u0
+layer 54 'bGND_GNDA' c1 f9 v0 u0
+layer 56 'wert' c7 f1 v0 u0
+layer 57 'tCAD' c7 f1 v0 u0
+layer 59 'tCarbon' c7 f1 v0 u0
+layer 60 'bCarbon' c7 f1 v0 u0
+layer 100 'Muster' c7 f1 v1 u0
+layer 101 'Patch_Top' c12 f4 v1 u0
+layer 102 'Vscore' c7 f1 v1 u0
+layer 103 'tMap' c7 f1 v1 u0
+layer 104 'Name' c7 f1 v1 u0
+layer 105 'tPlate' c7 f1 v1 u0
+layer 106 'bPlate' c7 f1 v1 u0
+layer 107 'Crop' c7 f1 v1 u0
+layer 108 'tplace-old' c10 f1 v1 u0
+layer 109 'ref-old' c11 f1 v1 u0
+layer 110 'fp0' c7 f1 v0 u0
+layer 111 'LPC17xx' c7 f1 v0 u0
+layer 112 'tSilk' c7 f1 v0 u0
+layer 113 'IDFDebug' c4 f1 v0 u0
+layer 114 'Badge_Outline' c7 f1 v1 u0
+layer 115 'ReferenceISLANDS' c7 f1 v1 u0
+layer 116 'Patch_BOT' c9 f4 v1 u0
+layer 117 'PM_Ref' c7 f1 v1 u0
+layer 118 'Rect_Pads' c7 f1 v1 u0
+layer 119 'PF_Ref' c7 f1 v1 u0
+layer 120 'WFL_Ref' c7 f1 v1 u0
+layer 121 '_tsilk' c7 f1 v1 u0
+layer 122 '_bsilk' c7 f1 v1 u0
+layer 123 'tTestmark' c7 f1 v0 u0
+layer 124 'bTestmark' c7 f1 v0 u0
+layer 125 '_tNames' c7 f1 v1 u0
+layer 126 '_bNames' c7 f1 v0 u0
+layer 127 '_tValues' c7 f1 v0 u0
+layer 128 '_bValues' c7 f1 v0 u0
+layer 129 'Mask' c7 f1 v1 u0
+layer 130 'SMDSTROOK' c7 f1 v1 u0
+layer 131 'tAdjust' c7 f1 v0 u0
+layer 132 'bAdjust' c7 f1 v0 u0
+layer 133 'bottom_silk' c7 f1 v1 u0
+layer 134 'silk_top' c7 f1 v1 u0
+layer 135 'silk_bottom' c7 f1 v1 u0
+layer 136 'silktop' c7 f1 v1 u0
+layer 137 'silkbottom' c7 f1 v1 u0
+layer 144 'Drill_legend' c7 f1 v1 u0
+layer 145 'DrillLegend_01-16' c7 f1 v1 u0
+layer 146 'DrillLegend_01-20' c7 f1 v1 u0
+layer 150 'Notes' c7 f1 v0 u0
+layer 151 'HeatSink' c7 f1 v1 u0
+layer 152 '_bDocu' c7 f1 v0 u0
+layer 153 'FabDoc1' c7 f1 v0 u0
+layer 154 'FabDoc2' c7 f1 v0 u0
+layer 155 'FabDoc3' c7 f1 v0 u0
+layer 199 'Contour' c7 f1 v1 u0
+layer 200 '200bmp' c1 f10 v1 u0
+layer 201 '201bmp' c2 f10 v1 u0
+layer 202 '202bmp' c3 f10 v1 u0
+layer 203 '203bmp' c4 f10 v1 u0
+layer 204 '204bmp' c5 f10 v1 u0
+layer 205 '205bmp' c6 f10 v1 u0
+layer 206 '206bmp' c7 f10 v1 u0
+layer 207 '207bmp' c8 f10 v1 u0
+layer 208 '208bmp' c9 f10 v1 u0
+layer 209 '209bmp' c7 f1 v1 u0
+layer 210 '210bmp' c7 f1 v1 u0
+layer 211 '211bmp' c7 f1 v1 u0
+layer 212 '212bmp' c7 f1 v1 u0
+layer 213 '213bmp' c7 f1 v1 u0
+layer 214 '214bmp' c7 f1 v1 u0
+layer 215 '215bmp' c7 f1 v1 u0
+layer 216 '216bmp' c7 f1 v1 u0
+layer 217 '217bmp' c18 f1 v1 u0
+layer 218 '218bmp' c19 f1 v1 u0
+layer 219 '219bmp' c20 f1 v1 u0
+layer 220 '220bmp' c21 f1 v1 u0
+layer 221 '221bmp' c22 f1 v1 u0
+layer 222 '222bmp' c23 f1 v1 u0
+layer 223 '223bmp' c24 f1 v1 u0
+layer 224 '224bmp' c25 f1 v1 u0
+layer 225 '225bmp' c7 f1 v1 u0
+layer 226 '226bmp' c7 f1 v1 u0
+layer 227 '227bmp' c7 f1 v1 u0
+layer 228 '228bmp' c7 f1 v1 u0
+layer 229 '229bmp' c7 f1 v1 u0
+layer 230 '230bmp' c7 f1 v1 u0
+layer 231 '231bmp' c7 f1 v1 u0
+layer 232 'Eagle3D_PG2' c7 f1 v1 u0
+layer 233 'Eagle3D_PG3' c7 f1 v1 u0
+layer 248 'Housing' c7 f1 v0 u0
+layer 249 'Edge' c7 f1 v0 u0
+layer 250 'Descript' c3 f1 v1 u0
+layer 251 'SMDround' c12 f11 v1 u0
+layer 254 'cooling' c7 f1 v1 u0
+layer 255 'routoute' c7 f1 v1 u0
+class 0 'default' w0 d0
+class 1 '' w0 d0
+class 2 '' w0 d0
+class 3 '' w0 d0
+class 4 '' w0 d0
+class 5 '' w0 d0
+class 6 '' w0 d0
+class 7 '' w0 d0
+class 8 '' w0 d0
+class 9 '' w0 d0
+class 10 '' w0 d0
+class 11 '' w0 d0
+class 12 '' w0 d0
+class 13 '' w0 d0
+class 14 '' w0 d0
+class 15 '' w0 d0
+plain wire 0 0 32000000 0 w0 l20 s0 c1 curve 0.0000
+plain wire 32000000 0 32000000 25600000 w0 l20 s0 c1 curve 0.0000
+plain wire 32000000 25600000 0 25600000 w0 l20 s0 c1 curve 0.0000
+plain wire 0 25600000 0 0 w0 l20 s0 c1 curve 0.0000
+element IC1 '7400LSN' pkg DIL14 6400000 6400000 a0.0 m0 sm1 sp0 lk0 pop1
+  attribute NAME 'IC1' d1
+  attribute VALUE '7400LSN' d1
+   text 'IC1' 3555200 7416000 s406400 l25 a0.0 m0 sp0 f1 r8 al0
+   text '7400LSN' 3555200 4977600 s406400 l27 a0.0 m0 sp0 f1 r8 al0
+   contact 1 3961600 5180800 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 2 4774400 5180800 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 3 5587200 5180800 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 4 6400000 5180800 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 5 7212800 5180800 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 6 8025600 5180800 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 7 8838400 5180800 sig 'GND' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 8 8838400 7619200 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 9 8025600 7619200 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 10 7212800 7619200 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 11 6400000 7619200 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 12 5587200 7619200 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 13 4774400 7619200 sig '' pad d418560 dr256000 sh3 a90.0 f5 el100
+   contact 14 3961600 7619200 sig 'VCC' pad d418560 dr256000 sh3 a90.0 f5 el100
+  pkg wire 3555200 5587200 9244800 5587200 w48768 l21 s0 c1 curve 0.0000
+  pkg wire 9244800 5587200 9244800 7212800 w48768 l21 s0 c1 curve 0.0000
+  pkg wire 9244800 7212800 3555200 7212800 w48768 l21 s0 c1 curve 0.0000
+  pkg wire 3555200 7212800 3555200 5587200 w48768 l21 s0 c1 curve 0.0000
+element R1 '' pkg R0805 12800000 6400000 a0.0 m0 sm1 sp0 lk0 pop1
+  attribute NAME 'R1' d1
+  attribute VALUE '' d1
+   text 'R1' 12393600 6806400 s406400 l25 a0.0 m0 sp0 f1 r8 al0
+   text '' 12393600 5587200 s406400 l27 a0.0 m0 sp0 f1 r8 al0
+   contact 1 12496000 6400000 sig '' smd 416000 480000 l1 r0 a0.0 f7
+   contact 2 13104000 6400000 sig 'N$1' smd 416000 480000 l1 r0 a0.0 f7
+  pkg wire 12668800 6603200 12931200 6603200 w48768 l51 s0 c1 curve 0.0000
+  pkg wire 12668800 6196800 12931200 6196800 w48768 l51 s0 c1 curve 0.0000
+element R2 '' pkg R0805 16000000 6400000 a0.0 m0 sm1 sp0 lk0 pop1
+  attribute NAME 'R2' d1
+  attribute VALUE '' d1
+   text 'R2' 15593600 6806400 s406400 l25 a0.0 m0 sp0 f1 r8 al0
+   text '' 15593600 5587200 s406400 l27 a0.0 m0 sp0 f1 r8 al0
+   contact 1 15696000 6400000 sig 'N$1' smd 416000 480000 l1 r0 a0.0 f7
+   contact 2 16304000 6400000 sig 'GND' smd 416000 480000 l1 r0 a0.0 f7
+  pkg wire 15868800 6603200 16131200 6603200 w48768 l51 s0 c1 curve 0.0000
+  pkg wire 15868800 6196800 16131200 6196800 w48768 l51 s0 c1 curve 0.0000
+signal GND class 0 aw0
+  contactref IC1 7
+  contactref R2 2
+   wire 8838400 5180800 16304000 6400000 w0 l19 s0 c1 curve 0.0000
+signal N$1 class 0 aw0
+  contactref R1 2
+  contactref R2 1
+   wire 13104000 6400000 15696000 6400000 w0 l19 s0 c1 curve 0.0000
+signal VCC class 0 aw0
+  contactref IC1 14

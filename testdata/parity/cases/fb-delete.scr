@@ -1,0 +1,8 @@
+# base: pair.sch
+# file: pair.brd
+# file: beagle-test.lbr
+# also: pair.brd
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+SET WIRE_BEND 2;
+DELETE (25.4 25.4);

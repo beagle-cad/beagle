@@ -1,0 +1,4 @@
+# base: synth-base.brd
+# GRID DEFAULT in a board: 50 mil, alt 5 mil (Eagle 9.6.1).
+GRID MM 1 ALT MM 0.1;
+GRID DEFAULT;

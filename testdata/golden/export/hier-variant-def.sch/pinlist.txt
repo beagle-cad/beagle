@@ -1,0 +1,71 @@
+Pinlist
+
+Exported from hier-variant-def.sch at 10/24/2026 2:39 PM
+
+EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Part            Pad      Pin        Dir      Net
+
+IC101           1        I0         in       SUB1:A
+                2        I1         in                *** unconnected ***
+                3        O          out      SUB1:X
+                4        I0         in                ***   unused    ***
+                5        I1         in                ***   unused    ***
+                6        O          out               ***   unused    ***
+                7        GND        pwr      SUB1:GND
+                14       VCC        pwr      SUB1:VCC
+
+R1              1        1          pas      GND
+                2        2          pas               *** unconnected ***
+
+R101            1        1          pas      SUB1:X
+                2        2          pas      SUB1:GND
+
+SUB2:IC1        1        I0         in       SUB2:A
+                2        I1         in                *** unconnected ***
+                3        O          out      SUB2:X
+                4        I0         in                ***   unused    ***
+                5        I1         in                ***   unused    ***
+                6        O          out               ***   unused    ***
+                7        GND        pwr      SUB2:GND
+                14       VCC        pwr      SUB2:VCC
+
+SUB2:R1         1        1          pas      SUB2:X
+                2        2          pas      SUB2:GND
+
+SUB3:IC1        1        I0         in       SUB3:A
+                2        I1         in                *** unconnected ***
+                3        O          out      SUB3:X
+                4        I0         in                ***   unused    ***
+                5        I1         in                ***   unused    ***
+                6        O          out               ***   unused    ***
+                7        GND        pwr      SUB3:GND
+                14       VCC        pwr      SUB3:VCC
+
+SUB3:R1         1        1          pas      SUB3:X
+                2        2          pas      SUB3:GND
+
+TOP2-1:SUB1:IC1 1        I0         in       TOP2-1:SUB1:A
+                2        I1         in                *** unconnected ***
+                3        O          out      TOP2-1:SUB1:X
+                4        I0         in                ***   unused    ***
+                5        I1         in                ***   unused    ***
+                6        O          out               ***   unused    ***
+                7        GND        pwr      TOP2-1:SUB1:GND
+                14       VCC        pwr      TOP2-1:SUB1:VCC
+
+TOP2-1:SUB1:R1  1        1          pas      TOP2-1:SUB1:X
+                2        2          pas      TOP2-1:SUB1:GND
+
+XX:IC1          1        I0         in       XX:A
+                2        I1         in                *** unconnected ***
+                3        O          out      XX:X
+                4        I0         in                ***   unused    ***
+                5        I1         in                ***   unused    ***
+                6        O          out               ***   unused    ***
+                7        GND        pwr      XX:GND
+                14       VCC        pwr      XX:VCC
+
+XX:R1           1        1          pas      XX:X
+                2        2          pas      XX:GND
+

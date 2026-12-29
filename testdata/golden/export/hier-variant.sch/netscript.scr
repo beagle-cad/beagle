@@ -1,0 +1,79 @@
+# NetScript
+# 
+# Exported from hier-variant.sch at 10/24/2026 2:39 PM
+# 
+# EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+# 
+Change Class 0;
+Signal 'GND'      'R1'       '1' \
+                  ;
+Change Class 0;
+Signal 'SUB1:A'   'IC101'    '1' \
+                  ;
+Change Class 0;
+Signal 'SUB1:GND' 'IC101'    '7' \
+                  'R101'     '2' \
+                  ;
+Change Class 0;
+Signal 'SUB1:VCC' 'IC101'    '14' \
+                  ;
+Change Class 0;
+Signal 'SUB1:X'   'IC101'    '3' \
+                  'R101'     '1' \
+                  ;
+Change Class 0;
+Signal 'SUB2:A'   'SUB2:IC1' '1' \
+                  ;
+Change Class 0;
+Signal 'SUB2:GND' 'SUB2:IC1' '7' \
+                  'SUB2:R1'  '2' \
+                  ;
+Change Class 0;
+Signal 'SUB2:VCC' 'SUB2:IC1' '14' \
+                  ;
+Change Class 0;
+Signal 'SUB2:X'   'SUB2:IC1' '3' \
+                  'SUB2:R1'  '1' \
+                  ;
+Change Class 0;
+Signal 'SUB3:A'   'SUB3:IC1' '1' \
+                  ;
+Change Class 0;
+Signal 'SUB3:GND' 'SUB3:IC1' '7' \
+                  'SUB3:R1'  '2' \
+                  ;
+Change Class 0;
+Signal 'SUB3:VCC' 'SUB3:IC1' '14' \
+                  ;
+Change Class 0;
+Signal 'SUB3:X'   'SUB3:IC1' '3' \
+                  'SUB3:R1'  '1' \
+                  ;
+Change Class 0;
+Signal 'TOP2-1:SUB1:A' 'TOP2-1:SUB1:IC1' '1' \
+                  ;
+Change Class 0;
+Signal 'TOP2-1:SUB1:GND' 'TOP2-1:SUB1:IC1' '7' \
+                  'TOP2-1:SUB1:R1' '2' \
+                  ;
+Change Class 0;
+Signal 'TOP2-1:SUB1:VCC' 'TOP2-1:SUB1:IC1' '14' \
+                  ;
+Change Class 0;
+Signal 'TOP2-1:SUB1:X' 'TOP2-1:SUB1:IC1' '3' \
+                  'TOP2-1:SUB1:R1' '1' \
+                  ;
+Change Class 0;
+Signal 'XX:A'     'XX:IC1'   '1' \
+                  ;
+Change Class 0;
+Signal 'XX:GND'   'XX:IC1'   '7' \
+                  'XX:R1'    '2' \
+                  ;
+Change Class 0;
+Signal 'XX:VCC'   'XX:IC1'   '14' \
+                  ;
+Change Class 0;
+Signal 'XX:X'     'XX:IC1'   '3' \
+                  'XX:R1'    '1' \
+                  ;

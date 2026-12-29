@@ -1,0 +1,20 @@
+Partlist
+
+Exported from hier-variant.sch at 10/24/2026 2:39 PM
+
+EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Assembly variant: A
+
+Part            Value          Device     Package  Library     Sheet
+
+IC101           7400LSN        7400LSN    DIL14    beagle-test SUB:1
+R1              47k            R          R0805    beagle-test 1
+R101                           R          R0805    beagle-test SUB:1
+SUB2:IC1        7400LSN        7400LSN    DIL14    beagle-test SUB:1
+SUB2:R1                        R          R0805    beagle-test SUB:1
+SUB3:IC1        7400LSN        7400LSN    DIL14    beagle-test SUB:1
+TOP2-1:SUB1:IC1 7400LSN        7400LSN    DIL14    beagle-test SUB:1
+TOP2-1:SUB1:R1                 R          R0805    beagle-test SUB:1
+XX:IC1          7400LSN        7400LSN    DIL14    beagle-test SUB:1
+XX:R1           10k            R          R0805    beagle-test SUB:1

@@ -1,0 +1,6 @@
+# base: synth-base.brd
+GRID MM;
+LAYER 1;
+SET WIRE_BEND 2;
+LINE 'X' 0.254 (150 150) (150 155) (155 160) (165 160);
+MOVE (152.5 157.5) (153.5 157.5);

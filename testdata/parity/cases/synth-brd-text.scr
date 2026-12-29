@@ -1,0 +1,5 @@
+# base: synth-base.brd
+GRID MM;
+LAYER 21;
+TEXT 'hi' (5 5);
+CIRCLE (10 10) (12 10);

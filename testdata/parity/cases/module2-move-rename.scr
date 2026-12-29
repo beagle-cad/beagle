@@ -1,0 +1,13 @@
+# base: module-sub.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD R@beagle-test (100 100);
+NAME 'R7' (100 100);
+ADD R@beagle-test (120 100);
+NAME 'XYZ' (120 100);
+EDIT SUB.mod;
+NAME 'R7' (60.96 20.32);
+NAME 'XYZ' (20.32 20.32);
+EDIT SUB.m1 .s1;
+LAYER 200 MARK;

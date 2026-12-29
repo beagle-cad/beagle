@@ -1,0 +1,3 @@
+# base: variant.brd
+CHANGE POPULATE ON (40 20);
+CHANGE POPULATE OFF (50 20);

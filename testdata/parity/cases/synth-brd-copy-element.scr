@@ -1,0 +1,3 @@
+# base: synth-base.brd
+GRID MM;
+COPY (20 45) (60 45);

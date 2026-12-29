@@ -1,0 +1,33 @@
+E	1	0	101	Unconnected pin K3 P	1	16256000	16256000	K3	P				
+E	1	0	101	Unconnected pin K4 P	1	16256000	16256000	K4	P				
+E	1	0	101	Unconnected pin K5 P	1	16256000	24384000	K5	P				
+E	1	0	101	Unconnected pin K6 P	1	16256000	24384000	K6	P				
+E	1	0	101	Unconnected pin K7 P	1	16256000	32512000	K7	P				
+E	1	0	101	Unconnected pin K8 P	1	16662400	32105600	K8	P				
+E	1	0	101	Unconnected pin K9 P	1	16256000	40640000	K9	P				
+E	1	0	101	Unconnected pin K10 P	1	16662400	40640000	K10	P				
+E	1	0	102	SUPPLY pin VCC overwritten with N5	1	32512000	105664000	VCC	N5				
+E	1	0	102	SUPPLY pin +5V overwritten with N6	1	16256000	113792000	+5V	N6				
+E	1	0	102	SUPPLY pin +5V overwritten with N7	1	32512000	113792000	+5V	N7				
+E	2	0	201	SUPPLY pin +5V overwritten with more than one signal (N6, N7)	1	32512000	113792000	+5V	N6, N7				
+E	2	0	201	SUPPLY pin +5V overwritten with more than one signal (N6, N7)	1	16256000	113792000	+5V	N6, N7				
+E	2	0	201	SUPPLY pin VCC overwritten with more than one signal (VCC, N5)	1	32512000	105664000	VCC	VCC, N5				
+E	1	0	106	Only one pin on net N5	1	24384000	105664000	N5					
+E	1	0	106	Only one pin on net N5	1	32512000	105664000	N5					
+E	1	0	106	Only one pin on net N6	1	8128000	113792000	N6					
+E	1	0	106	Only one pin on net N6	1	16256000	113792000	N6					
+E	1	0	106	Only one pin on net N7	1	24384000	113792000	N7					
+E	1	0	106	Only one pin on net N7	1	32512000	113792000	N7					
+E	1	0	106	Only one pin on net VCC	1	8128000	105664000	VCC					
+E	1	0	106	Only one pin on net VCC	1	16256000	105664000	VCC					
+E	1	0	112	Pins overlap	1	16256000	16256000						
+E	1	0	112	Pins overlap	1	16662400	24384000						
+E	1	0	112	Pins overlap	1	16662400	32512000						
+E	1	0	112	Pins overlap	1	16662400	40640000						
+E	1	0	115	Segment of net V1 has no visual connection (like Label, Bus or Supply pin) to other segments of the same net	1	28448000	73152000	V1					
+E	1	0	115	Segment of net V2 has no visual connection (like Label, Bus or Supply pin) to other segments of the same net	2	12192000	81280000	V2					
+E	1	0	115	Segment of net V2 has no visual connection (like Label, Bus or Supply pin) to other segments of the same net	1	12192000	81280000	V2					
+E	1	0	116	Pin K22 P connected to FAR without any net wire, junction or other pin	1	32512000	65024000	K22	P	FAR			
+E	2	0	212	Segment of net F3 has fallen apart	1	16256000	48768000	F3					
+E	2	0	212	Segment of net F3 has fallen apart	1	22758400	48768000	F3					
+E	2	0	212	Segment of net TJ has fallen apart	1	16256000	58521600	TJ					

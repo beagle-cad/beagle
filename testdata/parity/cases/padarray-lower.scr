@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+EDIT NEW.pac;
+GRID MM;
+padarray lr x 1 4 2.54 7.62 mm on on on off;

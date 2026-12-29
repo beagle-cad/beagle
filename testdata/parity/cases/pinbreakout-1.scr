@@ -1,0 +1,10 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD R@beagle-test (25.4 25.4);
+ADD R@beagle-test R90 (76.2 25.4);
+ADD 7400LSN@beagle-test (50.8 50.8);
+PINBREAKOUT R1 1;
+PINBREAKOUT R2 1;
+PINBREAKOUT IC1A 1;

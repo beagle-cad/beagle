@@ -1,0 +1,10 @@
+# base: empty.lbr
+EDIT ARCS.pac;
+GRID MM;
+LAYER 21;
+ARC CW 0.2 (-5 0) (5 0) (0 5);
+ARC CCW 0.2 (-5 0) (5 0) (0 -5);
+EDIT ARCS.sym;
+GRID MM;
+LAYER 94;
+ARC CW 0.254 (-5.08 0) (5.08 0) (0 5.08);

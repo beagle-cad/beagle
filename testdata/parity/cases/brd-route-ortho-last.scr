@@ -1,0 +1,9 @@
+# base: pair.brd
+# ROUTE with bend 0 whose last (horizontal) leg runs into R1's pads.
+GRID MM;
+SET WIRE_BEND 2;
+LAYER 1;
+WIRE 'GND' 0.1524 (27.62 16.19) (50.95 20);
+SET WIRE_BEND 0;
+LAYER 16;
+ROUTE (35 17.395) (45.72 20.32);

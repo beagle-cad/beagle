@@ -1,0 +1,11 @@
+# base: empty.sch
+GRID MM;
+LAYER 94;
+SET WIRE_BEND 0;
+LINE (0 0) (10 10) (20 10);
+LINE (0 20) (10 30) (10 40);
+LINE (0 50) (10 60) (20 70);
+LINE (0 80) (-10 70) (-20 70);
+SET WIRE_BEND 1;
+LINE (40 0) (50 5) (60 5);
+LINE (40 20) (50 25) (60 35);

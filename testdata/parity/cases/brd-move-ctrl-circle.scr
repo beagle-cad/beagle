@@ -1,0 +1,7 @@
+# base: empty.brd
+GRID MM;
+LAYER 21;
+CIRCLE (10 10) (15 10);
+MOVE (C 15 10) (20 10);
+CIRCLE (40 40) (42 40);
+MOVE (C 40 40) (50.5 50.5);

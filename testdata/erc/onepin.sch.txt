@@ -1,0 +1,14 @@
+E	1	0	105	No pins on net +5V	1	12192000	20320000	+5V					
+E	1	0	106	Only one pin on net GND	1	8128000	12192000	GND					
+E	1	0	106	Only one pin on net GND	1	16256000	12192000	GND					
+E	1	0	106	Only one pin on net O1	1	8128000	4064000	O1					
+E	1	0	106	Only one pin on net O2	1	8128000	8128000	O2					
+E	1	0	105	No pins on net O5	1	12192000	24384000	O5					
+E	1	0	105	No pins on net O6	1	12192000	28448000	O6					
+E	1	0	105	No pins on net O7	1	12192000	32512000	O7					
+E	1	0	106	Only one pin on net O8	1	8128000	36576000	O8					
+E	1	0	106	Only one pin on net O9	1	8128000	40640000	O9					
+E	1	0	106	Only one pin on net VCC	1	8128000	16256000	VCC					
+E	1	0	106	Only one pin on net VCC	1	16256000	16256000	VCC					
+E	1	0	106	Only one pin on net VCC	1	19507200	16256000	VCC					
+E	1	0	108	Missing junction in net VCC	1	16256000	16256000	VCC					

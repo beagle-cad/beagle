@@ -1,0 +1,14 @@
+# base: module-sub.sch
+# also: module-sub.brd
+SET CONFIRM YES;
+BOARD;
+EDIT .brd;
+GRID MM;
+MOVE 'IC101' (20 20);
+MOVE 'R1' (40 20);
+MOVE 'R101' (50 20);
+MOVE 'SUB2:IC1' (20 40);
+MOVE 'SUB2:R1' (40 40);
+MOVE 'TOP2-1:SUB1:IC1' (20 60);
+MOVE 'TOP2-1:SUB1:R1' (40 60);
+RATSNEST;

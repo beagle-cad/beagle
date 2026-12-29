@@ -1,0 +1,4 @@
+# base: synth-base.sch
+GRID MM;
+ROTATE 'R1';
+ROTATE R90 (251.46 154.94);

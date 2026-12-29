@@ -1,0 +1,4 @@
+# base: empty.sch
+GRID MM;
+LAYER 94;
+LINE 0.254 (0 0) (10 5);

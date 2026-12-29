@@ -1,0 +1,3 @@
+# base: bgastudy-8-checker.brd
+ATTRIBUTE U9 BGA '';
+AUTO BGA;

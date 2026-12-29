@@ -1,0 +1,5 @@
+# base: pair.brd
+GRID MM;
+VIA (60 30);
+VIA 'N$1' 0.9 square (45 25);
+VIA 'GND' 1.2 octagon 1-16 (55 25);

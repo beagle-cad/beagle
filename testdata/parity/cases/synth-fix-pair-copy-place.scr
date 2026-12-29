@@ -1,0 +1,6 @@
+# base: synth-base.sch
+# known: where Eagle places the board element of a part added in the schematic
+# file: synth-base.brd
+# also: synth-base.brd
+GRID MM;
+COPY (236.22 132.08) (101.6 101.6);

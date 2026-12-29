@@ -1,0 +1,8 @@
+# base: beagle-test.lbr
+EDIT NEW.dev;
+GRID MM;
+ADD R 'G1' (0 0);
+PREFIX 'x';
+VALUE ON;
+ATTRIBUTE FOO 'bar';
+VALUE OFF;

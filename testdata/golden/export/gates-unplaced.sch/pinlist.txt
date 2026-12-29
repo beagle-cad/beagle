@@ -1,0 +1,17 @@
+Pinlist
+
+Exported from gates-unplaced.sch at 10/24/2026 1:40 PM
+
+EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Part     Pad      Pin        Dir      Net
+
+IC1      1        I0         in                *** unconnected ***
+         2        I1         in                *** unconnected ***
+         3        O          out      X
+         4        I0         in                ***   unused    ***
+         5        I1         in                ***   unused    ***
+         6        O          out               ***   unused    ***
+         7        GND        pwr      GND
+         14       VCC        pwr      VCC
+

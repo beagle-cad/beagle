@@ -1,0 +1,32 @@
+# Text files are stored with LF and checked out with LF on every platform
+# (Go source, scripts such as env.sh, documentation).
+* text=auto eol=lf
+
+# Eagle drawings and scripts are test data compared byte for byte (round-trip
+# and parity tests, and the parity cache stamps hash the script bytes), so
+# git must never convert their line endings. They still diff as text.
+*.sch -text diff
+*.brd -text diff
+*.lbr -text diff
+*.scr -text diff
+*.dru -text diff
+*.cam -text diff
+*.dtd -text diff
+
+# Binary files.
+*.ttf binary
+*.otf binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.exe binary
+
+# Go's generated code: collapse in diffs.
+internal/eagle/zz_generated.go linguist-generated=true
+
+# Test data is compared byte for byte whatever its extension (Eagle's logs,
+# statistics, backup-named boards, Gerbers): never convert line endings there.
+/testdata/** -text

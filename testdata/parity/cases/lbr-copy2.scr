@@ -1,0 +1,4 @@
+# base: empty.lbr
+# file: beagle-test.lbr
+COPY C.dev@%WORK%/beagle-test.lbr CAP.dev;
+COPY DIP2.pac@%WORK%/beagle-test.lbr;

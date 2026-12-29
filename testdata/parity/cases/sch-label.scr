@@ -1,0 +1,15 @@
+# base: empty.sch
+# file: beagle-test.lbr
+USE '%WORK%/beagle-test.lbr';
+GRID INCH 0.1;
+SET WIRE_BEND 2;
+ADD R@beagle-test 'R1' (1 1);
+ADD R@beagle-test 'R2' (2 1);
+ADD R@beagle-test 'R3' (3 1);
+NET 'A' (1.2 1) (1.8 1);
+NET 'B' (2.2 1) (2.8 1);
+LABEL (1.5 1) (1.5 1.3);
+LABEL XREF R90 (2.5 1) (2.5 1.4);
+CHANGE SIZE 0.1 (1.5 1.3);
+CHANGE XREF ON (1.5 1.3);
+NAME 'SIG' (1.5 1);

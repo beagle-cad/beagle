@@ -1,0 +1,3 @@
+# base: synth-base.brd
+SET COLOR_LAYER 21 4;
+SET FILL_LAYER 21 3;

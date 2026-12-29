@@ -1,0 +1,8 @@
+# base: empty.brd
+GRID MM;
+LAYER 21;
+LINE 0.3 (0 0) (30 10);
+LAYER 1;
+POLYGON 'A' 0.3 (0 20) (40 20) (40 50) (0 20);
+LAYER 16;
+POLYGON 'B' 0.3 (0 60) +90 (40 60) (40 90) (0 60);

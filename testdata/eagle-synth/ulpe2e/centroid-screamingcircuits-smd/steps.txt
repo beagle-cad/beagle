@@ -1,0 +1,24 @@
+wait Board
+activate
+sleep 1000
+mouse click largest:Edit 0.5 0.5
+type RATSNEST;
+key enter
+sleep 4000
+mouse click largest:Edit 0.5 0.5
+type RUN 'eagle-9.6.1/examples/ulps/examples/centroid-screamingcircuits-smd.ulp';
+key enter
+sleep 8000
+windows
+trynew
+dump msg0.txt
+wait Board
+closenew msg0-opened.txt
+sleep 1500
+windows
+trynew
+dump msg1.txt
+wait Board
+closenew msg1-opened.txt
+sleep 1500
+dump after.txt

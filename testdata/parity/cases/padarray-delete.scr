@@ -1,0 +1,14 @@
+# base: beagle-test.lbr
+EDIT NEW.pac;
+GRID MM;
+PAD (5 5);
+SMD (10 5);
+LAYER 21;
+WIRE (0 10) (10 10);
+CIRCLE (20 20) (21 20);
+RECT (30 30) (31 31);
+TEXT ABC (40 40);
+HOLE (50 50);
+LAYER 51;
+WIRE (0 20) (10 20);
+PADARRAY LR 1 1 4 2.54 7.62 MM OFF OFF OFF ON;

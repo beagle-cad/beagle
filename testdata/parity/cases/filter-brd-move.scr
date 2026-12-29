@@ -1,0 +1,6 @@
+# base: filter.sch
+# file: filter.brd
+# also: filter.brd
+EDIT .brd;
+FILTER RUN RES;
+MOVE (> 0 0) (5 0);

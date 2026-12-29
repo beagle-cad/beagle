@@ -1,0 +1,16 @@
+# base: empty.sch
+# file: beagle-test.lbr
+# also: empty.brd
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+SET WIRE_BEND 2;
+ADD C-DIP@beagle-test (25.4 25.4);
+ADD C-DIP@beagle-test (50.8 25.4);
+NET (27.94 25.4) (48.26 25.4);
+SET CONFIRM YES;
+BOARD;
+EDIT .brd;
+GRID MM;
+MOVE 'C1' (20 20);
+MOVE 'C2' (40 20);
+RATSNEST;

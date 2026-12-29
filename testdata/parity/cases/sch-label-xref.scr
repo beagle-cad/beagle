@@ -1,0 +1,11 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD R@beagle-test (25.4 25.4);
+ADD R@beagle-test (50.8 25.4);
+ADD R@beagle-test R90 (76.2 25.4);
+SET WIRE_BEND 2;
+NET 'SIG' (20.32 25.4) (10.16 25.4);
+LABEL XREF (12.7 25.4) (12.7 27.94);
+CHANGE XREF OFF (12.7 27.94);

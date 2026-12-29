@@ -1,0 +1,50 @@
+#usage "Beagle's schematic probe: prints the schematic's objects and their "
+       "members to the file given as the argument (tools/ulpcmp)."
+
+void wire(string what, UL_WIRE W)
+{
+  printf("%s wire %d %d %d %d w%d l%d s%d curve %.4f\n", what, W.x1, W.y1, W.x2, W.y2, W.width, W.layer, W.style, W.curve);
+}
+
+schematic(S) {
+  output(argv[1], "wt") {
+    printf("grid %d %f %d\n", S.grid.unit, S.grid.distance, S.grid.on);
+    printf("xref '%s' '%s'\n", S.xreflabel, S.xrefpart);
+    S.layers(L) printf("layer %d '%s' c%d f%d v%d u%d\n", L.number, L.name, L.color, L.fill, L.visible, L.used);
+    S.classes(C) printf("class %d '%s' w%d d%d\n", C.number, C.name, C.width, C.drill);
+    S.attributes(A) printf("attribute %s '%s'\n", A.name, A.value);
+    S.libraries(L) printf("library '%s'\n", L.name);
+    S.parts(P) {
+      printf("part %s '%s' dev '%s' set '%s' prefix '%s' pkg '%s' pop%d\n", P.name, P.value, P.device.name, P.deviceset.name, P.device.prefix, P.device.footprint ? P.device.footprint.name : "", P.populate);
+      P.attributes(A) printf("  attribute %s '%s' c%d d%d\n", A.name, A.value, A.constant, A.display);
+      P.instances(I) printf("  instance %s gate %s %d %d a%.1f m%d sheet %d\n", I.name, I.gate.name, I.x, I.y, I.angle, I.mirror, I.sheet);
+      P.device.gates(G) {
+        printf("  gate %s sym %s add%d swap%d %d %d\n", G.name, G.symbol.name, G.addlevel, G.swaplevel, G.x, G.y);
+        G.symbol.pins(N) printf("    pin %s dir%d fn%d len%d vis%d swap%d %d %d a%.1f\n", N.name, N.direction, N.function, N.length, N.visible, N.swaplevel, N.x, N.y, N.angle);
+      }
+    }
+    S.sheets(SH) {
+      printf("sheet %d '%s'\n", SH.number, SH.headline);
+      SH.instances(I) printf("  instance %s %d %d a%.1f m%d sm%d '%s'\n", I.name, I.x, I.y, I.angle, I.mirror, I.smashed, I.value);
+      SH.wires(W) wire("  plain", W);
+      SH.texts(T) printf("  plain text '%s' %d %d s%d l%d a%.1f\n", T.value, T.x, T.y, T.size, T.layer, T.angle);
+      SH.circles(C) printf("  plain circle %d %d r%d w%d l%d\n", C.x, C.y, C.radius, C.width, C.layer);
+      SH.rectangles(R) printf("  plain rect %d %d %d %d l%d\n", R.x1, R.y1, R.x2, R.y2, R.layer);
+      SH.frames(F) printf("  frame %d %d %d %d c%d r%d\n", F.x1, F.y1, F.x2, F.y2, F.columns, F.rows);
+      SH.busses(B) {
+        printf("  bus %s\n", B.name);
+        B.segments(G) G.wires(W) wire("    ", W);
+      }
+      SH.nets(N) {
+        printf("  net %s class %d\n", N.name, N.class.number);
+        N.segments(G) {
+          printf("    segment\n");
+          G.wires(W) wire("      ", W);
+          G.junctions(J) printf("      junction %d %d d%d\n", J.x, J.y, J.diameter);
+          G.labels(L) printf("      label %d %d a%.1f m%d xref%d '%s'\n", L.x, L.y, L.angle, L.mirror, L.xref, L.text.value);
+          G.pinrefs(R) printf("      pinref %s %s %s\n", R.part.name, R.instance.gate.name, R.pin.name);
+        }
+      }
+    }
+  }
+}

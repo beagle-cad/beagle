@@ -1,0 +1,20 @@
+// Beagle test helper: writes the ERC/DRC errors of the current drawing to
+// the file given as the first argument, one line per error, with the
+// contour of DRC error areas.
+string out = argv[1];
+output(out, "wt") {
+  if (board) board(B) {
+    printf("checked\t%d\n", B.checked);
+    B.errors(E) {
+      printf("E\t%d\t%d\t%d\t%s\t%d\t%d\t%d\t%s\n", E.type, E.state, E.code, E.description, E.layer, E.x, E.y, E.signature);
+      E.contours(W) {
+        printf("C\t%d\t%d\t%d\t%d\n", W.x1, W.y1, W.x2, W.y2);
+      }
+    }
+  }
+  if (schematic) schematic(S) {
+    S.errors(E) {
+      printf("E\t%d\t%d\t%d\t%s\t%d\t%d\t%d\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n", E.type, E.state, E.code, E.description, E.sheet, E.x, E.y, E.s1, E.s2, E.s3, E.s4, E.s5, E.s6, E.signature);
+    }
+  }
+}

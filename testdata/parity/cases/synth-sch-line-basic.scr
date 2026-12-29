@@ -1,0 +1,5 @@
+# base: synth-base.sch
+GRID MM;
+LAYER 94;
+SET WIRE_BEND 2;
+LINE 0.4 (0 0) (10 0) (10 10);

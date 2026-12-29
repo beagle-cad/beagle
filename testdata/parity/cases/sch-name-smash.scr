@@ -1,0 +1,17 @@
+# base: empty.sch
+# accept: Warning
+# file: beagle-test.lbr
+USE '%WORK%/beagle-test.lbr';
+GRID INCH 0.1;
+SET WIRE_BEND 2;
+ADD R@beagle-test 'R1' (1 1);
+ADD R@beagle-test 'R2' (2 1);
+ADD R@beagle-test 'R3' (3 1);
+NET 'A' (1.2 1) (1.8 1);
+NET 'B' (2.2 1) (2.8 1);
+NAME 'A' (2.5 1);
+NAME R3 R9;
+VALUE R1 '10k';
+VALUE R2 '4k7';
+SMASH R1;
+MOVE R1>NAME (1 1.4);

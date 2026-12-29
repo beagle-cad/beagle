@@ -1,0 +1,7 @@
+# base: synth-base.brd
+# accept: Error
+# error: Deleting this object might cause the signal to be split into more than two segments.
+# A ground via under the pour: Eagle refuses to split GND (polygons do not
+# hold it together until RATSNEST).
+GRID MM;
+DELETE (38 63);

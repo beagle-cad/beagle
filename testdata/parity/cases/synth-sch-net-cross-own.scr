@@ -1,0 +1,4 @@
+# base: synth-base.sch
+# known: a NET leg along a wire of its own net, Eagle merges the overlap
+GRID MM;
+NET (127 15.24) (132.08 20.32) (134.62 12.7);

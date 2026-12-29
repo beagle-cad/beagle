@@ -1,0 +1,31 @@
+E	1	0	101	Unconnected pin K49 1	1	16256000	138176000	K49	1				
+E	1	0	101	Unconnected pin K49 2	1	19507200	138176000	K49	2				
+E	1	0	106	Only one pin on net B0	1	8128000	8128000	B0					
+E	1	0	106	Only one pin on net B1	1	8128000	16256000	B1					
+E	1	0	106	Only one pin on net B2	1	8128000	24384000	B2					
+E	1	0	106	Only one pin on net B3	1	8128000	32512000	B3					
+E	1	0	106	Only one pin on net B4	1	8128000	40640000	B4					
+E	1	0	106	Only one pin on net B5	1	8128000	48768000	B5					
+E	1	0	106	Only one pin on net B6	1	8128000	56896000	B6					
+E	1	0	106	Only one pin on net B7	1	8128000	65024000	B7					
+E	1	0	106	Only one pin on net B8	1	8128000	73152000	B8					
+E	1	0	106	Only one pin on net B9	1	8128000	81280000	B9					
+E	1	0	106	Only one pin on net B10	1	8128000	89408000	B10					
+E	1	0	106	Only one pin on net B11	1	8128000	97536000	B11					
+E	1	0	106	Only one pin on net B12	1	8128000	105664000	B12					
+E	1	0	106	Only one pin on net B13	1	8128000	113792000	B13					
+E	1	0	106	Only one pin on net D1	1	8128000	121920000	D1					
+E	1	0	106	Only one pin on net D2	1	16256000	118668800	D2					
+E	1	0	106	Only one pin on net X1	1	16662400	141427200	X1					
+E	1	0	106	Only one pin on net X3	1	16256000	149555200	X3					
+E	1	0	110	Close but unconnected wires in nets A0 and B0	1	16160000	8128000	A0	B0				
+E	1	0	110	Close but unconnected wires in nets A1 and B1	1	16134080	16256000	A1	B1				
+E	1	0	110	Close but unconnected wires in nets A2 and B2	1	16128000	24384000	A2	B2				
+E	1	0	110	Close but unconnected wires in nets A3 and B3	1	16112000	32512000	A3	B3				
+E	1	0	110	Close but unconnected wires in nets D1 and D2	1	16256000	121920000	D1	D2				
+E	1	0	110	Close but unconnected wires in nets D2 and D1	1	16160000	122016000	D2	D1				
+E	1	0	110	Close but unconnected wires in nets W2 and W1	1	16256000	130048000	W2	W1				
+E	1	0	110	Close but unconnected wires in nets X4 and X3	1	16256000	146304000	X4	X3				
+E	1	0	110	Close but unconnected wires in nets X3 and X4	1	16256000	146304000	X3	X4				
+E	1	0	111	Net X1 overlaps pin	1	16662400	138176000	X1					
+E	1	0	111	Net X3 overlaps pin	1	16256000	146304000	X3					

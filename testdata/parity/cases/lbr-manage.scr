@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+RENAME R0805.pac R0805B;
+EDIT R0805B.pac;
+DESCRIPTION 'copy';

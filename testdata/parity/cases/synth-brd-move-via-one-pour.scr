@@ -1,0 +1,8 @@
+# base: synth-base.brd
+# A GND via where one thin GND track ends, inside the GND pours.
+GRID MM;
+LAYER 1;
+SET WIRE_BEND 2;
+LINE 'GND' 0.254 (65 45) (65 50);
+VIA 'GND' (65 50);
+MOVE (65 50) (67 50);

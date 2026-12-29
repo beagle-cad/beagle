@@ -1,0 +1,32 @@
+Pinlist
+
+Exported from hier-bus.sch at 10/24/2026 2:56 PM
+
+EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Part     Pad      Pin        Dir      Net
+
+SUB1:R1  1        1          pas      SUB1:D0
+         2        2          pas      SUB1:A
+
+SUB1:R2  1        1          pas      SUB1:D1
+         2        2          pas               *** unconnected ***
+
+SUB2:R1  1        1          pas      SUB2:D0
+         2        2          pas      SUB2:A
+
+SUB2:R2  1        1          pas      SUB2:D1
+         2        2          pas               *** unconnected ***
+
+SUB3:R1  1        1          pas      V,W0
+         2        2          pas      SUB3:A
+
+SUB3:R2  1        1          pas      V,W1
+         2        2          pas               *** unconnected ***
+
+SUB4:R1  1        1          pas      U0
+         2        2          pas      SUB4:A
+
+SUB4:R2  1        1          pas      U1
+         2        2          pas               *** unconnected ***
+

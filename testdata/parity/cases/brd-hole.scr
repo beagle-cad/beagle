@@ -1,0 +1,4 @@
+# base: pair.brd
+GRID MM;
+HOLE 3.2 (70 40);
+HOLE (75 40);

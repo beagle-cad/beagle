@@ -1,0 +1,3 @@
+# base: synth-base.brd
+GRID MM;
+PASTE 100 '%WORK%/synth-base.brd' (150 0);

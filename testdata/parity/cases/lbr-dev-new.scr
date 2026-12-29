@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+EDIT NEW.dev;
+GRID MM;
+ADD R (0 0);

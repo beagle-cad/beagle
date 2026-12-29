@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.1">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="50" unitdist="mil" unit="mil" style="lines" multiple="1" display="no" altdistance="5" altunitdist="mil" altunit="mil"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+</layers>
+<board>
+<plain>
+<wire x1="0" y1="0" x2="80" y2="0" width="0" layer="20"/>
+<wire x1="80" y1="0" x2="80" y2="55" width="0" layer="20"/>
+<wire x1="80" y1="55" x2="0" y2="55" width="0" layer="20"/>
+<wire x1="0" y1="55" x2="0" y2="0" width="0" layer="20"/>
+<text x="1.5" y="1.5" size="1.2" layer="21">synth-single-sided</text>
+</plain>
+<libraries>
+<library name="synth">
+<description>Synthetic test parts (Beagle)</description>
+<packages>
+<package name="AXIAL10">
+<description>Axial lead, 10.16 mm lead spacing</description>
+<pad name="1" x="-5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="2" x="5.08" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-3.38" y1="-1.2" x2="3.38" y2="-1.2" width="0.127" layer="21"/>
+<wire x1="3.38" y1="-1.2" x2="3.38" y2="1.2" width="0.127" layer="21"/>
+<wire x1="3.38" y1="1.2" x2="-3.38" y2="1.2" width="0.127" layer="21"/>
+<wire x1="-3.38" y1="1.2" x2="-3.38" y2="-1.2" width="0.127" layer="21"/>
+<text x="0" y="1.8" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="HDR1X6">
+<description>Pin header, 1x6, 2.54 mm</description>
+<pad name="1" x="-6.35" y="0" drill="1" diameter="1.7" shape="square"/>
+<pad name="2" x="-3.81" y="0" drill="1" diameter="1.7"/>
+<pad name="3" x="-1.27" y="0" drill="1" diameter="1.7"/>
+<pad name="4" x="1.27" y="0" drill="1" diameter="1.7"/>
+<pad name="5" x="3.81" y="0" drill="1" diameter="1.7"/>
+<pad name="6" x="6.35" y="0" drill="1" diameter="1.7"/>
+<wire x1="-7.62" y1="-1.27" x2="7.62" y2="-1.27" width="0.127" layer="21"/>
+<wire x1="7.62" y1="-1.27" x2="7.62" y2="1.27" width="0.127" layer="21"/>
+<wire x1="7.62" y1="1.27" x2="-7.62" y2="1.27" width="0.127" layer="21"/>
+<wire x1="-7.62" y1="1.27" x2="-7.62" y2="-1.27" width="0.127" layer="21"/>
+<text x="0" y="2.07" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="HDR2X10">
+<description>Pin header, 2x10, 2.54 mm</description>
+<pad name="1" x="-11.43" y="-1.27" drill="1" diameter="1.7" shape="square"/>
+<pad name="2" x="-11.43" y="1.27" drill="1" diameter="1.7"/>
+<pad name="3" x="-8.89" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="4" x="-8.89" y="1.27" drill="1" diameter="1.7"/>
+<pad name="5" x="-6.35" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="6" x="-6.35" y="1.27" drill="1" diameter="1.7"/>
+<pad name="7" x="-3.81" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="8" x="-3.81" y="1.27" drill="1" diameter="1.7"/>
+<pad name="9" x="-1.27" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="10" x="-1.27" y="1.27" drill="1" diameter="1.7"/>
+<pad name="11" x="1.27" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="12" x="1.27" y="1.27" drill="1" diameter="1.7"/>
+<pad name="13" x="3.81" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="14" x="3.81" y="1.27" drill="1" diameter="1.7"/>
+<pad name="15" x="6.35" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="16" x="6.35" y="1.27" drill="1" diameter="1.7"/>
+<pad name="17" x="8.89" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="18" x="8.89" y="1.27" drill="1" diameter="1.7"/>
+<pad name="19" x="11.43" y="-1.27" drill="1" diameter="1.7"/>
+<pad name="20" x="11.43" y="1.27" drill="1" diameter="1.7"/>
+<wire x1="-12.7" y1="-2.54" x2="12.7" y2="-2.54" width="0.127" layer="21"/>
+<wire x1="12.7" y1="-2.54" x2="12.7" y2="2.54" width="0.127" layer="21"/>
+<wire x1="12.7" y1="2.54" x2="-12.7" y2="2.54" width="0.127" layer="21"/>
+<wire x1="-12.7" y1="2.54" x2="-12.7" y2="-2.54" width="0.127" layer="21"/>
+<text x="0" y="3.34" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="MH3">
+<description>Mounting hole, 3.2 mm</description>
+
+<hole x="0" y="0" drill="3.2"/>
+</package>
+<package name="RADIAL2">
+<description>Radial lead, 2.54 mm lead spacing</description>
+<pad name="1" x="-1.27" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="1.27" y="0" drill="0.8" diameter="1.6"/>
+<circle x="0" y="0" radius="2.6" width="0.127" layer="21"/>
+<text x="0" y="3.2" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="SIP9">
+<description>Single in-line, 9 leads, 2.54 mm</description>
+<pad name="1" x="-10.16" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="-7.62" y="0" drill="0.8" diameter="1.6"/>
+<pad name="3" x="-5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="4" x="-2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="5" x="0" y="0" drill="0.8" diameter="1.6"/>
+<pad name="6" x="2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="7" x="5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="8" x="7.62" y="0" drill="0.8" diameter="1.6"/>
+<pad name="9" x="10.16" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-11.43" y1="-1.3" x2="11.43" y2="-1.3" width="0.127" layer="21"/>
+<wire x1="11.43" y1="-1.3" x2="11.43" y2="1.3" width="0.127" layer="21"/>
+<wire x1="11.43" y1="1.3" x2="-11.43" y2="1.3" width="0.127" layer="21"/>
+<wire x1="-11.43" y1="1.3" x2="-11.43" y2="-1.3" width="0.127" layer="21"/>
+<text x="0" y="2" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="TERM2">
+<description>Screw terminal, 2 ways, 5.08 mm</description>
+<pad name="1" x="-2.54" y="0" drill="1.3" diameter="2.6"/>
+<pad name="2" x="2.54" y="0" drill="1.3" diameter="2.6"/>
+<wire x1="-5.08" y1="-3.8" x2="5.08" y2="-3.8" width="0.127" layer="21"/>
+<wire x1="5.08" y1="-3.8" x2="5.08" y2="3.8" width="0.127" layer="21"/>
+<wire x1="5.08" y1="3.8" x2="-5.08" y2="3.8" width="0.127" layer="21"/>
+<wire x1="-5.08" y1="3.8" x2="-5.08" y2="-3.8" width="0.127" layer="21"/>
+<text x="0" y="4.4" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="TO220">
+<description>Three-lead power package, upright</description>
+<pad name="1" x="-2.54" y="0" drill="1.1" diameter="1.9"/>
+<pad name="2" x="0" y="0" drill="1.1" diameter="1.9"/>
+<pad name="3" x="2.54" y="0" drill="1.1" diameter="1.9"/>
+<wire x1="-5.1" y1="-2.3" x2="5.1" y2="-2.3" width="0.127" layer="21"/>
+<wire x1="5.1" y1="-2.3" x2="5.1" y2="2.3" width="0.127" layer="21"/>
+<wire x1="5.1" y1="2.3" x2="-5.1" y2="2.3" width="0.127" layer="21"/>
+<wire x1="-5.1" y1="2.3" x2="-5.1" y2="-2.3" width="0.127" layer="21"/>
+<text x="0" y="3.2" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+</packages>
+</library>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+<class number="1" name="power" width="0.4064" drill="0">
+</class>
+</classes>
+<designrules name="default">
+<description language="en">&lt;b&gt;Beagle default design rules&lt;/b&gt;
+&lt;p&gt;
+Clearances, sizes and restrings suitable for common two-layer boards.
+Adjust them to your manufacturer's capabilities.</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="6mil"/>
+<param name="mdWirePad" value="6mil"/>
+<param name="mdWireVia" value="6mil"/>
+<param name="mdPadPad" value="6mil"/>
+<param name="mdPadVia" value="6mil"/>
+<param name="mdViaVia" value="6mil"/>
+<param name="mdSmdPad" value="6mil"/>
+<param name="mdSmdVia" value="6mil"/>
+<param name="mdSmdSmd" value="6mil"/>
+<param name="mdViaViaSameLayer" value="6mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="6mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="6mil"/>
+<param name="msDrill" value="0.35mm"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="8mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="8mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="-1"/>
+<param name="psBottom" value="-1"/>
+<param name="psFirst" value="-1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
+<param name="useDiameter" value="13"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="50mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="0"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="0"/>
+<param name="PrefDir.2" value="0"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="0"/>
+<param name="PrefDir.16" value="a"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="5"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="0"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfNonPref" value="0"/>
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="25"/>
+</pass>
+</autorouter>
+<elements>
+<element name="J1" library="synth" package="TERM2" value="IN" x="8" y="47"/>
+<element name="U1" library="synth" package="TO220" value="REG" x="24" y="47"/>
+<element name="C1" library="synth" package="RADIAL2" value="10u" x="16" y="40"/>
+<element name="C2" library="synth" package="RADIAL2" value="10u" x="32" y="40"/>
+<element name="R1" library="synth" package="SIP9" value="8x10k" x="50" y="47"/>
+<element name="J2" library="synth" package="HDR2X10" value="IO20" x="70" y="28" rot="R90"/>
+<element name="J3" library="synth" package="HDR1X6" value="OUT" x="14" y="6"/>
+<element name="J4" library="synth" package="HDR1X6" value="OUT" x="34" y="6"/>
+<element name="J5" library="synth" package="HDR1X6" value="OUT" x="54" y="6"/>
+<element name="R2" library="synth" package="AXIAL10" value="1k" x="14" y="17"/>
+<element name="R3" library="synth" package="AXIAL10" value="1k" x="27.5" y="17"/>
+<element name="R4" library="synth" package="AXIAL10" value="1k" x="41" y="17"/>
+<element name="R5" library="synth" package="AXIAL10" value="1k" x="54.5" y="17"/>
+<element name="R6" library="synth" package="AXIAL10" value="1k" x="14" y="25"/>
+<element name="R7" library="synth" package="AXIAL10" value="1k" x="27.5" y="25"/>
+<element name="R8" library="synth" package="AXIAL10" value="1k" x="41" y="25"/>
+<element name="R9" library="synth" package="AXIAL10" value="1k" x="54.5" y="25"/>
+<element name="H1" library="synth" package="MH3" value="MH" x="4" y="4"/>
+<element name="H2" library="synth" package="MH3" value="MH" x="76" y="4"/>
+<element name="H3" library="synth" package="MH3" value="MH" x="76" y="51"/>
+</elements>
+<signals>
+<signal name="+5V" class="1">
+<contactref element="U1" pad="3"/>
+<contactref element="C2" pad="1"/>
+<contactref element="R1" pad="1"/>
+<contactref element="J2" pad="2"/>
+</signal>
+<signal name="GND" class="1">
+<contactref element="J1" pad="2"/>
+<contactref element="U1" pad="2"/>
+<contactref element="C1" pad="2"/>
+<contactref element="C2" pad="2"/>
+<contactref element="J2" pad="1"/>
+<contactref element="J4" pad="3"/>
+<contactref element="J4" pad="4"/>
+<contactref element="J4" pad="5"/>
+<contactref element="J4" pad="6"/>
+</signal>
+<signal name="IN0">
+<contactref element="J2" pad="3"/>
+<contactref element="R2" pad="1"/>
+</signal>
+<signal name="IN1">
+<contactref element="J2" pad="4"/>
+<contactref element="R3" pad="1"/>
+</signal>
+<signal name="IN2">
+<contactref element="J2" pad="5"/>
+<contactref element="R4" pad="1"/>
+</signal>
+<signal name="IN3">
+<contactref element="J2" pad="6"/>
+<contactref element="R5" pad="1"/>
+</signal>
+<signal name="IN4">
+<contactref element="J2" pad="7"/>
+<contactref element="R6" pad="1"/>
+</signal>
+<signal name="IN5">
+<contactref element="J2" pad="8"/>
+<contactref element="R7" pad="1"/>
+</signal>
+<signal name="IN6">
+<contactref element="J2" pad="9"/>
+<contactref element="R8" pad="1"/>
+</signal>
+<signal name="IN7">
+<contactref element="J2" pad="10"/>
+<contactref element="R9" pad="1"/>
+</signal>
+<signal name="PU0">
+<contactref element="R2" pad="2"/>
+<contactref element="R1" pad="2"/>
+<contactref element="J3" pad="1"/>
+</signal>
+<signal name="PU1">
+<contactref element="R3" pad="2"/>
+<contactref element="R1" pad="3"/>
+<contactref element="J3" pad="2"/>
+</signal>
+<signal name="PU2">
+<contactref element="R4" pad="2"/>
+<contactref element="R1" pad="4"/>
+<contactref element="J3" pad="3"/>
+</signal>
+<signal name="PU3">
+<contactref element="R5" pad="2"/>
+<contactref element="R1" pad="5"/>
+<contactref element="J3" pad="4"/>
+</signal>
+<signal name="PU4">
+<contactref element="R6" pad="2"/>
+<contactref element="R1" pad="6"/>
+<contactref element="J3" pad="5"/>
+</signal>
+<signal name="PU5">
+<contactref element="R7" pad="2"/>
+<contactref element="R1" pad="7"/>
+<contactref element="J3" pad="6"/>
+</signal>
+<signal name="PU6">
+<contactref element="R8" pad="2"/>
+<contactref element="R1" pad="8"/>
+<contactref element="J4" pad="1"/>
+</signal>
+<signal name="PU7">
+<contactref element="R9" pad="2"/>
+<contactref element="R1" pad="9"/>
+<contactref element="J4" pad="2"/>
+</signal>
+<signal name="VIN" class="1">
+<contactref element="J1" pad="1"/>
+<contactref element="U1" pad="1"/>
+<contactref element="C1" pad="1"/>
+</signal>
+</signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
+</board>
+</drawing>
+</eagle>

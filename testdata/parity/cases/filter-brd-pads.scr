@@ -1,0 +1,3 @@
+# base: pair.brd
+FILTER RUN '(ObjectType = Device) AND (PadCount > 2)';
+MOVE (> 0 0) (0 5);

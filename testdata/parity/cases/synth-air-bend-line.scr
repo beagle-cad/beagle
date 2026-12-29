@@ -1,0 +1,5 @@
+# base: synth-base.brd
+# A GND track with a bend drawn by LINE near the airwires of GND: does an
+# airwire end at the bend (a joint of two tracks)?
+GRID MM;
+LINE 'GND' 0.254 (50 70) (52 68) (52 64);

@@ -1,0 +1,10 @@
+# base: pair.sch
+# file: pair.brd
+# file: beagle-test.lbr
+# also: pair.brd
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+SET WIRE_BEND 2;
+EDIT .brd;
+GRID MM;
+VALUE '4k7' (40 20);

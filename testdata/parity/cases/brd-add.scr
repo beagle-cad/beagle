@@ -1,0 +1,6 @@
+# base: empty.brd
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD R0805@beagle-test (10 10);
+ADD DIL14@beagle-test R90 (30 10);

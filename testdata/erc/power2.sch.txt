@@ -1,0 +1,1 @@
+E	1	0	106	Only one pin on net VCC	1	8128000	8128000	VCC					

@@ -1,0 +1,5 @@
+# base: synth-base.brd
+GRID MM;
+SMASH R1;
+MIRROR R1;
+SMASH R1;

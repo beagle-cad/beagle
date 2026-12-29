@@ -1,0 +1,8 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+SET WIRE_BEND 2;
+ADD R@beagle-test (25.4 25.4);
+NET (30.48 25.4) (40.64 25.4);
+REPLACE R1 C-0805@beagle-test;

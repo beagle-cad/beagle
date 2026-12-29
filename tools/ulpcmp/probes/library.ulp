@@ -1,0 +1,45 @@
+#usage "Beagle's library probe: prints the library's packages, symbols and "
+       "device sets to the file given as the argument (tools/ulpcmp)."
+
+void wire(string what, UL_WIRE W)
+{
+  printf("%s wire %d %d %d %d w%d l%d s%d curve %.4f\n", what, W.x1, W.y1, W.x2, W.y2, W.width, W.layer, W.style, W.curve);
+}
+
+library(L) {
+  output(argv[1], "wt") {
+    printf("library '%s' grid %d %f\n", L.name, L.grid.unit, L.grid.distance);
+    L.layers(Y) printf("layer %d '%s' c%d f%d v%d u%d\n", Y.number, Y.name, Y.color, Y.fill, Y.visible, Y.used);
+    L.footprints(F) {
+      printf("footprint %s '%s' area %d %d %d %d\n", F.name, F.headline, F.area.x1, F.area.y1, F.area.x2, F.area.y2);
+      F.contacts(C) {
+        printf("  contact %s %d %d", C.name, C.x, C.y);
+        if (C.pad)
+          printf(" pad d%d dr%d sh%d a%.1f f%d el%d", C.pad.diameter[LAYER_TOP], C.pad.drill, C.pad.shape[LAYER_TOP], C.pad.angle, C.pad.flags, C.pad.elongation);
+        if (C.smd)
+          printf(" smd %d %d l%d r%d a%.1f f%d", C.smd.dx, C.smd.dy, C.smd.layer, C.smd.roundness, C.smd.angle, C.smd.flags);
+        printf("\n");
+      }
+      F.wires(W) wire("  ", W);
+      F.texts(T) printf("  text '%s' %d %d s%d l%d a%.1f r%d\n", T.value, T.x, T.y, T.size, T.layer, T.angle, T.ratio);
+      F.circles(C) printf("  circle %d %d r%d w%d l%d\n", C.x, C.y, C.radius, C.width, C.layer);
+      F.rectangles(R) printf("  rect %d %d %d %d l%d a%.1f\n", R.x1, R.y1, R.x2, R.y2, R.layer, R.angle);
+      F.holes(H) printf("  hole %d %d d%d\n", H.x, H.y, H.drill);
+      F.polygons(P) printf("  polygon l%d w%d\n", P.layer, P.width);
+    }
+    L.symbols(S) {
+      printf("symbol %s area %d %d %d %d\n", S.name, S.area.x1, S.area.y1, S.area.x2, S.area.y2);
+      S.pins(N) printf("  pin %s dir%d fn%d len%d vis%d swap%d %d %d a%.1f\n", N.name, N.direction, N.function, N.length, N.visible, N.swaplevel, N.x, N.y, N.angle);
+      S.wires(W) wire("  ", W);
+      S.texts(T) printf("  text '%s' %d %d s%d l%d a%.1f\n", T.value, T.x, T.y, T.size, T.layer, T.angle);
+    }
+    L.devicesets(D) {
+      printf("deviceset %s prefix '%s' value '%s' '%s'\n", D.name, D.prefix, D.value, D.headline);
+      D.gates(G) printf("  gate %s sym %s add%d swap%d %d %d\n", G.name, G.symbol.name, G.addlevel, G.swaplevel, G.x, G.y);
+      D.devices(V) {
+        printf("  device '%s' pkg '%s' tech '%s'\n", V.name, V.footprint ? V.footprint.name : "", V.technologies);
+        V.gates(G) G.symbol.pins(N) N.contacts(C) printf("    connect %s.%s %s\n", G.name, N.name, C.name);
+      }
+    }
+  }
+}

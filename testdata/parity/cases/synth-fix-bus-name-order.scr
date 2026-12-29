@@ -1,0 +1,3 @@
+# base: synth-base.sch
+GRID MM;
+BUS 'Z,A,2,B[0..1]' (10 10) (40 10);

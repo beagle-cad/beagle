@@ -1,0 +1,13 @@
+# base: beagle-test.lbr
+EDIT NEW.sym;
+LAYER 94;
+GRID MM;
+PIN (5 5);
+WIRE (0 10) (10 10);
+CIRCLE (20 20) (21 20);
+RECT (30 30) (31 31);
+TEXT ABC (40 40);
+LAYER 95;
+TEXT >NAME (45 45);
+FRAME (60 60) (100 100);
+PINARRAY LR D 0 4 ON ON ON ON;

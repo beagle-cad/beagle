@@ -1,0 +1,5 @@
+# base: synth-base.brd
+GRID MM;
+DISPLAY ALL;
+GROUP ALL;
+ROTATE R90 (>50 50);

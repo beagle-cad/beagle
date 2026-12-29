@@ -1,0 +1,5 @@
+# base: pair.brd
+GRID MM;
+MITER -0.5;
+SET WIRE_BEND 0;
+ROUTE (40.95 20) (45 25) (49.05 20);

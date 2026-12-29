@@ -1,0 +1,9 @@
+# base: empty.sch
+# file: beagle-test.lbr
+USE '%WORK%/beagle-test.lbr';
+GRID INCH 0.1;
+SET WIRE_BEND 2;
+ADD R@beagle-test 'R1' (1 1);
+ADD R@beagle-test 'R2' (1.6 1);
+ADD R@beagle-test 'R3' (2.2 1);
+NET 'A' (1.2 1) (2.0 1);

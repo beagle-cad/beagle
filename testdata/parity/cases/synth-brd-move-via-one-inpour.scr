@@ -1,0 +1,8 @@
+# base: synth-base.brd
+# The same with a signal of its own (not the pours' GND).
+GRID MM;
+LAYER 1;
+SET WIRE_BEND 2;
+LINE 'X' 0.254 (65 45) (65 50);
+VIA 'X' (65 50);
+MOVE (65 50) (67 50);

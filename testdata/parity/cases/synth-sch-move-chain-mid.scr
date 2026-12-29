@@ -1,0 +1,5 @@
+# base: synth-base.sch
+GRID MM;
+LAYER 94;
+LINE (0 0) (10 0) (10 10);
+MOVE (5 0) (5 3);

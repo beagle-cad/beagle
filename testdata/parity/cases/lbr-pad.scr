@@ -1,0 +1,10 @@
+# base: beagle-test.lbr
+EDIT DIP2.pac;
+GRID MM;
+PAD (5 0);
+PAD (7 0);
+PAD 1.6 round (9 0);
+PAD octagon R90 'X1' (11 0);
+PAD long (13 0);
+CHANGE DRILL 1.1;
+PAD offset R45 (15 0);

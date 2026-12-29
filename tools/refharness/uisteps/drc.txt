@@ -1,0 +1,11 @@
+# Eagle's DRC dialog (design rules), every tab.
+wait  - 
+activate
+click Edit:
+type DRC
+key enter
+sleep 1500
+windows
+wait DRC
+activate
+tabs drc

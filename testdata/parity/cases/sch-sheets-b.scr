@@ -1,0 +1,16 @@
+# base: empty.sch
+# accept: Warning
+# file: beagle-test.lbr
+USE '%WORK%/beagle-test.lbr';
+GRID INCH 0.1;
+ADD R@beagle-test 'R1' (1 1);
+EDIT .s2;
+ADD R@beagle-test 'R2' (1 1);
+NET A (1.2 1) (2 1);
+EDIT .s3;
+ADD R@beagle-test 'C1' (1 1);
+EDIT .s1;
+NET A (1.2 1) (2 1);
+EDIT .s2;
+REMOVE .s3;
+EDIT .s1;

@@ -1,0 +1,7 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD 7400HCN@beagle-test 'U1' A (0 0);
+ADD 7400HCN@beagle-test (0 30.48);
+INVOKE 'U1' P (40.64 0);

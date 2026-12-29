@@ -1,0 +1,6 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+FRAME 10 5 TOP LEFT (0 0) (200 100);
+FRAME -4 -3 (0 120) (100 180);

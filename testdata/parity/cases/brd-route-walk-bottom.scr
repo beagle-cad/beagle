@@ -1,0 +1,6 @@
+# base: pair.brd
+GRID MM;
+SET WIRE_BEND 2;
+VIA 'OBST' (45 20);
+LAYER 16;
+ROUTE (40.95 20) (49.05 20);

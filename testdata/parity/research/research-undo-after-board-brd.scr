@@ -1,0 +1,16 @@
+# base: empty.sch
+# file: beagle-test.lbr
+# also: empty.brd
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+SET WIRE_BEND 2;
+ADD R@beagle-test (25.4 25.4);
+ADD R@beagle-test (50.8 25.4);
+NET (30.48 25.4) (45.72 25.4);
+NET 'EXTRA' (55.88 25.4) (66.04 25.4);
+SET CONFIRM YES;
+BOARD;
+EDIT .brd;
+UNDO;
+UNDO;
+UNDO;

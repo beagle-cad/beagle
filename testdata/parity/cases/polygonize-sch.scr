@@ -1,0 +1,8 @@
+# base: empty.sch
+GRID MM;
+LAYER 94;
+SET WIRE_BEND 2;
+LINE 0.3 (0 0) (10 0) (10 10) (0 10) (0 0);
+POLYGONIZE (10 5);
+POLYGON 0.4 (20 0) (30 0) (30 10) (20 0);
+POLYGONIZE (25 0);

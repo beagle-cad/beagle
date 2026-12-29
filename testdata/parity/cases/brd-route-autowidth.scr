@@ -1,0 +1,8 @@
+# base: pair-class.brd
+# Auto set route width and drill on, CHANGE WIDTH 1.5 before ROUTE on
+# an airwire of class PWR (0.6 mm).
+GRID MM;
+SET WIRE_BEND 2;
+SET Option.AutoSetRouteWidthAndDrill 1;
+CHANGE WIDTH 1.5;
+ROUTE (40.95 20) (45 20);

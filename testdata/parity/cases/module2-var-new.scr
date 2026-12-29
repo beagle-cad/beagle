@@ -1,0 +1,3 @@
+# base: module-sub.sch
+GRID MM;
+MODULE 'V1@NEWMOD' (150 50);

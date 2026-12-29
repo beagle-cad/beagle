@@ -1,0 +1,6 @@
+# base: synth-base-bare.brd
+GRID MM;
+RATSNEST;
+RIPUP RST;
+SET WIRE_BEND 2;
+ROUTE (14.92 45) (27 45.6);

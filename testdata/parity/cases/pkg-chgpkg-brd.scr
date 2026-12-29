@@ -1,0 +1,12 @@
+# base: pkg.sch
+# file: pkg.brd
+# file: beagle-test.lbr
+# also: pkg.brd
+# accept: Warning
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+SET WIRE_BEND 2;
+EDIT .brd;
+GRID MM;
+MOVE 'C1' (-1.27 -12.7);
+CHANGE PACKAGE '-DIP' (-1.27 -12.7);

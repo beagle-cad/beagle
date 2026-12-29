@@ -1,0 +1,4 @@
+# base: fanout.brd
+ATTRIBUTE U2 BGA '';
+MOVE U1 (60 80);
+AUTO BGA;

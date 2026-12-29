@@ -1,0 +1,21 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+EDIT AMP.mod;
+ADD R@beagle-test (20.32 20.32);
+ADD R@beagle-test (20.32 40.64);
+UNDO;
+NET 'IN' (15.24 20.32) (5.08 20.32);
+EDIT .m2;
+ADD R@beagle-test (20.32 20.32);
+EDIT .m1;
+UNDO;
+REDO;
+EDIT .s1;
+MODULE AMP (50.8 50.8);
+UNDO;
+UNDO;
+ADD R@beagle-test (40.64 40.64);
+EDIT .s1;
+MODULE AMP (50.8 50.8);

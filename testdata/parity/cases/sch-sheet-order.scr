@@ -1,0 +1,11 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD R@beagle-test (10.16 10.16);
+EDIT .s2;
+ADD GND@beagle-test (20.32 20.32);
+EDIT .s3;
+ADD C-DIP@beagle-test (30.48 30.48);
+EDIT .s3 .s1;
+EDIT .s2 .s4;

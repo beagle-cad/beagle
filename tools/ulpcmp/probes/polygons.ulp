@@ -1,0 +1,38 @@
+#usage "Beagle's polygon probe: after RATSNEST, prints each signal polygon's "
+       "calculated contours (positive and negative polygons by index) and "
+       "how many filling wires it has (tools/ulpcmp)."
+
+board(B) {
+  output(argv[1], "wt") {
+    B.signals(S) S.polygons(P) {
+      printf("polygon %s l%d w%d pour%d\n", S.name, P.layer, P.width, P.pour);
+      int n = 0;
+      P.fillings(W) n++;
+      printf("  fillings %d\n", n);
+      for (int i = 1; i < 100; i++) {
+        int k = 0, x1 = 2147483647, y1 = 2147483647, x2 = -2147483647, y2 = -2147483647;
+        P.contours(W, i) {
+          k++;
+          if (W.x1 < x1) x1 = W.x1;
+          if (W.y1 < y1) y1 = W.y1;
+          if (W.x1 > x2) x2 = W.x1;
+          if (W.y1 > y2) y2 = W.y1;
+        }
+        if (!k) break;
+        printf("  positive %d box %d %d %d %d\n", i, x1, y1, x2, y2);
+      }
+      for (int j = 1; j < 1000; j++) {
+        int k = 0, x1 = 2147483647, y1 = 2147483647, x2 = -2147483647, y2 = -2147483647;
+        P.contours(W, -j) {
+          k++;
+          if (W.x1 < x1) x1 = W.x1;
+          if (W.y1 < y1) y1 = W.y1;
+          if (W.x1 > x2) x2 = W.x1;
+          if (W.y1 > y2) y2 = W.y1;
+        }
+        if (!k) break;
+        printf("  negative %d box %d %d %d %d\n", j, x1, y1, x2, y2);
+      }
+    }
+  }
+}

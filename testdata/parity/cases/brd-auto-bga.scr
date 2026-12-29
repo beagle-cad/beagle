@@ -1,0 +1,3 @@
+# base: fanout.brd
+ATTRIBUTE U2 BGA '';
+AUTO BGA;

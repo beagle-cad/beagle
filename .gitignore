@@ -1,0 +1,48 @@
+# --- Autodesk material: local reference only, never committed ---
+# Eagle installation.
+/eagle-9.6.1/
+# Text extracted from Eagle's manuals, captures of its windows.
+/docs/ref/
+
+# --- Local data ---
+# testdata/ is tracked: it holds synthetic drawings and results for them
+# only. Other designs live in a validation folder outside the repository
+# (BEAGLE_PRIVATE, see internal/testfix); these guard against copies here.
+/sample/
+/testdata/eagle-settings/
+/videos/
+# This machine's settings, read by env.sh.
+/env.local.sh
+
+# --- Build and test outputs ---
+/bin/
+/out/
+/dist/
+*.exe
+*.test
+*.out
+*.prof
+*.pprof
+coverage.*
+debug.log
+*.stackdump
+# Python bytecode (tools/*.py imported by other tools)
+__pycache__/
+*.pyc
+
+# --- Eagle and Beagle backup files (WRITE backups .b#1-.b#9, safety backups .b##) ---
+*.[bsl]#[1-9]
+*.[bsl]##
+*.bak
+# Test data named like them: the boards the autorouter goldens start from,
+# the calibration's.
+!/testdata/**/*.[bsl]#[1-9]
+
+# --- Editors and operating systems ---
+*~
+*.swp
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

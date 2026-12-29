@@ -1,0 +1,7 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD GND@beagle-test (10.16 10.16);
+ADD C-0805@beagle-test (20.32 20.32);
+ADD C-DIP@beagle-test MR180 (40.64 20.32);

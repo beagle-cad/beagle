@@ -1,0 +1,16 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+SET CONFIRM YES;
+USE '%WORK%/beagle-test.lbr';
+EDIT A.mod;
+ADD R@beagle-test (20.32 20.32);
+EDIT B.mod;
+EDIT .m2;
+ADD R@beagle-test (20.32 20.32);
+EDIT .m3;
+REMOVE .m2;
+EDIT .s1;
+MODULE A (50.8 50.8);
+RENAME A.mod C.mod;
+REMOVE B.mod;

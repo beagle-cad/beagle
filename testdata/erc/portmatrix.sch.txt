@@ -1,0 +1,71 @@
+E	1	0	102	SUPPLY pin VCC overwritten with PIN_SUP	1	8128000	32512000	VCC	PIN_SUP				
+E	1	0	102	SUPPLY pin VCC overwritten with POUT_SUP	1	8128000	69088000	VCC	POUT_SUP				
+E	1	0	102	SUPPLY pin VCC overwritten with PIO_SUP	1	8128000	105664000	VCC	PIO_SUP				
+E	1	0	102	SUPPLY pin VCC overwritten with POC_SUP	1	8128000	142240000	VCC	POC_SUP				
+E	1	0	102	SUPPLY pin VCC overwritten with PHIZ_SUP	1	8128000	178816000	VCC	PHIZ_SUP				
+E	1	0	102	SUPPLY pin VCC overwritten with PPAS_SUP	1	8128000	215392000	VCC	PPAS_SUP				
+E	1	0	102	SUPPLY pin VCC overwritten with PPWR_SUP	1	8128000	251968000	VCC	PPWR_SUP				
+E	1	0	102	SUPPLY pin VCC overwritten with PSUP_SUP	1	8128000	288544000	VCC	PSUP_SUP				
+E	1	0	102	SUPPLY pin VCC overwritten with PNC_SUP	1	8128000	325120000	VCC	PNC_SUP				
+E	2	0	201	SUPPLY pin VCC overwritten with more than one signal (PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP)	1	8128000	325120000	VCC	PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP				
+E	2	0	201	SUPPLY pin VCC overwritten with more than one signal (PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP)	1	8128000	288544000	VCC	PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP				
+E	2	0	201	SUPPLY pin VCC overwritten with more than one signal (PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP)	1	8128000	251968000	VCC	PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP				
+E	2	0	201	SUPPLY pin VCC overwritten with more than one signal (PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP)	1	8128000	215392000	VCC	PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP				
+E	2	0	201	SUPPLY pin VCC overwritten with more than one signal (PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP)	1	8128000	178816000	VCC	PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP				
+E	2	0	201	SUPPLY pin VCC overwritten with more than one signal (PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP)	1	8128000	142240000	VCC	PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP				
+E	2	0	201	SUPPLY pin VCC overwritten with more than one signal (PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP)	1	8128000	105664000	VCC	PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP				
+E	2	0	201	SUPPLY pin VCC overwritten with more than one signal (PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP)	1	8128000	69088000	VCC	PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP				
+E	2	0	201	SUPPLY pin VCC overwritten with more than one signal (PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP)	1	8128000	32512000	VCC	PIN_SUP, POUT_SUP, PIO_SUP, POC_SUP, PHIZ_SUP, PPAS_SUP, PPWR_SUP, PSUP_SUP, PNC_SUP				
+E	1	0	104	POWER pin U7 P connected to PIN_PWR	1	8128000	28448000	U7	P	PIN_PWR			
+E	1	0	103	NC pin U9 P connected to PIN_NC	1	8128000	36576000	U9	P	PIN_NC			
+E	1	0	104	POWER pin U16 P connected to POUT_PWR	1	8128000	65024000	U16	P	POUT_PWR			
+E	1	0	103	NC pin U18 P connected to POUT_NC	1	8128000	73152000	U18	P	POUT_NC			
+E	1	0	104	POWER pin U25 P connected to PIO_PWR	1	8128000	101600000	U25	P	PIO_PWR			
+E	1	0	103	NC pin U27 P connected to PIO_NC	1	8128000	109728000	U27	P	PIO_NC			
+E	1	0	104	POWER pin U34 P connected to POC_PWR	1	8128000	138176000	U34	P	POC_PWR			
+E	1	0	103	NC pin U36 P connected to POC_NC	1	8128000	146304000	U36	P	POC_NC			
+E	1	0	104	POWER pin U43 P connected to PHIZ_PWR	1	8128000	174752000	U43	P	PHIZ_PWR			
+E	1	0	103	NC pin U45 P connected to PHIZ_NC	1	8128000	182880000	U45	P	PHIZ_NC			
+E	1	0	104	POWER pin U52 P connected to PPAS_PWR	1	8128000	211328000	U52	P	PPAS_PWR			
+E	1	0	103	NC pin U54 P connected to PPAS_NC	1	8128000	219456000	U54	P	PPAS_NC			
+E	1	0	104	POWER pin U61 P connected to PPWR_PWR	1	8128000	247904000	U61	P	PPWR_PWR			
+E	1	0	103	NC pin U63 P connected to PPWR_NC	1	8128000	256032000	U63	P	PPWR_NC			
+E	1	0	104	POWER pin U70 P connected to PSUP_PWR	1	8128000	284480000	U70	P	PSUP_PWR			
+E	1	0	103	NC pin U72 P connected to PSUP_NC	1	8128000	292608000	U72	P	PSUP_NC			
+E	1	0	104	POWER pin U79 P connected to PNC_PWR	1	8128000	321056000	U79	P	PNC_PWR			
+E	1	0	103	NC pin U81 P connected to PNC_NC	1	8128000	329184000	U81	P	PNC_NC			
+E	2	0	213	Direction 'hiz' of port PHIZ_OUT not compatible with pins on net within module	1	26009600	34950400	PHIZ_OUT	hiz				
+E	2	0	213	Direction 'hiz' of port PHIZ_PWR not compatible with pins on net within module	1	26009600	30886400	PHIZ_PWR	hiz				
+E	1	0	106	Only one pin on net PHIZ_SUP	1	8128000	178816000	PHIZ_SUP					
+E	2	0	213	Direction 'in' of port PIN_HIZ not compatible with pins on net within module	1	26009600	61772800	PIN_HIZ	in				
+E	2	0	213	Direction 'in' of port PIN_IO not compatible with pins on net within module	1	26009600	63398400	PIN_IO	in				
+E	2	0	213	Direction 'in' of port PIN_OC not compatible with pins on net within module	1	26009600	62585600	PIN_OC	in				
+E	2	0	213	Direction 'in' of port PIN_OUT not compatible with pins on net within module	1	26009600	64211200	PIN_OUT	in				
+E	2	0	213	Direction 'in' of port PIN_PWR not compatible with pins on net within module	1	26009600	60147200	PIN_PWR	in				
+E	1	0	106	Only one pin on net PIN_SUP	1	8128000	32512000	PIN_SUP					
+E	2	0	213	Direction 'io' of port PIO_PWR not compatible with pins on net within module	1	26009600	45516800	PIO_PWR	io				
+E	1	0	106	Only one pin on net PIO_SUP	1	8128000	105664000	PIO_SUP					
+E	2	0	213	Direction 'nc' of port PNC_HIZ not compatible with pins on net within module	1	26009600	3251200	PNC_HIZ	nc				
+E	2	0	213	Direction 'nc' of port PNC_IN not compatible with pins on net within module	1	26009600	6502400	PNC_IN	nc				
+E	2	0	213	Direction 'nc' of port PNC_IO not compatible with pins on net within module	1	26009600	4876800	PNC_IO	nc				
+E	2	0	213	Direction 'nc' of port PNC_OC not compatible with pins on net within module	1	26009600	4064000	PNC_OC	nc				
+E	2	0	213	Direction 'nc' of port PNC_OUT not compatible with pins on net within module	1	26009600	5689600	PNC_OUT	nc				
+E	2	0	213	Direction 'nc' of port PNC_PAS not compatible with pins on net within module	1	26009600	2438400	PNC_PAS	nc				
+E	2	0	213	Direction 'nc' of port PNC_PWR not compatible with pins on net within module	1	26009600	1625600	PNC_PWR	nc				
+E	1	0	106	Only one pin on net PNC_SUP	1	8128000	325120000	PNC_SUP					
+E	2	0	213	Direction 'oc' of port POC_OUT not compatible with pins on net within module	1	26009600	42265600	POC_OUT	oc				
+E	2	0	213	Direction 'oc' of port POC_PWR not compatible with pins on net within module	1	26009600	38201600	POC_PWR	oc				
+E	1	0	106	Only one pin on net POC_SUP	1	8128000	142240000	POC_SUP					
+E	2	0	213	Direction 'out' of port POUT_PWR not compatible with pins on net within module	1	26009600	52832000	POUT_PWR	out				
+E	1	0	106	Only one pin on net POUT_SUP	1	8128000	69088000	POUT_SUP					
+E	2	0	213	Direction 'pas' of port PPAS_HIZ not compatible with pins on net within module	1	26009600	25196800	PPAS_HIZ	pas				
+E	2	0	213	Direction 'pas' of port PPAS_IO not compatible with pins on net within module	1	26009600	26822400	PPAS_IO	pas				
+E	2	0	213	Direction 'pas' of port PPAS_OC not compatible with pins on net within module	1	26009600	26009600	PPAS_OC	pas				
+E	2	0	213	Direction 'pas' of port PPAS_OUT not compatible with pins on net within module	1	26009600	27635200	PPAS_OUT	pas				
+E	2	0	213	Direction 'pas' of port PPAS_PWR not compatible with pins on net within module	1	26009600	23571200	PPAS_PWR	pas				
+E	1	0	106	Only one pin on net PPAS_SUP	1	8128000	215392000	PPAS_SUP					
+E	2	0	213	Direction 'pwr' of port PPWR_OC not compatible with pins on net within module	1	26009600	18694400	PPWR_OC	pwr				
+E	2	0	213	Direction 'pwr' of port PPWR_OUT not compatible with pins on net within module	1	26009600	20320000	PPWR_OUT	pwr				
+E	1	0	106	Only one pin on net PPWR_SUP	1	8128000	251968000	PPWR_SUP					
+E	2	0	213	Direction 'io' of port PSUP_PWR not compatible with pins on net within module	1	26009600	8940800	PSUP_PWR	io				
+E	1	0	106	Only one pin on net PSUP_SUP	1	8128000	288544000	PSUP_SUP					

@@ -1,0 +1,2 @@
+E	2	0	213	Direction 'in' of port P not compatible with pins on net within module	1	27635200	48768000	P	in				
+E	1	0	108	Missing junction in net P	1	8128000	8128000	P					

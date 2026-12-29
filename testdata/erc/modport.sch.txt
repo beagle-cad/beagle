@@ -1,0 +1,16 @@
+E	2	0	213	Direction 'in' of port IN_HIZ not compatible with pins on net within module	1	26009600	36576000	IN_HIZ	in				
+E	2	0	213	Direction 'in' of port IN_IO not compatible with pins on net within module	1	26009600	41452800	IN_IO	in				
+E	2	0	213	Direction 'in' of port IN_IOIN not compatible with pins on net within module	1	26009600	38201600	IN_IOIN	in				
+E	2	0	213	Direction 'in' of port IN_OUT not compatible with pins on net within module	1	26009600	39014400	IN_OUT	in				
+E	2	0	213	Direction 'nc' of port NC_IN not compatible with pins on net within module	1	26009600	25196800	NC_IN	nc				
+E	2	0	213	Direction 'pas' of port PAS_OUT not compatible with pins on net within module	1	26009600	27635200	PAS_OUT	pas				
+E	1	0	108	Missing junction in net IN_IO	1	8128000	4064000	IN_IO					
+E	1	0	108	Missing junction in net IN_IN	1	8128000	8128000	IN_IN					
+E	1	0	108	Missing junction in net IN_PAS	1	8128000	12192000	IN_PAS					
+E	1	0	108	Missing junction in net IN_OUT	1	8128000	16256000	IN_OUT					
+E	1	0	108	Missing junction in net IN_IOIN	1	8128000	20320000	IN_IOIN					
+E	1	0	108	Missing junction in net OUT_IN	1	8128000	36576000	OUT_IN					
+E	1	0	108	Missing junction in net OUT_PAS	1	8128000	40640000	OUT_PAS					
+E	1	0	108	Missing junction in net OUT_OUT	1	8128000	44704000	OUT_OUT					
+E	1	0	108	Missing junction in net IO_IN	1	8128000	56896000	IO_IN					
+E	1	0	108	Missing junction in net PAS_IN	1	8128000	69088000	PAS_IN					

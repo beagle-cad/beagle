@@ -1,0 +1,4 @@
+# base: synth-base.sch
+GRID MM;
+MOVE (208.28 122.555) (215 130);
+REPOSITION (203.2 116.84);

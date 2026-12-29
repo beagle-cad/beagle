@@ -1,0 +1,2 @@
+E	2	0	213	Direction 'in' of port D0 not compatible with pins on net within module	1	27635200	32512000	D0	in				
+E	1	0	118	Bus referenced by port D[0..1] has no label	1	1625600	12192000	Bus	D[0..1]				

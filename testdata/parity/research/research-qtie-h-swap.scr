@@ -1,0 +1,6 @@
+# base: pair.brd
+# QROUTE round a via, the pads swapped (R2 left of R1).
+GRID MM;
+MOVE R2 (30 20);
+VIA 'OBST' (35 20);
+QROUTEAIRWIRE (37 20);

@@ -1,0 +1,21 @@
+# Beagle's autorouter on the synthetic boards (tools/synthboards/check.sh),
+# against Eagle 9.6.1's goldens (testdata/golden/autoroute/<board>), one
+# attempt each, TopRouter off. Columns: board, Beagle's airwires left,
+# Beagle's vias, Eagle's airwires left, Eagle's vias. check.sh fails when
+# Beagle leaves more airwires than the second column.
+synth-bga-fanout 50 72 50 72
+synth-crossover 2 67 2 84
+synth-led-matrix 8 124 8 109
+synth-logic-grid 6 1178 5 1149
+synth-logic-grid-4l 5 698 5 776
+synth-mcu-periph 20 107 21 98
+synth-passive-array 0 204 2 254
+synth-power-control 8 62 8 59
+synth-qfp-memory 34 164 36 189
+synth-qfp-memory-2l 34 241 36 232
+synth-sensor-hub 15 55 19 50
+synth-single-sided 4 0 6 0
+synth-logic-grid-pre 5 1315 5 1270
+synth-mcu-periph-pre 20 100 21 116
+synth-qfp-memory-pre 34 182 38 178
+synth-logic-grid-xl 38 2572 26 2726

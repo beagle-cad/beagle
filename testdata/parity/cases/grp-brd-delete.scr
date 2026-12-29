@@ -1,0 +1,5 @@
+# base: pair.brd
+GRID MM;
+GROUP ALL;
+NEWGROUP FOO;
+DELETE FOO;

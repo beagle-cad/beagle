@@ -1,0 +1,15 @@
+Partlist
+
+Exported from hier-amp.sch at 10/24/2026 1:40 PM
+
+EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Assembly variant: 
+
+Part     Value          Device     Package  Library     Sheet
+
+AMP1:R1                 R          R0805    beagle-test AMP:1
+AMP1:R2                 R          R0805    beagle-test AMP:1
+AMP2:R1                 R          R0805    beagle-test AMP:1
+AMP2:R2                 R          R0805    beagle-test AMP:1
+R1                      R          R0805    beagle-test 1

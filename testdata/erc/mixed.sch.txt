@@ -1,0 +1,32 @@
+E	1	0	104	POWER pin M12 P connected to X3	1	12192000	20320000	M12	P	X3			
+E	1	0	103	NC pin M29 P connected to X10	1	12192000	48768000	M29	P	X10			
+E	2	0	206	More than one OUTPUT pin on net +5V	1	8128000	12192000	+5V					
+E	2	0	206	More than one OUTPUT pin on net +5V	1	12192000	12192000	+5V					
+E	2	0	208	OUTPUT and SUPPLY pins mixed on net +5V (out)	1	8128000	12192000	+5V	out				
+E	2	0	208	OUTPUT and SUPPLY pins mixed on net +5V (out)	1	12192000	12192000	+5V	out				
+E	2	0	208	OUTPUT and SUPPLY pins mixed on net +5V (sup)	1	16256000	12192000	+5V	sup				
+E	2	0	208	OUTPUT and SUPPLY pins mixed on net GND (out)	1	8128000	16256000	GND	out				
+E	2	0	208	OUTPUT and SUPPLY pins mixed on net GND (sup)	1	12192000	16256000	GND	sup				
+E	2	0	208	OUTPUT and SUPPLY pins mixed on net GND (sup)	1	16256000	16256000	GND	sup				
+E	1	0	106	Only one pin on net GND	1	8128000	16256000	GND					
+E	1	0	106	Only one pin on net GND	1	12192000	16256000	GND					
+E	1	0	106	Only one pin on net GND	1	16256000	16256000	GND					
+E	2	0	208	OUTPUT and SUPPLY pins mixed on net VCC (out)	1	8128000	4064000	VCC	out				
+E	2	0	208	OUTPUT and SUPPLY pins mixed on net VCC (sup)	1	12192000	4064000	VCC	sup				
+E	1	0	106	Only one pin on net VCC	1	8128000	4064000	VCC					
+E	1	0	106	Only one pin on net VCC	1	12192000	4064000	VCC					
+E	2	0	207	OUTPUT and OC pins mixed on net X2 (out)	1	8128000	8128000	X2	out				
+E	2	0	207	OUTPUT and OC pins mixed on net X2 (oc)	1	12192000	8128000	X2	oc				
+E	2	0	207	OUTPUT and OC pins mixed on net X6 (out)	1	8128000	32512000	X6	out				
+E	2	0	207	OUTPUT and OC pins mixed on net X6 (oc)	1	12192000	32512000	X6	oc				
+E	2	0	207	OUTPUT and OC pins mixed on net X6 (oc)	1	16256000	32512000	X6	oc				
+E	2	0	206	More than one OUTPUT pin on net X7	1	8128000	36576000	X7					
+E	2	0	206	More than one OUTPUT pin on net X7	1	12192000	36576000	X7					
+E	2	0	207	OUTPUT and OC pins mixed on net X7 (out)	1	8128000	36576000	X7	out				
+E	2	0	207	OUTPUT and OC pins mixed on net X7 (out)	1	12192000	36576000	X7	out				
+E	2	0	207	OUTPUT and OC pins mixed on net X7 (oc)	1	16256000	36576000	X7	oc				
+E	1	0	108	Missing junction in net +5V	1	12192000	12192000	+5V					
+E	1	0	108	Missing junction in net GND	1	12192000	16256000	GND					
+E	1	0	108	Missing junction in net X6	1	12192000	32512000	X6					
+E	1	0	108	Missing junction in net X7	1	12192000	36576000	X7					
+E	1	0	108	Missing junction in net X8	1	12192000	40640000	X8					

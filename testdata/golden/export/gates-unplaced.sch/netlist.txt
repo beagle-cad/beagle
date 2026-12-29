@@ -1,0 +1,14 @@
+Netlist
+
+Exported from gates-unplaced.sch at 10/24/2026 1:40 PM
+
+EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+
+Net      Part     Pad      Pin        Sheet
+
+GND      IC1      7        GND        * none *
+
+VCC      IC1      14       VCC        * none *
+
+X        IC1      3        O          1
+

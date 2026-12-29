@@ -1,0 +1,3 @@
+# base: synth-base.sch
+# file: synth-edit/synth-parts.lbr
+UPDATE '%WORK%/synth-edit/synth-parts.lbr';

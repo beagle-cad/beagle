@@ -1,0 +1,3 @@
+# base: synth-base.sch
+SET XREF_LABEL_FORMAT '%F%N';
+SET XREF_PART_FORMAT '%S';

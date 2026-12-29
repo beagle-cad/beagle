@@ -1,0 +1,8 @@
+# base: empty.brd
+GRID MM 1;
+LAYER 1;
+SET WIRE_BEND 2;
+LINE (0 0) (2 0);
+TEXT ABC (0 5);
+PATTERN LINEAR 2 100 mil 0 mil (1 0) (10 10);
+PATTERN CIRCULAR 2 -45 ROTATE (0 5) (-10 0) (0 5);

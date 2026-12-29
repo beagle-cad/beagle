@@ -1,0 +1,9 @@
+# base: synth-base.brd
+# A via where one 0.8 mm track ends, away from the pours: MOVE typed at it
+# (synth-brd-move-via-one: Eagle takes the track there).
+GRID MM;
+LAYER 1;
+SET WIRE_BEND 2;
+LINE 'X' 0.8 (150 150) (150 155);
+VIA 'X' (150 155);
+MOVE (150 155) (152 155);

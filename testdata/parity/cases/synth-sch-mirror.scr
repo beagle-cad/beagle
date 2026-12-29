@@ -1,0 +1,3 @@
+# base: synth-base.sch
+GRID MM;
+MIRROR R1;

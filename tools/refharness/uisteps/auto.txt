@@ -1,0 +1,38 @@
+# Eagle's autorouter dialogs: Main Setup; Continue... opens the Routing
+# Variants Dialog with the variants waiting; Start routes (captured while
+# routing and later). TopRouter off and Effort Low.
+# (Leftover .job files next to the board add "Continue existing job";
+# remove them first.)
+wait  -
+activate
+click Edit:
+type AUTO
+key enter
+wait Autorouter Main Setup
+activate
+dump main.txt
+snap main.png
+toggle CheckBox:Variant with TopRouter
+click ComboBox: Down
+sleep 800
+key up
+key enter
+sleep 500
+dump main-set.txt
+snap main-set.png
+click Button:Continue...
+wait Routing Variants
+activate
+sleep 3000
+dump variants-waiting.txt
+snap variants-waiting.png
+click Button:Start
+sleep 5000
+dump started-5s.txt
+snap started-5s.png
+sleep 60000
+dump started-65s.txt
+snap started-65s.png
+sleep 120000
+dump started-185s.txt
+snap started-185s.png

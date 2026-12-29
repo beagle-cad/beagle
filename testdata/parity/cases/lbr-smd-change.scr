@@ -1,0 +1,9 @@
+# base: beagle-test.lbr
+EDIT R0805.pac;
+GRID MM;
+CHANGE SMD 2 1 (-0.95 0);
+CHANGE ROUNDNESS 50 (0.95 0);
+CHANGE CREAM OFF (0.95 0);
+CHANGE STOP OFF (-0.95 0);
+NAME 'X' (0.95 0);
+MIRROR (0.95 0);

@@ -1,0 +1,6 @@
+# base: module-sub.sch
+GRID MM;
+EDIT SUB.mod;
+VARIANT +V1;
+VARIANT V1;
+PREFIX 'QQ';

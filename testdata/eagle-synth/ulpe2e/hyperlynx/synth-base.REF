@@ -1,0 +1,17 @@
+**********************************************************************
+* Exports the board to HyperLynx Signal-Integrity Transfer Format (.HYP)
+* Version 2.00 9/11/97 -- 4.17 15/12/2015
+*
+* EAGLE Version 9.6.1 Copyright (c) 1988-2020 Autodesk, Inc.
+*
+* HyperLynx Board exported from:
+* testdata/eagle-synth/ulpe2e/hyperlynx/synth-base.brd
+* At 11/13/2026 9:02 PM
+*
+* Schematic NOT is loaded.
+*
+*
+**********************************************************************
+* Auto Mapped Reference File for ICs and Us
+*
+U3, 74HC0.PML, 74HC00N_DIP

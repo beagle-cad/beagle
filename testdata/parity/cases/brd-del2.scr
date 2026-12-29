@@ -1,0 +1,16 @@
+# base: empty.brd
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+SET WIRE_BEND 2;
+ADD R0805@beagle-test 'R1' (10 10);
+ADD R0805@beagle-test 'R2' (30 10);
+ADD R0805@beagle-test 'R3' (50 10);
+ADD R0805@beagle-test 'R4' (70 10);
+ADD R0805@beagle-test 'R5' (90 10);
+LAYER 1;
+SIGNAL 'N1' R1 2 R2 1 R3 1 R4 1;
+LINE 'N1' 0.4 (10.95 10) (29.05 10);
+LINE 'N1' 0.4 (49.05 10) (49.05 15) (69.05 15) (69.05 10);
+RATSNEST;
+DELETE (40 10);

@@ -1,0 +1,5 @@
+# base: pair.sch
+VALUE R1 '4700';
+VALUE R2 '47k';
+FILTER RUN '(Value = 4.7k)';
+MOVE (> 0 0) (0 5.08);

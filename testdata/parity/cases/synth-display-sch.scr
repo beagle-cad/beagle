@@ -1,0 +1,5 @@
+# base: synth-base.sch
+DISPLAY NONE;
+DISPLAY 91 94 95;
+DISPLAY ALL;
+DISPLAY -Values;

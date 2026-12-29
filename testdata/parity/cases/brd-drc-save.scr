@@ -1,0 +1,3 @@
+# base: pair.brd
+# also: out.dru
+DRC SAVE '%WORK%/out.dru';

@@ -1,0 +1,21 @@
+E	1	0	106	Only one pin on net B0	1	8128000	8128000	B0					
+E	1	0	106	Only one pin on net B1	1	8128000	16256000	B1					
+E	1	0	106	Only one pin on net B2	1	8128000	24384000	B2					
+E	1	0	106	Only one pin on net B3	1	8128000	32512000	B3					
+E	1	0	106	Only one pin on net B4	1	8128000	40640000	B4					
+E	1	0	106	Only one pin on net B5	1	8128000	48768000	B5					
+E	1	0	106	Only one pin on net B6	1	8128000	56896000	B6					
+E	1	0	106	Only one pin on net B7	1	8128000	65024000	B7					
+E	1	0	106	Only one pin on net B8	1	8128000	73152000	B8					
+E	1	0	106	Only one pin on net B9	1	8128000	81280000	B9					
+E	1	0	106	Only one pin on net B10	1	8128000	89408000	B10					
+E	1	0	106	Only one pin on net B11	1	8128000	97536000	B11					
+E	1	0	106	Only one pin on net B12	1	8128000	105664000	B12					
+E	1	0	106	Only one pin on net B13	1	8128000	113792000	B13					
+E	1	0	106	Only one pin on net B14	1	8128000	121920000	B14					
+E	1	0	110	Close but unconnected wires in nets A0 and B0	1	16111360	8128000	A0	B0				
+E	1	0	110	Close but unconnected wires in nets A1 and B1	1	16110400	16256000	A1	B1				
+E	1	0	110	Close but unconnected wires in nets A2 and B2	1	16109760	24384000	A2	B2				
+E	1	0	110	Close but unconnected wires in nets A3 and B3	1	16109696	32512000	A3	B3				
+E	1	0	110	Close but unconnected wires in nets A7 and B7	1	16112000	65024000	A7	B7				
+E	1	0	110	Close but unconnected wires in nets A14 and B14	1	16160000	121920000	A14	B14				

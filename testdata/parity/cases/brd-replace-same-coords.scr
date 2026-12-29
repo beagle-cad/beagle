@@ -1,0 +1,10 @@
+# base: fanout.brd
+# file: same.lbr
+# accept: Warning
+GRID MM;
+USE '%WORK%/same.lbr';
+ADD P1@same 'X1' (-1.27 -12.7);
+LAYER 1;
+SIGNAL 'Z1' (-2.54 -12.7) (0 -12.7);
+SET REPLACE_SAME COORDS;
+REPLACE P2@same (-1.27 -12.7);

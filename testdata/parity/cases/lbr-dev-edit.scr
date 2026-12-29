@@ -1,0 +1,8 @@
+# base: beagle-test.lbr
+EDIT 7400.dev;
+GRID MM;
+NAME 'X' (0 10.16);
+DELETE (0 -10.16);
+MOVE (25.4 0) (30 0);
+PACKAGE N;
+CONNECT X.I0 2 X.I1 1;

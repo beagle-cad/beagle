@@ -1,0 +1,4 @@
+# base: pair.brd
+GRID MM;
+VIA (45 25);
+CHANGE DIAMETER 0.1 (45 25);

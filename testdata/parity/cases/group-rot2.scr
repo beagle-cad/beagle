@@ -1,0 +1,14 @@
+# base: empty.brd
+GRID MM 1;
+SET WIRE_BEND 2;
+LAYER 21;
+LINE 0.2 (0 0) (20 0);
+LINE 0.2 (12 10) (18 10);
+RECT (12 22) (18 26);
+CIRCLE 0.2 (15 32) (17 32);
+LAYER 25;
+TEXT 'in' (12 65);
+HOLE 1 (15 70);
+GROUP (10 -5) (30 -5) (30 80) (10 80) (>10 -5);
+ROTATE R90 (>15 30);
+MIRROR (>15 30);

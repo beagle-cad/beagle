@@ -1,0 +1,21 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+EDIT SUB.mod;
+ADD 7400LSN@beagle-test (20.32 20.32);
+ADD R@beagle-test (60.96 20.32);
+ADD GND@beagle-test (76.2 10.16);
+NET (66.04 20.32) (76.2 20.32) (76.2 12.7);
+NET 'X' (30.48 20.32) (55.88 20.32);
+NET 'A' (10.16 22.86) (0 22.86);
+EDIT TOP2.mod;
+MODULE SUB (50.8 50.8);
+EDIT .s1;
+ADD R@beagle-test (12.7 50.8);
+ADD GND@beagle-test (5.08 40.64);
+NET (7.62 50.8) (5.08 50.8) (5.08 43.18);
+MODULE SUB +100 (50.8 50.8);
+MODULE SUB (50.8 101.6);
+MODULE TOP2 (127 101.6);
+PORT 'SUB' 'A' (0 -20);

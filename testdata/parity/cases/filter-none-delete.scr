@@ -1,0 +1,4 @@
+# base: pair.sch
+GROUP ALL;
+FILTER RUN '(Name = XYZ)';
+DELETE (> 0 0);

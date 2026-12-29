@@ -1,0 +1,769 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.1">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="50" unitdist="mil" unit="mil" style="lines" multiple="1" display="no" altdistance="5" altunitdist="mil" altunit="mil"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="yes" active="yes"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="yes" active="yes"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+</layers>
+<board>
+<plain>
+<wire x1="0" y1="0" x2="60" y2="0" width="0" layer="20"/>
+<wire x1="60" y1="0" x2="60" y2="60" width="0" layer="20"/>
+<wire x1="60" y1="60" x2="0" y2="60" width="0" layer="20"/>
+<wire x1="0" y1="60" x2="0" y2="0" width="0" layer="20"/>
+<text x="1.5" y="1.5" size="1.2" layer="21">synth-bga-fanout</text>
+</plain>
+<libraries>
+<library name="synth">
+<description>Synthetic test parts (Beagle)</description>
+<packages>
+<package name="BGA100">
+<description>Ball grid array, 10x10, 1 mm pitch</description>
+<smd name="A1" x="-4.5" y="4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="A2" x="-3.5" y="4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="A3" x="-2.5" y="4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="A4" x="-1.5" y="4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="A5" x="-0.5" y="4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="A6" x="0.5" y="4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="A7" x="1.5" y="4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="A8" x="2.5" y="4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="A9" x="3.5" y="4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="A10" x="4.5" y="4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="B1" x="-4.5" y="3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="B2" x="-3.5" y="3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="B3" x="-2.5" y="3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="B4" x="-1.5" y="3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="B5" x="-0.5" y="3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="B6" x="0.5" y="3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="B7" x="1.5" y="3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="B8" x="2.5" y="3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="B9" x="3.5" y="3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="B10" x="4.5" y="3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="C1" x="-4.5" y="2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="C2" x="-3.5" y="2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="C3" x="-2.5" y="2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="C4" x="-1.5" y="2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="C5" x="-0.5" y="2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="C6" x="0.5" y="2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="C7" x="1.5" y="2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="C8" x="2.5" y="2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="C9" x="3.5" y="2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="C10" x="4.5" y="2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="D1" x="-4.5" y="1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="D2" x="-3.5" y="1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="D3" x="-2.5" y="1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="D4" x="-1.5" y="1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="D5" x="-0.5" y="1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="D6" x="0.5" y="1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="D7" x="1.5" y="1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="D8" x="2.5" y="1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="D9" x="3.5" y="1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="D10" x="4.5" y="1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="E1" x="-4.5" y="0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="E2" x="-3.5" y="0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="E3" x="-2.5" y="0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="E4" x="-1.5" y="0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="E5" x="-0.5" y="0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="E6" x="0.5" y="0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="E7" x="1.5" y="0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="E8" x="2.5" y="0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="E9" x="3.5" y="0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="E10" x="4.5" y="0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="F1" x="-4.5" y="-0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="F2" x="-3.5" y="-0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="F3" x="-2.5" y="-0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="F4" x="-1.5" y="-0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="F5" x="-0.5" y="-0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="F6" x="0.5" y="-0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="F7" x="1.5" y="-0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="F8" x="2.5" y="-0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="F9" x="3.5" y="-0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="F10" x="4.5" y="-0.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="G1" x="-4.5" y="-1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="G2" x="-3.5" y="-1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="G3" x="-2.5" y="-1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="G4" x="-1.5" y="-1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="G5" x="-0.5" y="-1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="G6" x="0.5" y="-1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="G7" x="1.5" y="-1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="G8" x="2.5" y="-1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="G9" x="3.5" y="-1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="G10" x="4.5" y="-1.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="H1" x="-4.5" y="-2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="H2" x="-3.5" y="-2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="H3" x="-2.5" y="-2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="H4" x="-1.5" y="-2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="H5" x="-0.5" y="-2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="H6" x="0.5" y="-2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="H7" x="1.5" y="-2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="H8" x="2.5" y="-2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="H9" x="3.5" y="-2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="H10" x="4.5" y="-2.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="J1" x="-4.5" y="-3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="J2" x="-3.5" y="-3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="J3" x="-2.5" y="-3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="J4" x="-1.5" y="-3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="J5" x="-0.5" y="-3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="J6" x="0.5" y="-3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="J7" x="1.5" y="-3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="J8" x="2.5" y="-3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="J9" x="3.5" y="-3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="J10" x="4.5" y="-3.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="K1" x="-4.5" y="-4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="K2" x="-3.5" y="-4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="K3" x="-2.5" y="-4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="K4" x="-1.5" y="-4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="K5" x="-0.5" y="-4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="K6" x="0.5" y="-4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="K7" x="1.5" y="-4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="K8" x="2.5" y="-4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="K9" x="3.5" y="-4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<smd name="K10" x="4.5" y="-4.5" dx="0.45" dy="0.45" layer="1" roundness="100"/>
+<wire x1="-5.5" y1="-5.5" x2="5.5" y2="-5.5" width="0.127" layer="21"/>
+<wire x1="5.5" y1="-5.5" x2="5.5" y2="5.5" width="0.127" layer="21"/>
+<wire x1="5.5" y1="5.5" x2="-5.5" y2="5.5" width="0.127" layer="21"/>
+<wire x1="-5.5" y1="5.5" x2="-5.5" y2="-5.5" width="0.127" layer="21"/>
+<circle x="-5.5" y="5.5" radius="0.2" width="0.2" layer="21"/>
+<text x="0" y="6.1" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+<package name="C0402">
+<description>Two-terminal chip, 1 mm pad pitch</description>
+<smd name="1" x="-0.5" y="0" dx="0.6" dy="0.6" layer="1"/>
+<smd name="2" x="0.5" y="0" dx="0.6" dy="0.6" layer="1"/>
+<wire x1="-0.5" y1="-0.25" x2="0.5" y2="-0.25" width="0.127" layer="51"/>
+<wire x1="0.5" y1="-0.25" x2="0.5" y2="0.25" width="0.127" layer="51"/>
+<wire x1="0.5" y1="0.25" x2="-0.5" y2="0.25" width="0.127" layer="51"/>
+<wire x1="-0.5" y1="0.25" x2="-0.5" y2="-0.25" width="0.127" layer="51"/>
+</package>
+<package name="FPC30">
+<description>Flat flex connector, 30 contacts, 0.5 mm</description>
+<smd name="1" x="-7.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="2" x="-6.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="3" x="-6.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="4" x="-5.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="5" x="-5.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="6" x="-4.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="7" x="-4.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="8" x="-3.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="9" x="-3.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="10" x="-2.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="11" x="-2.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="12" x="-1.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="13" x="-1.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="14" x="-0.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="15" x="-0.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="16" x="0.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="17" x="0.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="18" x="1.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="19" x="1.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="20" x="2.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="21" x="2.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="22" x="3.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="23" x="3.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="24" x="4.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="25" x="4.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="26" x="5.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="27" x="5.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="28" x="6.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="29" x="6.75" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="30" x="7.25" y="0" dx="0.3" dy="1.3" layer="1"/>
+<smd name="M1" x="-9.25" y="-2.6" dx="1.8" dy="2.2" layer="1"/>
+<smd name="M2" x="9.25" y="-2.6" dx="1.8" dy="2.2" layer="1"/>
+<wire x1="-10.25" y1="-2.7" x2="10.25" y2="-2.7" width="0.127" layer="51"/>
+<wire x1="10.25" y1="-2.7" x2="10.25" y2="2.7" width="0.127" layer="51"/>
+<wire x1="10.25" y1="2.7" x2="-10.25" y2="2.7" width="0.127" layer="51"/>
+<wire x1="-10.25" y1="2.7" x2="-10.25" y2="-2.7" width="0.127" layer="51"/>
+<text x="0" y="1.6" size="0.8" layer="25" align="center">&gt;NAME</text>
+</package>
+</packages>
+</library>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+<class number="1" name="power" width="0.4064" drill="0">
+</class>
+</classes>
+<designrules name="default">
+<description language="en">&lt;b&gt;Beagle default design rules&lt;/b&gt;
+&lt;p&gt;
+Clearances, sizes and restrings suitable for common two-layer boards.
+Adjust them to your manufacturer's capabilities.</description>
+<param name="layerSetup" value="(1*2*15*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="6mil"/>
+<param name="mdWirePad" value="6mil"/>
+<param name="mdWireVia" value="6mil"/>
+<param name="mdPadPad" value="6mil"/>
+<param name="mdPadVia" value="6mil"/>
+<param name="mdViaVia" value="6mil"/>
+<param name="mdSmdPad" value="6mil"/>
+<param name="mdSmdVia" value="6mil"/>
+<param name="mdSmdSmd" value="6mil"/>
+<param name="mdViaViaSameLayer" value="6mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="6mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="6mil"/>
+<param name="msDrill" value="0.2mm"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="8mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="8mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="-1"/>
+<param name="psBottom" value="-1"/>
+<param name="psFirst" value="-1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
+<param name="useDiameter" value="13"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="50mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="0"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="-"/>
+<param name="PrefDir.2" value="|"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="-"/>
+<param name="PrefDir.16" value="|"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="5"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="0"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfNonPref" value="0"/>
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="25"/>
+</pass>
+</autorouter>
+<elements>
+<element name="U1" library="synth" package="BGA100" value="BGA100" x="30" y="30"/>
+<element name="J1" library="synth" package="FPC30" value="FPC" x="30" y="6"/>
+<element name="J2" library="synth" package="FPC30" value="FPC" x="54" y="30" rot="R90"/>
+<element name="J3" library="synth" package="FPC30" value="FPC" x="30" y="54" rot="R180"/>
+<element name="J4" library="synth" package="FPC30" value="FPC" x="6" y="30" rot="R270"/>
+<element name="C1" library="synth" package="C0402" value="100n" x="22" y="22"/>
+<element name="C2" library="synth" package="C0402" value="100n" x="38" y="22"/>
+<element name="C3" library="synth" package="C0402" value="100n" x="22" y="38"/>
+<element name="C4" library="synth" package="C0402" value="100n" x="38" y="38"/>
+</elements>
+<signals>
+<signal name="+1V2" class="1">
+<contactref element="U1" pad="D4"/>
+<contactref element="U1" pad="D6"/>
+<contactref element="U1" pad="E5"/>
+<contactref element="U1" pad="E7"/>
+<contactref element="U1" pad="F4"/>
+<contactref element="U1" pad="F6"/>
+<contactref element="U1" pad="G5"/>
+<contactref element="U1" pad="G7"/>
+<contactref element="C1" pad="1"/>
+<contactref element="C2" pad="1"/>
+<contactref element="C3" pad="1"/>
+<contactref element="C4" pad="1"/>
+</signal>
+<signal name="F0_0">
+<contactref element="U1" pad="K1"/>
+<contactref element="J1" pad="4"/>
+</signal>
+<signal name="F0_1">
+<contactref element="U1" pad="J1"/>
+<contactref element="J1" pad="5"/>
+</signal>
+<signal name="F0_10">
+<contactref element="U1" pad="K6"/>
+<contactref element="J1" pad="14"/>
+</signal>
+<signal name="F0_11">
+<contactref element="U1" pad="J6"/>
+<contactref element="J1" pad="15"/>
+</signal>
+<signal name="F0_12">
+<contactref element="U1" pad="K7"/>
+<contactref element="J1" pad="16"/>
+</signal>
+<signal name="F0_13">
+<contactref element="U1" pad="J7"/>
+<contactref element="J1" pad="17"/>
+</signal>
+<signal name="F0_14">
+<contactref element="U1" pad="K8"/>
+<contactref element="J1" pad="18"/>
+</signal>
+<signal name="F0_15">
+<contactref element="U1" pad="J8"/>
+<contactref element="J1" pad="19"/>
+</signal>
+<signal name="F0_16">
+<contactref element="U1" pad="K9"/>
+<contactref element="J1" pad="20"/>
+</signal>
+<signal name="F0_17">
+<contactref element="U1" pad="K10"/>
+<contactref element="J1" pad="21"/>
+</signal>
+<signal name="F0_2">
+<contactref element="U1" pad="K2"/>
+<contactref element="J1" pad="9"/>
+</signal>
+<signal name="F0_3">
+<contactref element="U1" pad="J2"/>
+<contactref element="J1" pad="7"/>
+</signal>
+<signal name="F0_4">
+<contactref element="U1" pad="K3"/>
+<contactref element="J1" pad="13"/>
+</signal>
+<signal name="F0_5">
+<contactref element="U1" pad="J3"/>
+<contactref element="J1" pad="10"/>
+</signal>
+<signal name="F0_6">
+<contactref element="U1" pad="K4"/>
+<contactref element="J1" pad="6"/>
+</signal>
+<signal name="F0_7">
+<contactref element="U1" pad="J4"/>
+<contactref element="J1" pad="11"/>
+</signal>
+<signal name="F0_8">
+<contactref element="U1" pad="K5"/>
+<contactref element="J1" pad="12"/>
+</signal>
+<signal name="F0_9">
+<contactref element="U1" pad="J5"/>
+<contactref element="J1" pad="8"/>
+</signal>
+<signal name="F1_0">
+<contactref element="U1" pad="A1"/>
+<contactref element="J2" pad="4"/>
+</signal>
+<signal name="F1_1">
+<contactref element="U1" pad="A2"/>
+<contactref element="J2" pad="5"/>
+</signal>
+<signal name="F1_10">
+<contactref element="U1" pad="E1"/>
+<contactref element="J2" pad="14"/>
+</signal>
+<signal name="F1_11">
+<contactref element="U1" pad="E2"/>
+<contactref element="J2" pad="19"/>
+</signal>
+<signal name="F1_12">
+<contactref element="U1" pad="F1"/>
+<contactref element="J2" pad="21"/>
+</signal>
+<signal name="F1_13">
+<contactref element="U1" pad="F2"/>
+<contactref element="J2" pad="17"/>
+</signal>
+<signal name="F1_14">
+<contactref element="U1" pad="G1"/>
+<contactref element="J2" pad="18"/>
+</signal>
+<signal name="F1_15">
+<contactref element="U1" pad="G2"/>
+<contactref element="J2" pad="15"/>
+</signal>
+<signal name="F1_16">
+<contactref element="U1" pad="H1"/>
+<contactref element="J2" pad="20"/>
+</signal>
+<signal name="F1_17">
+<contactref element="U1" pad="H2"/>
+<contactref element="J2" pad="16"/>
+</signal>
+<signal name="F1_2">
+<contactref element="U1" pad="A3"/>
+<contactref element="J2" pad="13"/>
+</signal>
+<signal name="F1_3">
+<contactref element="U1" pad="B1"/>
+<contactref element="J2" pad="7"/>
+</signal>
+<signal name="F1_4">
+<contactref element="U1" pad="B2"/>
+<contactref element="J2" pad="8"/>
+</signal>
+<signal name="F1_5">
+<contactref element="U1" pad="B3"/>
+<contactref element="J2" pad="9"/>
+</signal>
+<signal name="F1_6">
+<contactref element="U1" pad="C1"/>
+<contactref element="J2" pad="10"/>
+</signal>
+<signal name="F1_7">
+<contactref element="U1" pad="C2"/>
+<contactref element="J2" pad="11"/>
+</signal>
+<signal name="F1_8">
+<contactref element="U1" pad="D1"/>
+<contactref element="J2" pad="12"/>
+</signal>
+<signal name="F1_9">
+<contactref element="U1" pad="D2"/>
+<contactref element="J2" pad="6"/>
+</signal>
+<signal name="F2_0">
+<contactref element="U1" pad="A10"/>
+<contactref element="J3" pad="4"/>
+</signal>
+<signal name="F2_1">
+<contactref element="U1" pad="B10"/>
+<contactref element="J3" pad="5"/>
+</signal>
+<signal name="F2_10">
+<contactref element="U1" pad="B7"/>
+<contactref element="J3" pad="20"/>
+</signal>
+<signal name="F2_11">
+<contactref element="U1" pad="C7"/>
+<contactref element="J3" pad="15"/>
+</signal>
+<signal name="F2_12">
+<contactref element="U1" pad="A6"/>
+<contactref element="J3" pad="14"/>
+</signal>
+<signal name="F2_13">
+<contactref element="U1" pad="B6"/>
+<contactref element="J3" pad="21"/>
+</signal>
+<signal name="F2_14">
+<contactref element="U1" pad="A5"/>
+<contactref element="J3" pad="18"/>
+</signal>
+<signal name="F2_15">
+<contactref element="U1" pad="B5"/>
+<contactref element="J3" pad="19"/>
+</signal>
+<signal name="F2_16">
+<contactref element="U1" pad="A4"/>
+<contactref element="J3" pad="16"/>
+</signal>
+<signal name="F2_17">
+<contactref element="U1" pad="B4"/>
+<contactref element="J3" pad="17"/>
+</signal>
+<signal name="F2_2">
+<contactref element="U1" pad="C10"/>
+<contactref element="J3" pad="6"/>
+</signal>
+<signal name="F2_3">
+<contactref element="U1" pad="A9"/>
+<contactref element="J3" pad="7"/>
+</signal>
+<signal name="F2_4">
+<contactref element="U1" pad="B9"/>
+<contactref element="J3" pad="8"/>
+</signal>
+<signal name="F2_5">
+<contactref element="U1" pad="C9"/>
+<contactref element="J3" pad="9"/>
+</signal>
+<signal name="F2_6">
+<contactref element="U1" pad="A8"/>
+<contactref element="J3" pad="10"/>
+</signal>
+<signal name="F2_7">
+<contactref element="U1" pad="B8"/>
+<contactref element="J3" pad="11"/>
+</signal>
+<signal name="F2_8">
+<contactref element="U1" pad="C8"/>
+<contactref element="J3" pad="12"/>
+</signal>
+<signal name="F2_9">
+<contactref element="U1" pad="A7"/>
+<contactref element="J3" pad="13"/>
+</signal>
+<signal name="F3_0">
+<contactref element="U1" pad="J10"/>
+<contactref element="J4" pad="20"/>
+</signal>
+<signal name="F3_1">
+<contactref element="U1" pad="J9"/>
+<contactref element="J4" pad="11"/>
+</signal>
+<signal name="F3_10">
+<contactref element="U1" pad="F8"/>
+<contactref element="J4" pad="14"/>
+</signal>
+<signal name="F3_11">
+<contactref element="U1" pad="E10"/>
+<contactref element="J4" pad="15"/>
+</signal>
+<signal name="F3_12">
+<contactref element="U1" pad="E9"/>
+<contactref element="J4" pad="16"/>
+</signal>
+<signal name="F3_13">
+<contactref element="U1" pad="E8"/>
+<contactref element="J4" pad="17"/>
+</signal>
+<signal name="F3_14">
+<contactref element="U1" pad="D10"/>
+<contactref element="J4" pad="18"/>
+</signal>
+<signal name="F3_15">
+<contactref element="U1" pad="D9"/>
+<contactref element="J4" pad="19"/>
+</signal>
+<signal name="F3_16">
+<contactref element="U1" pad="D8"/>
+<contactref element="J4" pad="4"/>
+</signal>
+<signal name="F3_2">
+<contactref element="U1" pad="H10"/>
+<contactref element="J4" pad="6"/>
+</signal>
+<signal name="F3_3">
+<contactref element="U1" pad="H9"/>
+<contactref element="J4" pad="7"/>
+</signal>
+<signal name="F3_4">
+<contactref element="U1" pad="H8"/>
+<contactref element="J4" pad="8"/>
+</signal>
+<signal name="F3_5">
+<contactref element="U1" pad="G10"/>
+<contactref element="J4" pad="9"/>
+</signal>
+<signal name="F3_6">
+<contactref element="U1" pad="G9"/>
+<contactref element="J4" pad="10"/>
+</signal>
+<signal name="F3_7">
+<contactref element="U1" pad="G8"/>
+<contactref element="J4" pad="12"/>
+</signal>
+<signal name="F3_8">
+<contactref element="U1" pad="F10"/>
+<contactref element="J4" pad="5"/>
+</signal>
+<signal name="F3_9">
+<contactref element="U1" pad="F9"/>
+<contactref element="J4" pad="13"/>
+</signal>
+<signal name="GND" class="1">
+<contactref element="U1" pad="D5"/>
+<contactref element="U1" pad="D7"/>
+<contactref element="U1" pad="E4"/>
+<contactref element="U1" pad="E6"/>
+<contactref element="U1" pad="F5"/>
+<contactref element="U1" pad="F7"/>
+<contactref element="U1" pad="G4"/>
+<contactref element="U1" pad="G6"/>
+<contactref element="J1" pad="1"/>
+<contactref element="J1" pad="30"/>
+<contactref element="J1" pad="M1"/>
+<contactref element="J1" pad="M2"/>
+<contactref element="J2" pad="1"/>
+<contactref element="J2" pad="30"/>
+<contactref element="J2" pad="M1"/>
+<contactref element="J2" pad="M2"/>
+<contactref element="J3" pad="1"/>
+<contactref element="J3" pad="30"/>
+<contactref element="J3" pad="M1"/>
+<contactref element="J3" pad="M2"/>
+<contactref element="J4" pad="1"/>
+<contactref element="J4" pad="30"/>
+<contactref element="J4" pad="M1"/>
+<contactref element="J4" pad="M2"/>
+<contactref element="C1" pad="2"/>
+<contactref element="C2" pad="2"/>
+<contactref element="C3" pad="2"/>
+<contactref element="C4" pad="2"/>
+</signal>
+</signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
+</board>
+</drawing>
+</eagle>

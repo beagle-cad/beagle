@@ -1,0 +1,9 @@
+# base: beagle-test.lbr
+EDIT DIP2.pac;
+GRID MM;
+SMD (5 0);
+SMD 2 1 (7 0);
+SMD 1.5 0.5 -100 R90 'S1' (9 0);
+SMD (11 0);
+SMD NOSTOP NOCREAM (13 0);
+SMD NOTHERMALS (15 0);

@@ -1,0 +1,5 @@
+# base: empty.brd
+GRID MM;
+LAYER 21;
+CIRCLE (0 0) (1 0);
+PATTERN LINEAR 3 5 mm 2 mm (1 0) (10 0);

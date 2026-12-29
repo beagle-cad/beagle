@@ -1,0 +1,1296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.1">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="50" unitdist="mil" unit="mm" style="lines" multiple="1" display="no" altdistance="5" altunitdist="mil" altunit="mil"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+</layers>
+<board>
+<plain>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="0"/>
+<vertex x="6" y="0"/>
+<vertex x="10" y="4"/>
+<vertex x="17" y="4"/>
+<vertex x="23" y="10"/>
+<vertex x="10" y="10"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="50"/>
+<vertex x="6" y="50"/>
+<vertex x="10" y="54"/>
+<vertex x="16" y="60"/>
+<vertex x="16" y="67"/>
+<vertex x="0" y="51"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="100"/>
+<vertex x="6" y="100"/>
+<vertex x="10" y="104"/>
+<vertex x="17" y="104"/>
+<vertex x="23" y="98"/>
+<vertex x="2" y="98"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="150"/>
+<vertex x="6" y="150"/>
+<vertex x="10" y="154"/>
+<vertex x="10" y="147"/>
+<vertex x="16" y="141"/>
+<vertex x="9" y="141"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="200"/>
+<vertex x="6" y="200"/>
+<vertex x="10" y="204"/>
+<vertex x="3" y="204"/>
+<vertex x="-3" y="210"/>
+<vertex x="-3" y="203"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="250"/>
+<vertex x="6" y="250"/>
+<vertex x="10" y="254"/>
+<vertex x="10" y="261"/>
+<vertex x="4" y="267"/>
+<vertex x="4" y="254"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="300"/>
+<vertex x="6" y="300"/>
+<vertex x="10" y="304"/>
+<vertex x="3" y="304"/>
+<vertex x="-3" y="298"/>
+<vertex x="-2" y="298"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="350"/>
+<vertex x="6" y="350"/>
+<vertex x="10" y="354"/>
+<vertex x="10" y="347"/>
+<vertex x="4" y="341"/>
+<vertex x="4" y="346"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="0"/>
+<vertex x="50" y="6"/>
+<vertex x="54" y="10"/>
+<vertex x="60" y="16"/>
+<vertex x="67" y="16"/>
+<vertex x="51" y="0"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="50"/>
+<vertex x="50" y="56"/>
+<vertex x="54" y="60"/>
+<vertex x="54" y="67"/>
+<vertex x="60" y="73"/>
+<vertex x="60" y="60"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="100"/>
+<vertex x="50" y="106"/>
+<vertex x="54" y="110"/>
+<vertex x="61" y="110"/>
+<vertex x="67" y="104"/>
+<vertex x="54" y="104"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="150"/>
+<vertex x="50" y="156"/>
+<vertex x="54" y="160"/>
+<vertex x="54" y="153"/>
+<vertex x="60" y="147"/>
+<vertex x="53" y="147"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="200"/>
+<vertex x="50" y="206"/>
+<vertex x="54" y="210"/>
+<vertex x="47" y="210"/>
+<vertex x="41" y="216"/>
+<vertex x="41" y="209"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="250"/>
+<vertex x="50" y="256"/>
+<vertex x="54" y="260"/>
+<vertex x="54" y="267"/>
+<vertex x="48" y="273"/>
+<vertex x="48" y="252"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="300"/>
+<vertex x="50" y="306"/>
+<vertex x="54" y="310"/>
+<vertex x="47" y="310"/>
+<vertex x="41" y="304"/>
+<vertex x="46" y="304"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="350"/>
+<vertex x="50" y="356"/>
+<vertex x="54" y="360"/>
+<vertex x="54" y="353"/>
+<vertex x="48" y="347"/>
+<vertex x="48" y="348"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="0"/>
+<vertex x="106" y="0"/>
+<vertex x="110" y="-4"/>
+<vertex x="117" y="-4"/>
+<vertex x="123" y="2"/>
+<vertex x="102" y="2"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="50"/>
+<vertex x="106" y="50"/>
+<vertex x="110" y="46"/>
+<vertex x="110" y="53"/>
+<vertex x="116" y="59"/>
+<vertex x="109" y="59"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="100"/>
+<vertex x="106" y="100"/>
+<vertex x="110" y="96"/>
+<vertex x="117" y="96"/>
+<vertex x="123" y="90"/>
+<vertex x="110" y="90"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="150"/>
+<vertex x="106" y="150"/>
+<vertex x="110" y="146"/>
+<vertex x="116" y="140"/>
+<vertex x="116" y="133"/>
+<vertex x="100" y="149"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="200"/>
+<vertex x="106" y="200"/>
+<vertex x="110" y="196"/>
+<vertex x="103" y="196"/>
+<vertex x="97" y="202"/>
+<vertex x="98" y="202"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="250"/>
+<vertex x="106" y="250"/>
+<vertex x="110" y="246"/>
+<vertex x="110" y="253"/>
+<vertex x="104" y="259"/>
+<vertex x="104" y="254"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="300"/>
+<vertex x="106" y="300"/>
+<vertex x="110" y="296"/>
+<vertex x="103" y="296"/>
+<vertex x="97" y="290"/>
+<vertex x="97" y="297"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="350"/>
+<vertex x="106" y="350"/>
+<vertex x="110" y="346"/>
+<vertex x="110" y="339"/>
+<vertex x="104" y="333"/>
+<vertex x="104" y="346"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="0"/>
+<vertex x="150" y="-6"/>
+<vertex x="154" y="-10"/>
+<vertex x="161" y="-10"/>
+<vertex x="167" y="-4"/>
+<vertex x="154" y="-4"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="50"/>
+<vertex x="150" y="44"/>
+<vertex x="154" y="40"/>
+<vertex x="154" y="47"/>
+<vertex x="160" y="53"/>
+<vertex x="153" y="53"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="100"/>
+<vertex x="150" y="94"/>
+<vertex x="154" y="90"/>
+<vertex x="160" y="84"/>
+<vertex x="167" y="84"/>
+<vertex x="151" y="100"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="150"/>
+<vertex x="150" y="144"/>
+<vertex x="154" y="140"/>
+<vertex x="154" y="133"/>
+<vertex x="160" y="127"/>
+<vertex x="160" y="140"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="200"/>
+<vertex x="150" y="194"/>
+<vertex x="154" y="190"/>
+<vertex x="147" y="190"/>
+<vertex x="141" y="196"/>
+<vertex x="146" y="196"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="250"/>
+<vertex x="150" y="244"/>
+<vertex x="154" y="240"/>
+<vertex x="154" y="247"/>
+<vertex x="148" y="253"/>
+<vertex x="148" y="252"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="300"/>
+<vertex x="150" y="294"/>
+<vertex x="154" y="290"/>
+<vertex x="147" y="290"/>
+<vertex x="141" y="284"/>
+<vertex x="141" y="291"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="350"/>
+<vertex x="150" y="344"/>
+<vertex x="154" y="340"/>
+<vertex x="154" y="333"/>
+<vertex x="148" y="327"/>
+<vertex x="148" y="348"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="0"/>
+<vertex x="194" y="0"/>
+<vertex x="190" y="4"/>
+<vertex x="197" y="4"/>
+<vertex x="203" y="10"/>
+<vertex x="203" y="3"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="50"/>
+<vertex x="194" y="50"/>
+<vertex x="190" y="54"/>
+<vertex x="190" y="61"/>
+<vertex x="196" y="67"/>
+<vertex x="196" y="54"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="100"/>
+<vertex x="194" y="100"/>
+<vertex x="190" y="104"/>
+<vertex x="197" y="104"/>
+<vertex x="203" y="98"/>
+<vertex x="202" y="98"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="150"/>
+<vertex x="194" y="150"/>
+<vertex x="190" y="154"/>
+<vertex x="190" y="147"/>
+<vertex x="196" y="141"/>
+<vertex x="196" y="146"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="200"/>
+<vertex x="194" y="200"/>
+<vertex x="190" y="204"/>
+<vertex x="183" y="204"/>
+<vertex x="177" y="210"/>
+<vertex x="190" y="210"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="250"/>
+<vertex x="194" y="250"/>
+<vertex x="190" y="254"/>
+<vertex x="184" y="260"/>
+<vertex x="184" y="267"/>
+<vertex x="200" y="251"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="300"/>
+<vertex x="194" y="300"/>
+<vertex x="190" y="304"/>
+<vertex x="183" y="304"/>
+<vertex x="177" y="298"/>
+<vertex x="198" y="298"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="350"/>
+<vertex x="194" y="350"/>
+<vertex x="190" y="354"/>
+<vertex x="190" y="347"/>
+<vertex x="184" y="341"/>
+<vertex x="191" y="341"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="0"/>
+<vertex x="250" y="6"/>
+<vertex x="246" y="10"/>
+<vertex x="253" y="10"/>
+<vertex x="259" y="16"/>
+<vertex x="259" y="9"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="50"/>
+<vertex x="250" y="56"/>
+<vertex x="246" y="60"/>
+<vertex x="246" y="67"/>
+<vertex x="252" y="73"/>
+<vertex x="252" y="52"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="100"/>
+<vertex x="250" y="106"/>
+<vertex x="246" y="110"/>
+<vertex x="253" y="110"/>
+<vertex x="259" y="104"/>
+<vertex x="254" y="104"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="150"/>
+<vertex x="250" y="156"/>
+<vertex x="246" y="160"/>
+<vertex x="246" y="153"/>
+<vertex x="252" y="147"/>
+<vertex x="252" y="148"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="200"/>
+<vertex x="250" y="206"/>
+<vertex x="246" y="210"/>
+<vertex x="240" y="216"/>
+<vertex x="233" y="216"/>
+<vertex x="249" y="200"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="250"/>
+<vertex x="250" y="256"/>
+<vertex x="246" y="260"/>
+<vertex x="246" y="267"/>
+<vertex x="240" y="273"/>
+<vertex x="240" y="260"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="300"/>
+<vertex x="250" y="306"/>
+<vertex x="246" y="310"/>
+<vertex x="239" y="310"/>
+<vertex x="233" y="304"/>
+<vertex x="246" y="304"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="350"/>
+<vertex x="250" y="356"/>
+<vertex x="246" y="360"/>
+<vertex x="246" y="353"/>
+<vertex x="240" y="347"/>
+<vertex x="247" y="347"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="0"/>
+<vertex x="294" y="0"/>
+<vertex x="290" y="-4"/>
+<vertex x="297" y="-4"/>
+<vertex x="303" y="2"/>
+<vertex x="302" y="2"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="50"/>
+<vertex x="294" y="50"/>
+<vertex x="290" y="46"/>
+<vertex x="290" y="53"/>
+<vertex x="296" y="59"/>
+<vertex x="296" y="54"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="100"/>
+<vertex x="294" y="100"/>
+<vertex x="290" y="96"/>
+<vertex x="297" y="96"/>
+<vertex x="303" y="90"/>
+<vertex x="303" y="97"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="150"/>
+<vertex x="294" y="150"/>
+<vertex x="290" y="146"/>
+<vertex x="290" y="139"/>
+<vertex x="296" y="133"/>
+<vertex x="296" y="146"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="200"/>
+<vertex x="294" y="200"/>
+<vertex x="290" y="196"/>
+<vertex x="283" y="196"/>
+<vertex x="277" y="202"/>
+<vertex x="298" y="202"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="250"/>
+<vertex x="294" y="250"/>
+<vertex x="290" y="246"/>
+<vertex x="290" y="253"/>
+<vertex x="284" y="259"/>
+<vertex x="291" y="259"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="300"/>
+<vertex x="294" y="300"/>
+<vertex x="290" y="296"/>
+<vertex x="283" y="296"/>
+<vertex x="277" y="290"/>
+<vertex x="290" y="290"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="350"/>
+<vertex x="294" y="350"/>
+<vertex x="290" y="346"/>
+<vertex x="284" y="340"/>
+<vertex x="284" y="333"/>
+<vertex x="300" y="349"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="0"/>
+<vertex x="350" y="-6"/>
+<vertex x="346" y="-10"/>
+<vertex x="353" y="-10"/>
+<vertex x="359" y="-4"/>
+<vertex x="354" y="-4"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="50"/>
+<vertex x="350" y="44"/>
+<vertex x="346" y="40"/>
+<vertex x="346" y="47"/>
+<vertex x="352" y="53"/>
+<vertex x="352" y="52"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="100"/>
+<vertex x="350" y="94"/>
+<vertex x="346" y="90"/>
+<vertex x="353" y="90"/>
+<vertex x="359" y="84"/>
+<vertex x="359" y="91"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="150"/>
+<vertex x="350" y="144"/>
+<vertex x="346" y="140"/>
+<vertex x="346" y="133"/>
+<vertex x="352" y="127"/>
+<vertex x="352" y="148"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="200"/>
+<vertex x="350" y="194"/>
+<vertex x="346" y="190"/>
+<vertex x="339" y="190"/>
+<vertex x="333" y="196"/>
+<vertex x="346" y="196"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="250"/>
+<vertex x="350" y="244"/>
+<vertex x="346" y="240"/>
+<vertex x="346" y="247"/>
+<vertex x="340" y="253"/>
+<vertex x="347" y="253"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="300"/>
+<vertex x="350" y="294"/>
+<vertex x="346" y="290"/>
+<vertex x="340" y="284"/>
+<vertex x="333" y="284"/>
+<vertex x="349" y="300"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="350"/>
+<vertex x="350" y="344"/>
+<vertex x="346" y="340"/>
+<vertex x="346" y="333"/>
+<vertex x="340" y="327"/>
+<vertex x="340" y="340"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="500"/>
+<vertex x="4" y="504"/>
+<vertex x="10" y="504"/>
+<vertex x="16" y="510"/>
+<vertex x="23" y="510"/>
+<vertex x="13" y="500"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="550"/>
+<vertex x="4" y="554"/>
+<vertex x="10" y="554"/>
+<vertex x="16" y="560"/>
+<vertex x="16" y="567"/>
+<vertex x="0" y="551"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="600"/>
+<vertex x="4" y="604"/>
+<vertex x="10" y="604"/>
+<vertex x="17" y="604"/>
+<vertex x="23" y="598"/>
+<vertex x="2" y="598"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="650"/>
+<vertex x="4" y="654"/>
+<vertex x="10" y="654"/>
+<vertex x="16" y="648"/>
+<vertex x="16" y="641"/>
+<vertex x="7" y="650"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="700"/>
+<vertex x="4" y="704"/>
+<vertex x="10" y="704"/>
+<vertex x="4" y="710"/>
+<vertex x="-3" y="710"/>
+<vertex x="0" y="707"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="750"/>
+<vertex x="4" y="754"/>
+<vertex x="10" y="754"/>
+<vertex x="4" y="760"/>
+<vertex x="4" y="767"/>
+<vertex x="0" y="763"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="800"/>
+<vertex x="4" y="804"/>
+<vertex x="10" y="804"/>
+<vertex x="4" y="798"/>
+<vertex x="-3" y="798"/>
+<vertex x="-1" y="800"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="0" y="850"/>
+<vertex x="4" y="854"/>
+<vertex x="10" y="854"/>
+<vertex x="4" y="848"/>
+<vertex x="4" y="841"/>
+<vertex x="0" y="845"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="500"/>
+<vertex x="54" y="504"/>
+<vertex x="54" y="510"/>
+<vertex x="60" y="516"/>
+<vertex x="67" y="516"/>
+<vertex x="51" y="500"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="550"/>
+<vertex x="54" y="554"/>
+<vertex x="54" y="560"/>
+<vertex x="60" y="566"/>
+<vertex x="60" y="573"/>
+<vertex x="50" y="563"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="600"/>
+<vertex x="54" y="604"/>
+<vertex x="54" y="610"/>
+<vertex x="60" y="604"/>
+<vertex x="67" y="604"/>
+<vertex x="63" y="600"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="650"/>
+<vertex x="54" y="654"/>
+<vertex x="54" y="660"/>
+<vertex x="60" y="654"/>
+<vertex x="60" y="647"/>
+<vertex x="57" y="650"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="700"/>
+<vertex x="54" y="704"/>
+<vertex x="54" y="710"/>
+<vertex x="48" y="716"/>
+<vertex x="41" y="716"/>
+<vertex x="50" y="707"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="750"/>
+<vertex x="54" y="754"/>
+<vertex x="54" y="760"/>
+<vertex x="54" y="767"/>
+<vertex x="48" y="773"/>
+<vertex x="48" y="752"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="800"/>
+<vertex x="54" y="804"/>
+<vertex x="54" y="810"/>
+<vertex x="48" y="804"/>
+<vertex x="41" y="804"/>
+<vertex x="45" y="800"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="50" y="850"/>
+<vertex x="54" y="854"/>
+<vertex x="54" y="860"/>
+<vertex x="48" y="854"/>
+<vertex x="48" y="847"/>
+<vertex x="50" y="849"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="500"/>
+<vertex x="104" y="496"/>
+<vertex x="110" y="496"/>
+<vertex x="117" y="496"/>
+<vertex x="123" y="502"/>
+<vertex x="102" y="502"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="550"/>
+<vertex x="104" y="546"/>
+<vertex x="110" y="546"/>
+<vertex x="116" y="552"/>
+<vertex x="116" y="559"/>
+<vertex x="107" y="550"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="600"/>
+<vertex x="104" y="596"/>
+<vertex x="110" y="596"/>
+<vertex x="116" y="590"/>
+<vertex x="123" y="590"/>
+<vertex x="113" y="600"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="650"/>
+<vertex x="104" y="646"/>
+<vertex x="110" y="646"/>
+<vertex x="116" y="640"/>
+<vertex x="116" y="633"/>
+<vertex x="100" y="649"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="700"/>
+<vertex x="104" y="696"/>
+<vertex x="110" y="696"/>
+<vertex x="104" y="702"/>
+<vertex x="97" y="702"/>
+<vertex x="99" y="700"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="750"/>
+<vertex x="104" y="746"/>
+<vertex x="110" y="746"/>
+<vertex x="104" y="752"/>
+<vertex x="104" y="759"/>
+<vertex x="100" y="755"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="800"/>
+<vertex x="104" y="796"/>
+<vertex x="110" y="796"/>
+<vertex x="104" y="790"/>
+<vertex x="97" y="790"/>
+<vertex x="100" y="793"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="100" y="850"/>
+<vertex x="104" y="846"/>
+<vertex x="110" y="846"/>
+<vertex x="104" y="840"/>
+<vertex x="104" y="833"/>
+<vertex x="100" y="837"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="500"/>
+<vertex x="154" y="496"/>
+<vertex x="154" y="490"/>
+<vertex x="160" y="496"/>
+<vertex x="167" y="496"/>
+<vertex x="163" y="500"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="550"/>
+<vertex x="154" y="546"/>
+<vertex x="154" y="540"/>
+<vertex x="160" y="546"/>
+<vertex x="160" y="553"/>
+<vertex x="157" y="550"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="600"/>
+<vertex x="154" y="596"/>
+<vertex x="154" y="590"/>
+<vertex x="160" y="584"/>
+<vertex x="167" y="584"/>
+<vertex x="151" y="600"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="650"/>
+<vertex x="154" y="646"/>
+<vertex x="154" y="640"/>
+<vertex x="160" y="634"/>
+<vertex x="160" y="627"/>
+<vertex x="150" y="637"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="700"/>
+<vertex x="154" y="696"/>
+<vertex x="154" y="690"/>
+<vertex x="148" y="696"/>
+<vertex x="141" y="696"/>
+<vertex x="145" y="700"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="750"/>
+<vertex x="154" y="746"/>
+<vertex x="154" y="740"/>
+<vertex x="148" y="746"/>
+<vertex x="148" y="753"/>
+<vertex x="150" y="751"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="800"/>
+<vertex x="154" y="796"/>
+<vertex x="154" y="790"/>
+<vertex x="148" y="784"/>
+<vertex x="141" y="784"/>
+<vertex x="150" y="793"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="150" y="850"/>
+<vertex x="154" y="846"/>
+<vertex x="154" y="840"/>
+<vertex x="154" y="833"/>
+<vertex x="148" y="827"/>
+<vertex x="148" y="848"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="500"/>
+<vertex x="196" y="504"/>
+<vertex x="190" y="504"/>
+<vertex x="196" y="510"/>
+<vertex x="203" y="510"/>
+<vertex x="200" y="507"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="550"/>
+<vertex x="196" y="554"/>
+<vertex x="190" y="554"/>
+<vertex x="196" y="560"/>
+<vertex x="196" y="567"/>
+<vertex x="200" y="563"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="600"/>
+<vertex x="196" y="604"/>
+<vertex x="190" y="604"/>
+<vertex x="196" y="598"/>
+<vertex x="203" y="598"/>
+<vertex x="201" y="600"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="650"/>
+<vertex x="196" y="654"/>
+<vertex x="190" y="654"/>
+<vertex x="196" y="648"/>
+<vertex x="196" y="641"/>
+<vertex x="200" y="645"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="700"/>
+<vertex x="196" y="704"/>
+<vertex x="190" y="704"/>
+<vertex x="184" y="710"/>
+<vertex x="177" y="710"/>
+<vertex x="187" y="700"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="750"/>
+<vertex x="196" y="754"/>
+<vertex x="190" y="754"/>
+<vertex x="184" y="760"/>
+<vertex x="184" y="767"/>
+<vertex x="200" y="751"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="800"/>
+<vertex x="196" y="804"/>
+<vertex x="190" y="804"/>
+<vertex x="183" y="804"/>
+<vertex x="177" y="798"/>
+<vertex x="198" y="798"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="200" y="850"/>
+<vertex x="196" y="854"/>
+<vertex x="190" y="854"/>
+<vertex x="184" y="848"/>
+<vertex x="184" y="841"/>
+<vertex x="193" y="850"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="500"/>
+<vertex x="246" y="504"/>
+<vertex x="246" y="510"/>
+<vertex x="252" y="516"/>
+<vertex x="259" y="516"/>
+<vertex x="250" y="507"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="550"/>
+<vertex x="246" y="554"/>
+<vertex x="246" y="560"/>
+<vertex x="246" y="567"/>
+<vertex x="252" y="573"/>
+<vertex x="252" y="552"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="600"/>
+<vertex x="246" y="604"/>
+<vertex x="246" y="610"/>
+<vertex x="252" y="604"/>
+<vertex x="259" y="604"/>
+<vertex x="255" y="600"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="650"/>
+<vertex x="246" y="654"/>
+<vertex x="246" y="660"/>
+<vertex x="252" y="654"/>
+<vertex x="252" y="647"/>
+<vertex x="250" y="649"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="700"/>
+<vertex x="246" y="704"/>
+<vertex x="246" y="710"/>
+<vertex x="240" y="716"/>
+<vertex x="233" y="716"/>
+<vertex x="249" y="700"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="750"/>
+<vertex x="246" y="754"/>
+<vertex x="246" y="760"/>
+<vertex x="240" y="766"/>
+<vertex x="240" y="773"/>
+<vertex x="250" y="763"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="800"/>
+<vertex x="246" y="804"/>
+<vertex x="246" y="810"/>
+<vertex x="240" y="804"/>
+<vertex x="233" y="804"/>
+<vertex x="237" y="800"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="250" y="850"/>
+<vertex x="246" y="854"/>
+<vertex x="246" y="860"/>
+<vertex x="240" y="854"/>
+<vertex x="240" y="847"/>
+<vertex x="243" y="850"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="500"/>
+<vertex x="296" y="496"/>
+<vertex x="290" y="496"/>
+<vertex x="296" y="502"/>
+<vertex x="303" y="502"/>
+<vertex x="301" y="500"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="550"/>
+<vertex x="296" y="546"/>
+<vertex x="290" y="546"/>
+<vertex x="296" y="552"/>
+<vertex x="296" y="559"/>
+<vertex x="300" y="555"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="600"/>
+<vertex x="296" y="596"/>
+<vertex x="290" y="596"/>
+<vertex x="296" y="590"/>
+<vertex x="303" y="590"/>
+<vertex x="300" y="593"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="650"/>
+<vertex x="296" y="646"/>
+<vertex x="290" y="646"/>
+<vertex x="296" y="640"/>
+<vertex x="296" y="633"/>
+<vertex x="300" y="637"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="700"/>
+<vertex x="296" y="696"/>
+<vertex x="290" y="696"/>
+<vertex x="283" y="696"/>
+<vertex x="277" y="702"/>
+<vertex x="298" y="702"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="750"/>
+<vertex x="296" y="746"/>
+<vertex x="290" y="746"/>
+<vertex x="284" y="752"/>
+<vertex x="284" y="759"/>
+<vertex x="293" y="750"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="800"/>
+<vertex x="296" y="796"/>
+<vertex x="290" y="796"/>
+<vertex x="284" y="790"/>
+<vertex x="277" y="790"/>
+<vertex x="287" y="800"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="300" y="850"/>
+<vertex x="296" y="846"/>
+<vertex x="290" y="846"/>
+<vertex x="284" y="840"/>
+<vertex x="284" y="833"/>
+<vertex x="300" y="849"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="500"/>
+<vertex x="346" y="496"/>
+<vertex x="346" y="490"/>
+<vertex x="352" y="496"/>
+<vertex x="359" y="496"/>
+<vertex x="355" y="500"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="550"/>
+<vertex x="346" y="546"/>
+<vertex x="346" y="540"/>
+<vertex x="352" y="546"/>
+<vertex x="352" y="553"/>
+<vertex x="350" y="551"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="600"/>
+<vertex x="346" y="596"/>
+<vertex x="346" y="590"/>
+<vertex x="352" y="584"/>
+<vertex x="359" y="584"/>
+<vertex x="350" y="593"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="650"/>
+<vertex x="346" y="646"/>
+<vertex x="346" y="640"/>
+<vertex x="346" y="633"/>
+<vertex x="352" y="627"/>
+<vertex x="352" y="648"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="700"/>
+<vertex x="346" y="696"/>
+<vertex x="346" y="690"/>
+<vertex x="340" y="696"/>
+<vertex x="333" y="696"/>
+<vertex x="337" y="700"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="750"/>
+<vertex x="346" y="746"/>
+<vertex x="346" y="740"/>
+<vertex x="340" y="746"/>
+<vertex x="340" y="753"/>
+<vertex x="343" y="750"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="800"/>
+<vertex x="346" y="796"/>
+<vertex x="346" y="790"/>
+<vertex x="340" y="784"/>
+<vertex x="333" y="784"/>
+<vertex x="349" y="800"/>
+</polygon>
+<polygon width="0.254" layer="21">
+<vertex x="350" y="850"/>
+<vertex x="346" y="846"/>
+<vertex x="346" y="840"/>
+<vertex x="340" y="834"/>
+<vertex x="340" y="827"/>
+<vertex x="350" y="837"/>
+</polygon>
+</plain>
+<libraries>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+</classes>
+<designrules name="default">
+<description language="de">&lt;b&gt;EAGLE Design Rules&lt;/b&gt;
+&lt;p&gt;
+Die Standard-Design-Rules sind so gewählt, dass sie für 
+die meisten Anwendungen passen. Sollte ihre Platine 
+besondere Anforderungen haben, treffen Sie die erforderlichen
+Einstellungen hier und speichern die Design Rules unter 
+einem neuen Namen ab.</description>
+<description language="en">&lt;b&gt;EAGLE Design Rules&lt;/b&gt;
+&lt;p&gt;
+The default Design Rules have been set to cover
+a wide range of applications. Your particular design
+may have different requirements, so please make the
+necessary adjustments and save your customized
+design rules under a new name.</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="6mil"/>
+<param name="mdWirePad" value="6mil"/>
+<param name="mdWireVia" value="6mil"/>
+<param name="mdPadPad" value="6mil"/>
+<param name="mdPadVia" value="6mil"/>
+<param name="mdViaVia" value="6mil"/>
+<param name="mdSmdPad" value="6mil"/>
+<param name="mdSmdVia" value="6mil"/>
+<param name="mdSmdSmd" value="6mil"/>
+<param name="mdViaViaSameLayer" value="6mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="6mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="6mil"/>
+<param name="msDrill" value="0.35mm"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="8mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="8mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="-1"/>
+<param name="psBottom" value="-1"/>
+<param name="psFirst" value="-1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
+<param name="useDiameter" value="13"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="50mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="1"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="a"/>
+<param name="PrefDir.2" value="0"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="0"/>
+<param name="PrefDir.16" value="a"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="5"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="0"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfNonPref" value="0"/>
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="25"/>
+</pass>
+</autorouter>
+<elements>
+</elements>
+<signals>
+</signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
+</board>
+</drawing>
+</eagle>

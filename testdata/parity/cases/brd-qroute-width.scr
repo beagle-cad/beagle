@@ -1,0 +1,2 @@
+# base: pair.brd
+GRID MM; CHANGE WIDTH 0.4; QROUTEAIRWIRE (45 20);

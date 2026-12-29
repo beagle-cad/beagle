@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.1">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
+<layers>
+<layer number="91" name="Nets" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="92" name="Busses" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="93" name="Pins" color="2" fill="1" visible="no" active="yes"/>
+<layer number="94" name="Symbols" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="95" name="Names" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="97" name="Info" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="98" name="Guide" color="6" fill="1" visible="yes" active="yes"/>
+</layers>
+<schematic>
+<libraries>
+<library name="calib">
+<symbols>
+<symbol name="P-point">
+<pin name="PNAME" x="0" y="0" visible="both" length="point" function="none" rot="R0"/>
+</symbol>
+<symbol name="P-short">
+<pin name="PNAME" x="0" y="0" visible="both" length="short" function="none" rot="R0"/>
+</symbol>
+<symbol name="P-middle">
+<pin name="PNAME" x="0" y="0" visible="both" length="middle" function="none" rot="R0"/>
+</symbol>
+<symbol name="P-long">
+<pin name="PNAME" x="0" y="0" visible="both" length="long" function="none" rot="R0"/>
+</symbol>
+<symbol name="P-vis-pin">
+<pin name="PNAME" x="0" y="0" visible="pin" length="middle" function="none" rot="R0"/>
+</symbol>
+<symbol name="P-vis-pad">
+<pin name="PNAME" x="0" y="0" visible="pad" length="middle" function="none" rot="R0"/>
+</symbol>
+<symbol name="P-vis-off">
+<pin name="PNAME" x="0" y="0" visible="off" length="middle" function="none" rot="R0"/>
+</symbol>
+<symbol name="P-dot">
+<pin name="PNAME" x="0" y="0" visible="both" length="middle" function="dot" rot="R0"/>
+</symbol>
+<symbol name="P-clk">
+<pin name="PNAME" x="0" y="0" visible="both" length="middle" function="clk" rot="R0"/>
+</symbol>
+<symbol name="P-dotclk">
+<pin name="PNAME" x="0" y="0" visible="both" length="middle" function="dotclk" rot="R0"/>
+</symbol>
+<symbol name="P-r90">
+<pin name="PNAME" x="0" y="0" visible="both" length="middle" function="none" rot="R90"/>
+</symbol>
+<symbol name="P-r180">
+<pin name="PNAME" x="0" y="0" visible="both" length="middle" function="none" rot="R180"/>
+</symbol>
+<symbol name="P-r270">
+<pin name="PNAME" x="0" y="0" visible="both" length="middle" function="none" rot="R270"/>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="D-P-point">
+<gates>
+<gate name="G$1" symbol="P-point" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-short">
+<gates>
+<gate name="G$1" symbol="P-short" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-middle">
+<gates>
+<gate name="G$1" symbol="P-middle" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-long">
+<gates>
+<gate name="G$1" symbol="P-long" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-vis-pin">
+<gates>
+<gate name="G$1" symbol="P-vis-pin" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-vis-pad">
+<gates>
+<gate name="G$1" symbol="P-vis-pad" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-vis-off">
+<gates>
+<gate name="G$1" symbol="P-vis-off" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-dot">
+<gates>
+<gate name="G$1" symbol="P-dot" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-clk">
+<gates>
+<gate name="G$1" symbol="P-clk" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-dotclk">
+<gates>
+<gate name="G$1" symbol="P-dotclk" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-r90">
+<gates>
+<gate name="G$1" symbol="P-r90" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-r180">
+<gates>
+<gate name="G$1" symbol="P-r180" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="D-P-r270">
+<gates>
+<gate name="G$1" symbol="P-r270" x="0" y="0"/>
+</gates>
+<devices>
+<device name="">
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
+</libraries>
+<parts>
+<part name="U19" library="calib" deviceset="D-P-point" device=""/>
+<part name="U20" library="calib" deviceset="D-P-short" device=""/>
+<part name="U21" library="calib" deviceset="D-P-middle" device=""/>
+<part name="U22" library="calib" deviceset="D-P-long" device=""/>
+<part name="U23" library="calib" deviceset="D-P-vis-pin" device=""/>
+<part name="U24" library="calib" deviceset="D-P-vis-pad" device=""/>
+<part name="U25" library="calib" deviceset="D-P-vis-off" device=""/>
+<part name="U26" library="calib" deviceset="D-P-dot" device=""/>
+<part name="U27" library="calib" deviceset="D-P-clk" device=""/>
+<part name="U28" library="calib" deviceset="D-P-dotclk" device=""/>
+<part name="U29" library="calib" deviceset="D-P-r90" device=""/>
+<part name="U30" library="calib" deviceset="D-P-r180" device=""/>
+<part name="U31" library="calib" deviceset="D-P-r270" device=""/>
+</parts>
+<sheets>
+<sheet>
+<plain>
+<rectangle x1="-4" y1="2" x2="-2" y2="4" layer="98"/>
+<rectangle x1="482" y1="-244" x2="484" y2="-242" layer="98"/>
+<text x="30" y="-20" size="5" layer="97" font="vector">HHHHH</text>
+<text x="90" y="-20" size="5" layer="97" font="proportional">HHHHH</text>
+<text x="150" y="-20" size="5" layer="97" font="fixed">HHHHH</text>
+<text x="210" y="-20" size="5" layer="97" font="proportional">Hxgy</text>
+<text x="270" y="-20" size="5" layer="97" font="vector">Hxgy</text>
+<text x="330" y="-20" size="5" layer="97" font="vector">H
+H
+H</text>
+<text x="390" y="-20" size="5" layer="97" font="proportional">H
+H
+H</text>
+<text x="450" y="-20" size="5" layer="97" font="vector" rot="R90">HHH</text>
+<text x="30" y="-60" size="5" layer="97" font="vector" rot="R180">HHH</text>
+<text x="90" y="-60" size="5" layer="97" font="vector" rot="R270">HHH</text>
+<text x="150" y="-60" size="5" layer="97" font="vector" rot="SR180">HHH</text>
+<text x="210" y="-60" size="5" layer="97" font="vector" rot="MR0">HHH</text>
+<text x="270" y="-60" size="5" layer="97" font="vector" align="center">HHH</text>
+<text x="330" y="-60" size="5" layer="97" font="vector" align="top-right">HHH</text>
+<text x="390" y="-60" size="5" layer="97" font="proportional" align="center">HHH</text>
+<text x="450" y="-60" size="5" layer="97" font="proportional" rot="R180">HHH</text>
+<text x="30" y="-100" size="5" layer="97" font="proportional">iiiii</text>
+<text x="90" y="-100" size="5" layer="97" font="proportional">WWWWW</text>
+<text x="150" y="-100" size="1.778" layer="97" font="proportional">HHHHH</text>
+<frame x1="242" y1="-162" x2="298" y2="-198" columns="4" rows="3" layer="94"/>
+<wire x1="302" y1="-180" x2="358" y2="-180" width="0.254" layer="94" style="longdash"/>
+<wire x1="362" y1="-180" x2="418" y2="-180" width="0.254" layer="94" style="shortdash"/>
+<wire x1="422" y1="-180" x2="478" y2="-180" width="0.254" layer="94" style="dashdot"/>
+<wire x1="2" y1="-220" x2="58" y2="-220" width="0.1" layer="94" style="longdash"/>
+<wire x1="62" y1="-220" x2="118" y2="-220" width="0.6" layer="94" style="longdash"/>
+</plain>
+<instances>
+<instance part="U19" gate="G$1" x="200" y="-100"/>
+<instance part="U20" gate="G$1" x="260" y="-100"/>
+<instance part="U21" gate="G$1" x="320" y="-100"/>
+<instance part="U22" gate="G$1" x="380" y="-100"/>
+<instance part="U23" gate="G$1" x="440" y="-100"/>
+<instance part="U24" gate="G$1" x="20" y="-140"/>
+<instance part="U25" gate="G$1" x="80" y="-140"/>
+<instance part="U26" gate="G$1" x="140" y="-140"/>
+<instance part="U27" gate="G$1" x="200" y="-140"/>
+<instance part="U28" gate="G$1" x="260" y="-140"/>
+<instance part="U29" gate="G$1" x="320" y="-140"/>
+<instance part="U30" gate="G$1" x="380" y="-140"/>
+<instance part="U31" gate="G$1" x="440" y="-140"/>
+</instances>
+<nets>
+<net name="N1" class="0"><segment>
+<wire x1="10" y1="-180" x2="50" y2="-180" width="0.1524" layer="91"/>
+</segment></net>
+<net name="N2" class="0"><segment>
+<junction x="90" y="-180"/>
+</segment></net>
+<net name="LABELNET" class="0"><segment>
+<label x="140" y="-180" size="1.778" layer="95"/>
+</segment></net>
+<net name="XREF" class="0"><segment>
+<label x="200" y="-180" size="1.778" layer="95" xref="yes"/>
+</segment></net>
+</nets>
+</sheet>
+</sheets>
+</schematic>
+</drawing>
+</eagle>

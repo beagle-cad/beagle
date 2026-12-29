@@ -1,0 +1,3 @@
+# base: pair.sch
+FILTER RUN '(Name = R1) OR (Name = R2) AND (Name = R2)';
+MOVE (> 0 0) (0 5.08);

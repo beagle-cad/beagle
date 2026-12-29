@@ -1,0 +1,52 @@
+# Beagle's default startup script.
+#
+# It runs each time a drawing is opened in an editor, and when a library
+# switches between footprint, symbol and device editing. Lines before the
+# first label run in every editor; a section starting with SCH:, BRD:, LBR:,
+# PAC:, SYM: or DEV: runs only in that editor. Copy this file to
+# beagle.scr in Beagle's settings folder to change it; that copy then
+# replaces this one.
+#
+# Keep to commands that do not change the drawing (ASSIGN, SET, MENU).
+
+# Views.
+ASSIGN F2   'WINDOW;';
+ASSIGN A+F2 'WINDOW FIT;';
+ASSIGN F3   'WINDOW 2;';
+ASSIGN F4   'WINDOW 0.5;';
+ASSIGN F5   'WINDOW (@);';
+ASSIGN F6   'GRID;';
+
+# Editing.
+ASSIGN C+Z  'UNDO;';
+ASSIGN A+BS 'UNDO;';
+ASSIGN C+Y  'REDO;';
+ASSIGN SC+Z 'REDO;';
+ASSIGN C+S  'WRITE;';
+ASSIGN A+F7 'MOVE';
+ASSIGN A+M  'MOVE';
+ASSIGN A+C  'COPY';
+ASSIGN A+R  'ROTATE';
+ASSIGN A+D  'DELETE';
+ASSIGN A+G  'GROUP';
+ASSIGN A+L  'LINE';
+ASSIGN A+T  'TEXT';
+ASSIGN A+I  'INFO';
+
+SCH:
+# Schematic editor.
+
+BRD:
+# Board editor.
+
+LBR:
+# Library editor (table of contents).
+
+PAC:
+# Footprint editor.
+
+SYM:
+# Symbol editor.
+
+DEV:
+# Device editor.

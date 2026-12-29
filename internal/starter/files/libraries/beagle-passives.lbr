@@ -1,0 +1,1485 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.1">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="0.1" unitdist="inch" unit="inch" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="yes"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="yes"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="yes"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="yes"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="yes"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="yes"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="yes"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="yes"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="yes"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="yes"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="yes"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="yes"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="yes"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="yes"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="88" name="SimResults" color="9" fill="1" visible="yes" active="yes"/>
+<layer number="89" name="SimProbes" color="9" fill="1" visible="yes" active="yes"/>
+<layer number="90" name="Modules" color="5" fill="1" visible="yes" active="yes"/>
+<layer number="91" name="Nets" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="92" name="Busses" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="93" name="Pins" color="2" fill="1" visible="no" active="yes"/>
+<layer number="94" name="Symbols" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="95" name="Names" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="96" name="Values" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="97" name="Info" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="98" name="Guide" color="6" fill="1" visible="yes" active="yes"/>
+</layers>
+<library>
+<description>Passive parts: resistors, capacitors, inductors, crystals and fuses.</description>
+<packages>
+<package name="AXIAL-10.16">
+<description>Axial part, leads 10.16 mm apart, body to 6.5 x 2.5 mm</description>
+<pad name="1" x="-5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="2" x="5.08" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-3.25" y1="-1.25" x2="3.25" y2="-1.25" width="0.15" layer="21"/>
+<wire x1="3.25" y1="-1.25" x2="3.25" y2="1.25" width="0.15" layer="21"/>
+<wire x1="3.25" y1="1.25" x2="-3.25" y2="1.25" width="0.15" layer="21"/>
+<wire x1="-3.25" y1="1.25" x2="-3.25" y2="-1.25" width="0.15" layer="21"/>
+<wire x1="-3.98" y1="0" x2="-3.25" y2="0" width="0.15" layer="21"/>
+<wire x1="3.25" y1="0" x2="3.98" y2="0" width="0.15" layer="21"/>
+<wire x1="-3.25" y1="-1.25" x2="3.25" y2="-1.25" width="0.1" layer="51"/>
+<wire x1="3.25" y1="-1.25" x2="3.25" y2="1.25" width="0.1" layer="51"/>
+<wire x1="3.25" y1="1.25" x2="-3.25" y2="1.25" width="0.1" layer="51"/>
+<wire x1="-3.25" y1="1.25" x2="-3.25" y2="-1.25" width="0.1" layer="51"/>
+<text x="0" y="2.15" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.15" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="AXIAL-7.62">
+<description>Axial part, leads 7.62 mm apart, body to 6.3 x 2.5 mm</description>
+<pad name="1" x="-3.81" y="0" drill="0.8" diameter="1.6"/>
+<pad name="2" x="3.81" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-2.71" y1="-1.25" x2="2.71" y2="-1.25" width="0.15" layer="21"/>
+<wire x1="2.71" y1="-1.25" x2="2.71" y2="1.25" width="0.15" layer="21"/>
+<wire x1="2.71" y1="1.25" x2="-2.71" y2="1.25" width="0.15" layer="21"/>
+<wire x1="-2.71" y1="1.25" x2="-2.71" y2="-1.25" width="0.15" layer="21"/>
+<wire x1="-3.15" y1="-1.25" x2="3.15" y2="-1.25" width="0.1" layer="51"/>
+<wire x1="3.15" y1="-1.25" x2="3.15" y2="1.25" width="0.1" layer="51"/>
+<wire x1="3.15" y1="1.25" x2="-3.15" y2="1.25" width="0.1" layer="51"/>
+<wire x1="-3.15" y1="1.25" x2="-3.15" y2="-1.25" width="0.1" layer="51"/>
+<text x="0" y="2.15" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.15" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="C-RADIAL-2.54">
+<description>Radial capacitor, leads 2.54 mm apart</description>
+<pad name="1" x="-1.27" y="0" drill="0.8" diameter="1.6"/>
+<pad name="2" x="1.27" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-2.5" y1="-1.3" x2="2.5" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="2.5" y1="-1.3" x2="2.5" y2="1.3" width="0.15" layer="21"/>
+<wire x1="2.5" y1="1.3" x2="-2.5" y2="1.3" width="0.15" layer="21"/>
+<wire x1="-2.5" y1="1.3" x2="-2.5" y2="-1.3" width="0.15" layer="21"/>
+<text x="0" y="2.2" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.2" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="C-RADIAL-5.08">
+<description>Radial capacitor, leads 5.08 mm apart</description>
+<pad name="1" x="-2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-3.8" y1="-1.3" x2="3.8" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="3.8" y1="-1.3" x2="3.8" y2="1.3" width="0.15" layer="21"/>
+<wire x1="3.8" y1="1.3" x2="-3.8" y2="1.3" width="0.15" layer="21"/>
+<wire x1="-3.8" y1="1.3" x2="-3.8" y2="-1.3" width="0.15" layer="21"/>
+<text x="0" y="2.2" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.2" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="C0402">
+<description>Capacitor, chip size 0402 (metric 1005)</description>
+<smd name="1" x="-0.5" y="0" dx="0.6" dy="0.65" layer="1"/>
+<smd name="2" x="0.5" y="0" dx="0.6" dy="0.65" layer="1"/>
+<wire x1="-0.5" y1="-0.25" x2="0.5" y2="-0.25" width="0.1" layer="51"/>
+<wire x1="0.5" y1="-0.25" x2="0.5" y2="0.25" width="0.1" layer="51"/>
+<wire x1="0.5" y1="0.25" x2="-0.5" y2="0.25" width="0.1" layer="51"/>
+<wire x1="-0.5" y1="0.25" x2="-0.5" y2="-0.25" width="0.1" layer="51"/>
+<wire x1="-0.5" y1="-0.575" x2="0.5" y2="-0.575" width="0.15" layer="21"/>
+<wire x1="-0.5" y1="0.575" x2="0.5" y2="0.575" width="0.15" layer="21"/>
+<text x="0" y="1.475" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-1.475" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="C0603">
+<description>Capacitor, chip size 0603 (metric 1608)</description>
+<smd name="1" x="-0.8" y="0" dx="0.85" dy="0.95" layer="1"/>
+<smd name="2" x="0.8" y="0" dx="0.85" dy="0.95" layer="1"/>
+<wire x1="-0.8" y1="-0.4" x2="0.8" y2="-0.4" width="0.1" layer="51"/>
+<wire x1="0.8" y1="-0.4" x2="0.8" y2="0.4" width="0.1" layer="51"/>
+<wire x1="0.8" y1="0.4" x2="-0.8" y2="0.4" width="0.1" layer="51"/>
+<wire x1="-0.8" y1="0.4" x2="-0.8" y2="-0.4" width="0.1" layer="51"/>
+<wire x1="-0.8" y1="-0.725" x2="0.8" y2="-0.725" width="0.15" layer="21"/>
+<wire x1="-0.8" y1="0.725" x2="0.8" y2="0.725" width="0.15" layer="21"/>
+<text x="0" y="1.625" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-1.625" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="C0805">
+<description>Capacitor, chip size 0805 (metric 2012)</description>
+<smd name="1" x="-0.95" y="0" dx="1" dy="1.45" layer="1"/>
+<smd name="2" x="0.95" y="0" dx="1" dy="1.45" layer="1"/>
+<wire x1="-1" y1="-0.625" x2="1" y2="-0.625" width="0.1" layer="51"/>
+<wire x1="1" y1="-0.625" x2="1" y2="0.625" width="0.1" layer="51"/>
+<wire x1="1" y1="0.625" x2="-1" y2="0.625" width="0.1" layer="51"/>
+<wire x1="-1" y1="0.625" x2="-1" y2="-0.625" width="0.1" layer="51"/>
+<wire x1="-0.95" y1="-0.975" x2="0.95" y2="-0.975" width="0.15" layer="21"/>
+<wire x1="-0.95" y1="0.975" x2="0.95" y2="0.975" width="0.15" layer="21"/>
+<text x="0" y="1.875" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-1.875" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="C1206">
+<description>Capacitor, chip size 1206 (metric 3216)</description>
+<smd name="1" x="-1.475" y="0" dx="1.15" dy="1.8" layer="1"/>
+<smd name="2" x="1.475" y="0" dx="1.15" dy="1.8" layer="1"/>
+<wire x1="-1.6" y1="-0.8" x2="1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="-0.8" x2="1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="0.8" x2="-1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="-1.6" y1="0.8" x2="-1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="-1.475" y1="-1.15" x2="1.475" y2="-1.15" width="0.15" layer="21"/>
+<wire x1="-1.475" y1="1.15" x2="1.475" y2="1.15" width="0.15" layer="21"/>
+<text x="0" y="2.05" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.05" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="CP-A">
+<description>Molded tantalum, case A (metric 3216-18); the bar is the plus side</description>
+<smd name="+" x="-1.4" y="0" dx="2" dy="1.4" layer="1"/>
+<smd name="-" x="1.4" y="0" dx="2" dy="1.4" layer="1"/>
+<wire x1="-1.6" y1="-0.8" x2="1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="-0.8" x2="1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="0.8" x2="-1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="-1.6" y1="0.8" x2="-1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="1.4" y1="-0.95" x2="-2.7" y2="-0.95" width="0.15" layer="21"/>
+<wire x1="-2.7" y1="-0.95" x2="-2.7" y2="0.95" width="0.15" layer="21"/>
+<wire x1="-2.7" y1="0.95" x2="1.4" y2="0.95" width="0.15" layer="21"/>
+<text x="-0.15" y="1.85" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="-0.15" y="-1.85" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="CP-B">
+<description>Molded tantalum, case B (metric 3528-21); the bar is the plus side</description>
+<smd name="+" x="-1.5" y="0" dx="2" dy="2.4" layer="1"/>
+<smd name="-" x="1.5" y="0" dx="2" dy="2.4" layer="1"/>
+<wire x1="-1.75" y1="-1.4" x2="1.75" y2="-1.4" width="0.1" layer="51"/>
+<wire x1="1.75" y1="-1.4" x2="1.75" y2="1.4" width="0.1" layer="51"/>
+<wire x1="1.75" y1="1.4" x2="-1.75" y2="1.4" width="0.1" layer="51"/>
+<wire x1="-1.75" y1="1.4" x2="-1.75" y2="-1.4" width="0.1" layer="51"/>
+<wire x1="1.5" y1="-1.5" x2="-2.8" y2="-1.5" width="0.15" layer="21"/>
+<wire x1="-2.8" y1="-1.5" x2="-2.8" y2="1.5" width="0.15" layer="21"/>
+<wire x1="-2.8" y1="1.5" x2="1.5" y2="1.5" width="0.15" layer="21"/>
+<text x="-0.15" y="2.4" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="-0.15" y="-2.4" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="CP-D10">
+<description>Radial electrolytic, 10 mm diameter, leads 5 mm apart</description>
+<pad name="+" x="-2.5" y="0" drill="0.8" diameter="1.8" shape="square"/>
+<pad name="-" x="2.5" y="0" drill="0.8" diameter="1.8"/>
+<circle x="0" y="0" radius="5.15" width="0.15" layer="21"/>
+<wire x1="-6.55" y1="0" x2="-5.55" y2="0" width="0.15" layer="21"/>
+<wire x1="-6.05" y1="-0.5" x2="-6.05" y2="0.5" width="0.15" layer="21"/>
+<text x="-0.7" y="6.05" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="-0.7" y="-6.05" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="CP-D5">
+<description>Radial electrolytic, 5 mm diameter, leads 2 mm apart</description>
+<pad name="+" x="-1" y="0" drill="0.8" diameter="1.4" shape="square"/>
+<pad name="-" x="1" y="0" drill="0.8" diameter="1.4"/>
+<circle x="0" y="0" radius="2.65" width="0.15" layer="21"/>
+<wire x1="-4.05" y1="0" x2="-3.05" y2="0" width="0.15" layer="21"/>
+<wire x1="-3.55" y1="-0.5" x2="-3.55" y2="0.5" width="0.15" layer="21"/>
+<text x="-0.7" y="3.55" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="-0.7" y="-3.55" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="CP-D6.3">
+<description>Radial electrolytic, 6.3 mm diameter, leads 2.5 mm apart</description>
+<pad name="+" x="-1.25" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="-" x="1.25" y="0" drill="0.8" diameter="1.6"/>
+<circle x="0" y="0" radius="3.3" width="0.15" layer="21"/>
+<wire x1="-4.7" y1="0" x2="-3.7" y2="0" width="0.15" layer="21"/>
+<wire x1="-4.2" y1="-0.5" x2="-4.2" y2="0.5" width="0.15" layer="21"/>
+<text x="-0.7" y="4.2" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="-0.7" y="-4.2" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="CP-D8">
+<description>Radial electrolytic, 8 mm diameter, leads 3.5 mm apart</description>
+<pad name="+" x="-1.75" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="-" x="1.75" y="0" drill="0.8" diameter="1.6"/>
+<circle x="0" y="0" radius="4.15" width="0.15" layer="21"/>
+<wire x1="-5.55" y1="0" x2="-4.55" y2="0" width="0.15" layer="21"/>
+<wire x1="-5.05" y1="-0.5" x2="-5.05" y2="0.5" width="0.15" layer="21"/>
+<text x="-0.7" y="5.05" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="-0.7" y="-5.05" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="F1206">
+<description>Fuse, chip size 1206 (metric 3216)</description>
+<smd name="1" x="-1.475" y="0" dx="1.15" dy="1.8" layer="1"/>
+<smd name="2" x="1.475" y="0" dx="1.15" dy="1.8" layer="1"/>
+<wire x1="-1.6" y1="-0.8" x2="1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="-0.8" x2="1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="0.8" x2="-1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="-1.6" y1="0.8" x2="-1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="-1.475" y1="-1.15" x2="1.475" y2="-1.15" width="0.15" layer="21"/>
+<wire x1="-1.475" y1="1.15" x2="1.475" y2="1.15" width="0.15" layer="21"/>
+<text x="0" y="2.05" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.05" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="FUSE-5X20">
+<description>Open holder for a 5 x 20 mm fuse, leads 22.5 mm apart</description>
+<pad name="1" x="-11.25" y="0" drill="1.3" diameter="2.6"/>
+<pad name="2" x="11.25" y="0" drill="1.3" diameter="2.6"/>
+<wire x1="-14" y1="-4.8" x2="14" y2="-4.8" width="0.15" layer="21"/>
+<wire x1="14" y1="-4.8" x2="14" y2="4.8" width="0.15" layer="21"/>
+<wire x1="14" y1="4.8" x2="-14" y2="4.8" width="0.15" layer="21"/>
+<wire x1="-14" y1="4.8" x2="-14" y2="-4.8" width="0.15" layer="21"/>
+<wire x1="-9.4" y1="-2.6" x2="9.4" y2="-2.6" width="0.15" layer="21"/>
+<wire x1="9.4" y1="-2.6" x2="9.4" y2="2.6" width="0.15" layer="21"/>
+<wire x1="9.4" y1="2.6" x2="-9.4" y2="2.6" width="0.15" layer="21"/>
+<wire x1="-9.4" y1="2.6" x2="-9.4" y2="-2.6" width="0.15" layer="21"/>
+<text x="0" y="5.7" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-5.7" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="HC49">
+<description>HC-49 crystal, upright, leads 4.88 mm apart</description>
+<pad name="1" x="-2.44" y="0" drill="0.8" diameter="1.6"/>
+<pad name="2" x="2.44" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-3.2" y1="-2.4" x2="3.2" y2="-2.4" width="0.15" layer="21"/>
+<wire x1="-3.2" y1="2.4" x2="3.2" y2="2.4" width="0.15" layer="21"/>
+<wire x1="3.2" y1="-2.4" x2="3.2" y2="2.4" width="0.15" layer="21" curve="180"/>
+<wire x1="-3.2" y1="2.4" x2="-3.2" y2="-2.4" width="0.15" layer="21" curve="180"/>
+<text x="0" y="3.3" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-3.3" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="HC49-SMD">
+<description>HC-49/S crystal on a surface-mount base, 11.4 x 4.7 mm</description>
+<smd name="1" x="-4.25" y="0" dx="4.5" dy="2" layer="1"/>
+<smd name="2" x="4.25" y="0" dx="4.5" dy="2" layer="1"/>
+<wire x1="-5.7" y1="-2.35" x2="5.7" y2="-2.35" width="0.1" layer="51"/>
+<wire x1="5.7" y1="-2.35" x2="5.7" y2="2.35" width="0.1" layer="51"/>
+<wire x1="5.7" y1="2.35" x2="-5.7" y2="2.35" width="0.1" layer="51"/>
+<wire x1="-5.7" y1="2.35" x2="-5.7" y2="-2.35" width="0.1" layer="51"/>
+<wire x1="-5.75" y1="-1.4" x2="-5.75" y2="-2.45" width="0.15" layer="21"/>
+<wire x1="-5.75" y1="-2.45" x2="5.75" y2="-2.45" width="0.15" layer="21"/>
+<wire x1="5.75" y1="-2.45" x2="5.75" y2="-1.4" width="0.15" layer="21"/>
+<wire x1="-5.75" y1="1.4" x2="-5.75" y2="2.45" width="0.15" layer="21"/>
+<wire x1="-5.75" y1="2.45" x2="5.75" y2="2.45" width="0.15" layer="21"/>
+<wire x1="5.75" y1="2.45" x2="5.75" y2="1.4" width="0.15" layer="21"/>
+<text x="0" y="3.35" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-3.35" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="L-RADIAL-5.08">
+<description>Radial inductor, 8 mm diameter, leads 5.08 mm apart</description>
+<pad name="1" x="-2.54" y="0" drill="0.9" diameter="1.7"/>
+<pad name="2" x="2.54" y="0" drill="0.9" diameter="1.7"/>
+<circle x="0" y="0" radius="4.15" width="0.15" layer="21"/>
+<text x="0" y="5.05" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-5.05" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="L0402">
+<description>Inductor or ferrite bead, chip size 0402 (metric 1005)</description>
+<smd name="1" x="-0.5" y="0" dx="0.6" dy="0.65" layer="1"/>
+<smd name="2" x="0.5" y="0" dx="0.6" dy="0.65" layer="1"/>
+<wire x1="-0.5" y1="-0.25" x2="0.5" y2="-0.25" width="0.1" layer="51"/>
+<wire x1="0.5" y1="-0.25" x2="0.5" y2="0.25" width="0.1" layer="51"/>
+<wire x1="0.5" y1="0.25" x2="-0.5" y2="0.25" width="0.1" layer="51"/>
+<wire x1="-0.5" y1="0.25" x2="-0.5" y2="-0.25" width="0.1" layer="51"/>
+<wire x1="-0.5" y1="-0.575" x2="0.5" y2="-0.575" width="0.15" layer="21"/>
+<wire x1="-0.5" y1="0.575" x2="0.5" y2="0.575" width="0.15" layer="21"/>
+<text x="0" y="1.475" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-1.475" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="L0603">
+<description>Inductor or ferrite bead, chip size 0603 (metric 1608)</description>
+<smd name="1" x="-0.8" y="0" dx="0.85" dy="0.95" layer="1"/>
+<smd name="2" x="0.8" y="0" dx="0.85" dy="0.95" layer="1"/>
+<wire x1="-0.8" y1="-0.4" x2="0.8" y2="-0.4" width="0.1" layer="51"/>
+<wire x1="0.8" y1="-0.4" x2="0.8" y2="0.4" width="0.1" layer="51"/>
+<wire x1="0.8" y1="0.4" x2="-0.8" y2="0.4" width="0.1" layer="51"/>
+<wire x1="-0.8" y1="0.4" x2="-0.8" y2="-0.4" width="0.1" layer="51"/>
+<wire x1="-0.8" y1="-0.725" x2="0.8" y2="-0.725" width="0.15" layer="21"/>
+<wire x1="-0.8" y1="0.725" x2="0.8" y2="0.725" width="0.15" layer="21"/>
+<text x="0" y="1.625" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-1.625" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="L0805">
+<description>Inductor or ferrite bead, chip size 0805 (metric 2012)</description>
+<smd name="1" x="-0.95" y="0" dx="1" dy="1.45" layer="1"/>
+<smd name="2" x="0.95" y="0" dx="1" dy="1.45" layer="1"/>
+<wire x1="-1" y1="-0.625" x2="1" y2="-0.625" width="0.1" layer="51"/>
+<wire x1="1" y1="-0.625" x2="1" y2="0.625" width="0.1" layer="51"/>
+<wire x1="1" y1="0.625" x2="-1" y2="0.625" width="0.1" layer="51"/>
+<wire x1="-1" y1="0.625" x2="-1" y2="-0.625" width="0.1" layer="51"/>
+<wire x1="-0.95" y1="-0.975" x2="0.95" y2="-0.975" width="0.15" layer="21"/>
+<wire x1="-0.95" y1="0.975" x2="0.95" y2="0.975" width="0.15" layer="21"/>
+<text x="0" y="1.875" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-1.875" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="L1206">
+<description>Inductor or ferrite bead, chip size 1206 (metric 3216)</description>
+<smd name="1" x="-1.475" y="0" dx="1.15" dy="1.8" layer="1"/>
+<smd name="2" x="1.475" y="0" dx="1.15" dy="1.8" layer="1"/>
+<wire x1="-1.6" y1="-0.8" x2="1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="-0.8" x2="1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="0.8" x2="-1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="-1.6" y1="0.8" x2="-1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="-1.475" y1="-1.15" x2="1.475" y2="-1.15" width="0.15" layer="21"/>
+<wire x1="-1.475" y1="1.15" x2="1.475" y2="1.15" width="0.15" layer="21"/>
+<text x="0" y="2.05" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.05" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="R-VERT-2.54">
+<description>Axial resistor standing upright, leads 2.54 mm apart</description>
+<pad name="1" x="-1.27" y="0" drill="0.8" diameter="1.6"/>
+<pad name="2" x="1.27" y="0" drill="0.8" diameter="1.6"/>
+<circle x="-1.27" y="0" radius="1.25" width="0.15" layer="21"/>
+<text x="-0.225" y="2.15" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="-0.225" y="-2.15" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="R0402">
+<description>Resistor, chip size 0402 (metric 1005)</description>
+<smd name="1" x="-0.5" y="0" dx="0.6" dy="0.65" layer="1"/>
+<smd name="2" x="0.5" y="0" dx="0.6" dy="0.65" layer="1"/>
+<wire x1="-0.5" y1="-0.25" x2="0.5" y2="-0.25" width="0.1" layer="51"/>
+<wire x1="0.5" y1="-0.25" x2="0.5" y2="0.25" width="0.1" layer="51"/>
+<wire x1="0.5" y1="0.25" x2="-0.5" y2="0.25" width="0.1" layer="51"/>
+<wire x1="-0.5" y1="0.25" x2="-0.5" y2="-0.25" width="0.1" layer="51"/>
+<wire x1="-0.5" y1="-0.575" x2="0.5" y2="-0.575" width="0.15" layer="21"/>
+<wire x1="-0.5" y1="0.575" x2="0.5" y2="0.575" width="0.15" layer="21"/>
+<text x="0" y="1.475" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-1.475" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="R0603">
+<description>Resistor, chip size 0603 (metric 1608)</description>
+<smd name="1" x="-0.8" y="0" dx="0.85" dy="0.95" layer="1"/>
+<smd name="2" x="0.8" y="0" dx="0.85" dy="0.95" layer="1"/>
+<wire x1="-0.8" y1="-0.4" x2="0.8" y2="-0.4" width="0.1" layer="51"/>
+<wire x1="0.8" y1="-0.4" x2="0.8" y2="0.4" width="0.1" layer="51"/>
+<wire x1="0.8" y1="0.4" x2="-0.8" y2="0.4" width="0.1" layer="51"/>
+<wire x1="-0.8" y1="0.4" x2="-0.8" y2="-0.4" width="0.1" layer="51"/>
+<wire x1="-0.8" y1="-0.725" x2="0.8" y2="-0.725" width="0.15" layer="21"/>
+<wire x1="-0.8" y1="0.725" x2="0.8" y2="0.725" width="0.15" layer="21"/>
+<text x="0" y="1.625" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-1.625" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="R0805">
+<description>Resistor, chip size 0805 (metric 2012)</description>
+<smd name="1" x="-0.95" y="0" dx="1" dy="1.45" layer="1"/>
+<smd name="2" x="0.95" y="0" dx="1" dy="1.45" layer="1"/>
+<wire x1="-1" y1="-0.625" x2="1" y2="-0.625" width="0.1" layer="51"/>
+<wire x1="1" y1="-0.625" x2="1" y2="0.625" width="0.1" layer="51"/>
+<wire x1="1" y1="0.625" x2="-1" y2="0.625" width="0.1" layer="51"/>
+<wire x1="-1" y1="0.625" x2="-1" y2="-0.625" width="0.1" layer="51"/>
+<wire x1="-0.95" y1="-0.975" x2="0.95" y2="-0.975" width="0.15" layer="21"/>
+<wire x1="-0.95" y1="0.975" x2="0.95" y2="0.975" width="0.15" layer="21"/>
+<text x="0" y="1.875" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-1.875" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="R1206">
+<description>Resistor, chip size 1206 (metric 3216)</description>
+<smd name="1" x="-1.475" y="0" dx="1.15" dy="1.8" layer="1"/>
+<smd name="2" x="1.475" y="0" dx="1.15" dy="1.8" layer="1"/>
+<wire x1="-1.6" y1="-0.8" x2="1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="-0.8" x2="1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="0.8" x2="-1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="-1.6" y1="0.8" x2="-1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="-1.475" y1="-1.15" x2="1.475" y2="-1.15" width="0.15" layer="21"/>
+<wire x1="-1.475" y1="1.15" x2="1.475" y2="1.15" width="0.15" layer="21"/>
+<text x="0" y="2.05" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.05" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="SIP10">
+<description>Single in-line, 10 leads, 2.54 mm pitch</description>
+<pad name="1" x="-11.43" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="-8.89" y="0" drill="0.8" diameter="1.6"/>
+<pad name="3" x="-6.35" y="0" drill="0.8" diameter="1.6"/>
+<pad name="4" x="-3.81" y="0" drill="0.8" diameter="1.6"/>
+<pad name="5" x="-1.27" y="0" drill="0.8" diameter="1.6"/>
+<pad name="6" x="1.27" y="0" drill="0.8" diameter="1.6"/>
+<pad name="7" x="3.81" y="0" drill="0.8" diameter="1.6"/>
+<pad name="8" x="6.35" y="0" drill="0.8" diameter="1.6"/>
+<pad name="9" x="8.89" y="0" drill="0.8" diameter="1.6"/>
+<pad name="10" x="11.43" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-12.7" y1="-1.3" x2="12.7" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="12.7" y1="-1.3" x2="12.7" y2="1.3" width="0.15" layer="21"/>
+<wire x1="12.7" y1="1.3" x2="-12.7" y2="1.3" width="0.15" layer="21"/>
+<wire x1="-12.7" y1="1.3" x2="-12.7" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="-10.16" y1="-1.3" x2="-10.16" y2="1.3" width="0.15" layer="21"/>
+<text x="0" y="2.2" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.2" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="SIP5">
+<description>Single in-line, 5 leads, 2.54 mm pitch</description>
+<pad name="1" x="-5.08" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="-2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="3" x="0" y="0" drill="0.8" diameter="1.6"/>
+<pad name="4" x="2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="5" x="5.08" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-6.35" y1="-1.3" x2="6.35" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="6.35" y1="-1.3" x2="6.35" y2="1.3" width="0.15" layer="21"/>
+<wire x1="6.35" y1="1.3" x2="-6.35" y2="1.3" width="0.15" layer="21"/>
+<wire x1="-6.35" y1="1.3" x2="-6.35" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="-3.81" y1="-1.3" x2="-3.81" y2="1.3" width="0.15" layer="21"/>
+<text x="0" y="2.2" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.2" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="SIP6">
+<description>Single in-line, 6 leads, 2.54 mm pitch</description>
+<pad name="1" x="-6.35" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="-3.81" y="0" drill="0.8" diameter="1.6"/>
+<pad name="3" x="-1.27" y="0" drill="0.8" diameter="1.6"/>
+<pad name="4" x="1.27" y="0" drill="0.8" diameter="1.6"/>
+<pad name="5" x="3.81" y="0" drill="0.8" diameter="1.6"/>
+<pad name="6" x="6.35" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-7.62" y1="-1.3" x2="7.62" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="7.62" y1="-1.3" x2="7.62" y2="1.3" width="0.15" layer="21"/>
+<wire x1="7.62" y1="1.3" x2="-7.62" y2="1.3" width="0.15" layer="21"/>
+<wire x1="-7.62" y1="1.3" x2="-7.62" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="-5.08" y1="-1.3" x2="-5.08" y2="1.3" width="0.15" layer="21"/>
+<text x="0" y="2.2" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.2" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="SIP7">
+<description>Single in-line, 7 leads, 2.54 mm pitch</description>
+<pad name="1" x="-7.62" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="-5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="3" x="-2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="4" x="0" y="0" drill="0.8" diameter="1.6"/>
+<pad name="5" x="2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="6" x="5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="7" x="7.62" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-8.89" y1="-1.3" x2="8.89" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="8.89" y1="-1.3" x2="8.89" y2="1.3" width="0.15" layer="21"/>
+<wire x1="8.89" y1="1.3" x2="-8.89" y2="1.3" width="0.15" layer="21"/>
+<wire x1="-8.89" y1="1.3" x2="-8.89" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="-6.35" y1="-1.3" x2="-6.35" y2="1.3" width="0.15" layer="21"/>
+<text x="0" y="2.2" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.2" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="SIP8">
+<description>Single in-line, 8 leads, 2.54 mm pitch</description>
+<pad name="1" x="-8.89" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="-6.35" y="0" drill="0.8" diameter="1.6"/>
+<pad name="3" x="-3.81" y="0" drill="0.8" diameter="1.6"/>
+<pad name="4" x="-1.27" y="0" drill="0.8" diameter="1.6"/>
+<pad name="5" x="1.27" y="0" drill="0.8" diameter="1.6"/>
+<pad name="6" x="3.81" y="0" drill="0.8" diameter="1.6"/>
+<pad name="7" x="6.35" y="0" drill="0.8" diameter="1.6"/>
+<pad name="8" x="8.89" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-10.16" y1="-1.3" x2="10.16" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="10.16" y1="-1.3" x2="10.16" y2="1.3" width="0.15" layer="21"/>
+<wire x1="10.16" y1="1.3" x2="-10.16" y2="1.3" width="0.15" layer="21"/>
+<wire x1="-10.16" y1="1.3" x2="-10.16" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="-7.62" y1="-1.3" x2="-7.62" y2="1.3" width="0.15" layer="21"/>
+<text x="0" y="2.2" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.2" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="SIP9">
+<description>Single in-line, 9 leads, 2.54 mm pitch</description>
+<pad name="1" x="-10.16" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="-7.62" y="0" drill="0.8" diameter="1.6"/>
+<pad name="3" x="-5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="4" x="-2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="5" x="0" y="0" drill="0.8" diameter="1.6"/>
+<pad name="6" x="2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="7" x="5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="8" x="7.62" y="0" drill="0.8" diameter="1.6"/>
+<pad name="9" x="10.16" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-11.43" y1="-1.3" x2="11.43" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="11.43" y1="-1.3" x2="11.43" y2="1.3" width="0.15" layer="21"/>
+<wire x1="11.43" y1="1.3" x2="-11.43" y2="1.3" width="0.15" layer="21"/>
+<wire x1="-11.43" y1="1.3" x2="-11.43" y2="-1.3" width="0.15" layer="21"/>
+<wire x1="-8.89" y1="-1.3" x2="-8.89" y2="1.3" width="0.15" layer="21"/>
+<text x="0" y="2.2" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-2.2" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="TRIM-INLINE">
+<description>Multi-turn trimmer, 9.5 x 4.8 mm, 3 leads in line of 2.54 mm pitch; 2 is the wiper</description>
+<pad name="1" x="-2.54" y="0" drill="0.8" diameter="1.6" shape="square"/>
+<pad name="2" x="0" y="0" drill="0.8" diameter="1.6"/>
+<pad name="3" x="2.54" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-4.75" y1="-2.4" x2="4.75" y2="-2.4" width="0.15" layer="21"/>
+<wire x1="4.75" y1="-2.4" x2="4.75" y2="2.4" width="0.15" layer="21"/>
+<wire x1="4.75" y1="2.4" x2="-4.75" y2="2.4" width="0.15" layer="21"/>
+<wire x1="-4.75" y1="2.4" x2="-4.75" y2="-2.4" width="0.15" layer="21"/>
+<text x="0" y="3.3" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="0" y="-3.3" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+<package name="XTAL-3225">
+<description>Crystal in a 3.2 x 2.5 mm case, 4 lands; 2 and 4 are the case</description>
+<smd name="1" x="-1.1" y="-0.85" dx="1.4" dy="1.2" layer="1"/>
+<smd name="2" x="1.1" y="-0.85" dx="1.4" dy="1.2" layer="1"/>
+<smd name="3" x="1.1" y="0.85" dx="1.4" dy="1.2" layer="1"/>
+<smd name="4" x="-1.1" y="0.85" dx="1.4" dy="1.2" layer="1"/>
+<wire x1="-1.6" y1="-1.25" x2="1.6" y2="-1.25" width="0.1" layer="51"/>
+<wire x1="1.6" y1="-1.25" x2="1.6" y2="1.25" width="0.1" layer="51"/>
+<wire x1="1.6" y1="1.25" x2="-1.6" y2="1.25" width="0.1" layer="51"/>
+<wire x1="-1.6" y1="1.25" x2="-1.6" y2="-1.25" width="0.1" layer="51"/>
+<wire x1="-2.1" y1="1.45" x2="-2.1" y2="-1.75" width="0.15" layer="21"/>
+<wire x1="-2.1" y1="-1.75" x2="1.8" y2="-1.75" width="0.15" layer="21"/>
+<text x="-0.15" y="2.35" size="1" layer="25" ratio="12" align="center">&gt;NAME</text>
+<text x="-0.15" y="-2.65" size="1" layer="27" ratio="12" align="center">&gt;VALUE</text>
+</package>
+</packages>
+<symbols>
+<symbol name="C">
+<description>Capacitor</description>
+<wire x1="-0.635" y1="-1.905" x2="-0.635" y2="1.905" width="0.4064" layer="94"/>
+<wire x1="-0.635" y1="0" x2="-2.54" y2="0" width="0.1524" layer="94"/>
+<wire x1="0.635" y1="-1.905" x2="0.635" y2="1.905" width="0.4064" layer="94"/>
+<wire x1="0.635" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<text x="-3.81" y="2.54" size="1.778" layer="95">&gt;NAME</text>
+<text x="-3.81" y="-4.318" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="1" x="-5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1"/>
+<pin name="2" x="5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1" rot="R180"/>
+</symbol>
+<symbol name="CPOL">
+<description>Polarized capacitor</description>
+<wire x1="-0.889" y1="-1.905" x2="-0.381" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="-0.381" y1="-1.905" x2="-0.381" y2="1.905" width="0.254" layer="94"/>
+<wire x1="-0.381" y1="1.905" x2="-0.889" y2="1.905" width="0.254" layer="94"/>
+<wire x1="-0.889" y1="1.905" x2="-0.889" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="0.635" y1="-1.905" x2="0.635" y2="1.905" width="0.6096" layer="94"/>
+<wire x1="-2.54" y1="0" x2="-0.889" y2="0" width="0.1524" layer="94"/>
+<wire x1="0.635" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<wire x1="-2.286" y1="1.27" x2="-1.27" y2="1.27" width="0.1524" layer="94"/>
+<wire x1="-1.778" y1="0.762" x2="-1.778" y2="1.778" width="0.1524" layer="94"/>
+<text x="-3.81" y="2.54" size="1.778" layer="95">&gt;NAME</text>
+<text x="-3.81" y="-4.318" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="+" x="-5.08" y="0" visible="off" length="short" direction="pas"/>
+<pin name="-" x="5.08" y="0" visible="off" length="short" direction="pas" rot="R180"/>
+</symbol>
+<symbol name="CRYSTAL">
+<description>Crystal</description>
+<wire x1="-2.54" y1="0" x2="-1.27" y2="0" width="0.1524" layer="94"/>
+<wire x1="-1.27" y1="-1.524" x2="-1.27" y2="1.524" width="0.254" layer="94"/>
+<wire x1="2.54" y1="0" x2="1.27" y2="0" width="0.1524" layer="94"/>
+<wire x1="1.27" y1="-1.524" x2="1.27" y2="1.524" width="0.254" layer="94"/>
+<wire x1="-0.635" y1="-1.524" x2="0.635" y2="-1.524" width="0.254" layer="94"/>
+<wire x1="0.635" y1="-1.524" x2="0.635" y2="1.524" width="0.254" layer="94"/>
+<wire x1="0.635" y1="1.524" x2="-0.635" y2="1.524" width="0.254" layer="94"/>
+<wire x1="-0.635" y1="1.524" x2="-0.635" y2="-1.524" width="0.254" layer="94"/>
+<text x="-3.81" y="2.159" size="1.778" layer="95">&gt;NAME</text>
+<text x="-3.81" y="-3.937" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="1" x="-5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1"/>
+<pin name="2" x="5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1" rot="R180"/>
+</symbol>
+<symbol name="CRYSTAL-CASE">
+<description>Crystal with a case connection</description>
+<wire x1="-2.54" y1="0" x2="-1.27" y2="0" width="0.1524" layer="94"/>
+<wire x1="-1.27" y1="-1.524" x2="-1.27" y2="1.524" width="0.254" layer="94"/>
+<wire x1="2.54" y1="0" x2="1.27" y2="0" width="0.1524" layer="94"/>
+<wire x1="1.27" y1="-1.524" x2="1.27" y2="1.524" width="0.254" layer="94"/>
+<wire x1="-0.635" y1="-1.524" x2="0.635" y2="-1.524" width="0.254" layer="94"/>
+<wire x1="0.635" y1="-1.524" x2="0.635" y2="1.524" width="0.254" layer="94"/>
+<wire x1="0.635" y1="1.524" x2="-0.635" y2="1.524" width="0.254" layer="94"/>
+<wire x1="-0.635" y1="1.524" x2="-0.635" y2="-1.524" width="0.254" layer="94"/>
+<wire x1="-1.905" y1="-1.778" x2="-1.905" y2="-2.54" width="0.254" layer="94"/>
+<wire x1="-1.905" y1="-2.54" x2="1.905" y2="-2.54" width="0.254" layer="94"/>
+<wire x1="1.905" y1="-2.54" x2="1.905" y2="-1.778" width="0.254" layer="94"/>
+<wire x1="-1.905" y1="1.778" x2="-1.905" y2="2.54" width="0.254" layer="94"/>
+<wire x1="-1.905" y1="2.54" x2="1.905" y2="2.54" width="0.254" layer="94"/>
+<wire x1="1.905" y1="2.54" x2="1.905" y2="1.778" width="0.254" layer="94"/>
+<pin name="1" x="-5.08" y="0" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<pin name="3" x="5.08" y="0" visible="pad" length="short" direction="pas" swaplevel="1" rot="R180"/>
+<pin name="CASE" x="0" y="-5.08" visible="off" length="short" direction="pas" rot="R90"/>
+<text x="-3.81" y="3.175" size="1.778" layer="95">&gt;NAME</text>
+<text x="1.27" y="-5.08" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="FB">
+<description>Ferrite bead</description>
+<wire x1="-2.54" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<wire x1="-1.778" y1="-0.635" x2="0.762" y2="1.397" width="0.254" layer="94"/>
+<wire x1="0.762" y1="1.397" x2="1.778" y2="0.635" width="0.254" layer="94"/>
+<wire x1="1.778" y1="0.635" x2="-0.762" y2="-1.397" width="0.254" layer="94"/>
+<wire x1="-0.762" y1="-1.397" x2="-1.778" y2="-0.635" width="0.254" layer="94"/>
+<text x="-3.81" y="2.032" size="1.778" layer="95">&gt;NAME</text>
+<text x="-3.81" y="-3.81" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="1" x="-5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1"/>
+<pin name="2" x="5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1" rot="R180"/>
+</symbol>
+<symbol name="FUSE">
+<description>Fuse</description>
+<wire x1="-2.54" y1="-0.889" x2="2.54" y2="-0.889" width="0.254" layer="94"/>
+<wire x1="2.54" y1="-0.889" x2="2.54" y2="0.889" width="0.254" layer="94"/>
+<wire x1="2.54" y1="0.889" x2="-2.54" y2="0.889" width="0.254" layer="94"/>
+<wire x1="-2.54" y1="0.889" x2="-2.54" y2="-0.889" width="0.254" layer="94"/>
+<wire x1="-2.54" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<text x="-3.81" y="1.524" size="1.778" layer="95">&gt;NAME</text>
+<text x="-3.81" y="-3.302" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="1" x="-5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1"/>
+<pin name="2" x="5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1" rot="R180"/>
+</symbol>
+<symbol name="L">
+<description>Inductor</description>
+<wire x1="-2.54" y1="0" x2="-1.27" y2="0" width="0.254" layer="94" curve="-180"/>
+<wire x1="-1.27" y1="0" x2="0" y2="0" width="0.254" layer="94" curve="-180"/>
+<wire x1="0" y1="0" x2="1.27" y2="0" width="0.254" layer="94" curve="-180"/>
+<wire x1="1.27" y1="0" x2="2.54" y2="0" width="0.254" layer="94" curve="-180"/>
+<text x="-3.81" y="1.524" size="1.778" layer="95">&gt;NAME</text>
+<text x="-3.81" y="-2.794" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="1" x="-5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1"/>
+<pin name="2" x="5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1" rot="R180"/>
+</symbol>
+<symbol name="POT">
+<description>Potentiometer, 2 is the wiper</description>
+<wire x1="-2.54" y1="-0.889" x2="2.54" y2="-0.889" width="0.254" layer="94"/>
+<wire x1="2.54" y1="-0.889" x2="2.54" y2="0.889" width="0.254" layer="94"/>
+<wire x1="2.54" y1="0.889" x2="-2.54" y2="0.889" width="0.254" layer="94"/>
+<wire x1="-2.54" y1="0.889" x2="-2.54" y2="-0.889" width="0.254" layer="94"/>
+<wire x1="0" y1="2.54" x2="0" y2="1.8" width="0.1524" layer="94"/>
+<polygon width="0.1524" layer="94">
+<vertex x="0" y="0.965"/>
+<vertex x="0.4" y="1.965"/>
+<vertex x="-0.4" y="1.965"/>
+</polygon>
+<pin name="1" x="-5.08" y="0" visible="pad" length="short" direction="pas"/>
+<pin name="3" x="5.08" y="0" visible="pad" length="short" direction="pas" rot="R180"/>
+<pin name="2" x="0" y="5.08" visible="pad" length="short" direction="pas" rot="R270"/>
+<text x="1.27" y="2.54" size="1.778" layer="95">&gt;NAME</text>
+<text x="-3.81" y="-3.302" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="R">
+<description>Resistor</description>
+<wire x1="-2.54" y1="-0.889" x2="2.54" y2="-0.889" width="0.254" layer="94"/>
+<wire x1="2.54" y1="-0.889" x2="2.54" y2="0.889" width="0.254" layer="94"/>
+<wire x1="2.54" y1="0.889" x2="-2.54" y2="0.889" width="0.254" layer="94"/>
+<wire x1="-2.54" y1="0.889" x2="-2.54" y2="-0.889" width="0.254" layer="94"/>
+<text x="-3.81" y="1.524" size="1.778" layer="95">&gt;NAME</text>
+<text x="-3.81" y="-3.302" size="1.778" layer="96">&gt;VALUE</text>
+<pin name="1" x="-5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1"/>
+<pin name="2" x="5.08" y="0" visible="off" length="short" direction="pas" swaplevel="1" rot="R180"/>
+</symbol>
+<symbol name="RN4">
+<description>4 resistors with a common lead</description>
+<wire x1="-5.08" y1="1.905" x2="0" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="1.905" x2="0" y2="3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="3.175" x2="-5.08" y2="3.175" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="3.175" x2="-5.08" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="2.54" width="0.1524" layer="94"/>
+<pin name="2" x="-7.62" y="2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-0.635" x2="0" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="-0.635" x2="0" y2="0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0.635" x2="-5.08" y2="0.635" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="0.635" x2="-5.08" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<pin name="3" x="-7.62" y="0" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-3.175" x2="0" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-3.175" x2="0" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="-1.905" x2="-5.08" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-1.905" x2="-5.08" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-2.54" x2="2.54" y2="-2.54" width="0.1524" layer="94"/>
+<pin name="4" x="-7.62" y="-2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-5.715" x2="0" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.715" x2="0" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="-4.445" x2="-5.08" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-4.445" x2="-5.08" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.08" x2="2.54" y2="-5.08" width="0.1524" layer="94"/>
+<pin name="5" x="-7.62" y="-5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="2.54" y1="2.54" x2="2.54" y2="-5.08" width="0.254" layer="94"/>
+<pin name="1" x="5.08" y="2.54" visible="pad" length="short" direction="pas" rot="R180"/>
+<text x="-5.08" y="4.445" size="1.778" layer="95">&gt;NAME</text>
+<text x="-5.08" y="-8.89" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="RN5">
+<description>5 resistors with a common lead</description>
+<wire x1="-5.08" y1="4.445" x2="0" y2="4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="4.445" x2="0" y2="5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="5.715" x2="-5.08" y2="5.715" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="5.715" x2="-5.08" y2="4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="5.08" x2="2.54" y2="5.08" width="0.1524" layer="94"/>
+<pin name="2" x="-7.62" y="5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="1.905" x2="0" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="1.905" x2="0" y2="3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="3.175" x2="-5.08" y2="3.175" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="3.175" x2="-5.08" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="2.54" width="0.1524" layer="94"/>
+<pin name="3" x="-7.62" y="2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-0.635" x2="0" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="-0.635" x2="0" y2="0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0.635" x2="-5.08" y2="0.635" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="0.635" x2="-5.08" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<pin name="4" x="-7.62" y="0" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-3.175" x2="0" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-3.175" x2="0" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="-1.905" x2="-5.08" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-1.905" x2="-5.08" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-2.54" x2="2.54" y2="-2.54" width="0.1524" layer="94"/>
+<pin name="5" x="-7.62" y="-2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-5.715" x2="0" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.715" x2="0" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="-4.445" x2="-5.08" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-4.445" x2="-5.08" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.08" x2="2.54" y2="-5.08" width="0.1524" layer="94"/>
+<pin name="6" x="-7.62" y="-5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="2.54" y1="5.08" x2="2.54" y2="-5.08" width="0.254" layer="94"/>
+<pin name="1" x="5.08" y="5.08" visible="pad" length="short" direction="pas" rot="R180"/>
+<text x="-5.08" y="6.985" size="1.778" layer="95">&gt;NAME</text>
+<text x="-5.08" y="-8.89" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="RN6">
+<description>6 resistors with a common lead</description>
+<wire x1="-5.08" y1="4.445" x2="0" y2="4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="4.445" x2="0" y2="5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="5.715" x2="-5.08" y2="5.715" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="5.715" x2="-5.08" y2="4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="5.08" x2="2.54" y2="5.08" width="0.1524" layer="94"/>
+<pin name="2" x="-7.62" y="5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="1.905" x2="0" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="1.905" x2="0" y2="3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="3.175" x2="-5.08" y2="3.175" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="3.175" x2="-5.08" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="2.54" width="0.1524" layer="94"/>
+<pin name="3" x="-7.62" y="2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-0.635" x2="0" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="-0.635" x2="0" y2="0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0.635" x2="-5.08" y2="0.635" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="0.635" x2="-5.08" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<pin name="4" x="-7.62" y="0" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-3.175" x2="0" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-3.175" x2="0" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="-1.905" x2="-5.08" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-1.905" x2="-5.08" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-2.54" x2="2.54" y2="-2.54" width="0.1524" layer="94"/>
+<pin name="5" x="-7.62" y="-2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-5.715" x2="0" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.715" x2="0" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="-4.445" x2="-5.08" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-4.445" x2="-5.08" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.08" x2="2.54" y2="-5.08" width="0.1524" layer="94"/>
+<pin name="6" x="-7.62" y="-5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-8.255" x2="0" y2="-8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="-8.255" x2="0" y2="-6.985" width="0.254" layer="94"/>
+<wire x1="0" y1="-6.985" x2="-5.08" y2="-6.985" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-6.985" x2="-5.08" y2="-8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="-7.62" x2="2.54" y2="-7.62" width="0.1524" layer="94"/>
+<pin name="7" x="-7.62" y="-7.62" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="2.54" y1="5.08" x2="2.54" y2="-7.62" width="0.254" layer="94"/>
+<pin name="1" x="5.08" y="5.08" visible="pad" length="short" direction="pas" rot="R180"/>
+<text x="-5.08" y="6.985" size="1.778" layer="95">&gt;NAME</text>
+<text x="-5.08" y="-11.43" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="RN7">
+<description>7 resistors with a common lead</description>
+<wire x1="-5.08" y1="6.985" x2="0" y2="6.985" width="0.254" layer="94"/>
+<wire x1="0" y1="6.985" x2="0" y2="8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="8.255" x2="-5.08" y2="8.255" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="8.255" x2="-5.08" y2="6.985" width="0.254" layer="94"/>
+<wire x1="0" y1="7.62" x2="2.54" y2="7.62" width="0.1524" layer="94"/>
+<pin name="2" x="-7.62" y="7.62" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="4.445" x2="0" y2="4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="4.445" x2="0" y2="5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="5.715" x2="-5.08" y2="5.715" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="5.715" x2="-5.08" y2="4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="5.08" x2="2.54" y2="5.08" width="0.1524" layer="94"/>
+<pin name="3" x="-7.62" y="5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="1.905" x2="0" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="1.905" x2="0" y2="3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="3.175" x2="-5.08" y2="3.175" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="3.175" x2="-5.08" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="2.54" width="0.1524" layer="94"/>
+<pin name="4" x="-7.62" y="2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-0.635" x2="0" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="-0.635" x2="0" y2="0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0.635" x2="-5.08" y2="0.635" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="0.635" x2="-5.08" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<pin name="5" x="-7.62" y="0" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-3.175" x2="0" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-3.175" x2="0" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="-1.905" x2="-5.08" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-1.905" x2="-5.08" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-2.54" x2="2.54" y2="-2.54" width="0.1524" layer="94"/>
+<pin name="6" x="-7.62" y="-2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-5.715" x2="0" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.715" x2="0" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="-4.445" x2="-5.08" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-4.445" x2="-5.08" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.08" x2="2.54" y2="-5.08" width="0.1524" layer="94"/>
+<pin name="7" x="-7.62" y="-5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-8.255" x2="0" y2="-8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="-8.255" x2="0" y2="-6.985" width="0.254" layer="94"/>
+<wire x1="0" y1="-6.985" x2="-5.08" y2="-6.985" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-6.985" x2="-5.08" y2="-8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="-7.62" x2="2.54" y2="-7.62" width="0.1524" layer="94"/>
+<pin name="8" x="-7.62" y="-7.62" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="2.54" y1="7.62" x2="2.54" y2="-7.62" width="0.254" layer="94"/>
+<pin name="1" x="5.08" y="7.62" visible="pad" length="short" direction="pas" rot="R180"/>
+<text x="-5.08" y="9.525" size="1.778" layer="95">&gt;NAME</text>
+<text x="-5.08" y="-11.43" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="RN8">
+<description>8 resistors with a common lead</description>
+<wire x1="-5.08" y1="6.985" x2="0" y2="6.985" width="0.254" layer="94"/>
+<wire x1="0" y1="6.985" x2="0" y2="8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="8.255" x2="-5.08" y2="8.255" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="8.255" x2="-5.08" y2="6.985" width="0.254" layer="94"/>
+<wire x1="0" y1="7.62" x2="2.54" y2="7.62" width="0.1524" layer="94"/>
+<pin name="2" x="-7.62" y="7.62" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="4.445" x2="0" y2="4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="4.445" x2="0" y2="5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="5.715" x2="-5.08" y2="5.715" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="5.715" x2="-5.08" y2="4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="5.08" x2="2.54" y2="5.08" width="0.1524" layer="94"/>
+<pin name="3" x="-7.62" y="5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="1.905" x2="0" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="1.905" x2="0" y2="3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="3.175" x2="-5.08" y2="3.175" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="3.175" x2="-5.08" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="2.54" width="0.1524" layer="94"/>
+<pin name="4" x="-7.62" y="2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-0.635" x2="0" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="-0.635" x2="0" y2="0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0.635" x2="-5.08" y2="0.635" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="0.635" x2="-5.08" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<pin name="5" x="-7.62" y="0" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-3.175" x2="0" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-3.175" x2="0" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="-1.905" x2="-5.08" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-1.905" x2="-5.08" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-2.54" x2="2.54" y2="-2.54" width="0.1524" layer="94"/>
+<pin name="6" x="-7.62" y="-2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-5.715" x2="0" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.715" x2="0" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="-4.445" x2="-5.08" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-4.445" x2="-5.08" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.08" x2="2.54" y2="-5.08" width="0.1524" layer="94"/>
+<pin name="7" x="-7.62" y="-5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-8.255" x2="0" y2="-8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="-8.255" x2="0" y2="-6.985" width="0.254" layer="94"/>
+<wire x1="0" y1="-6.985" x2="-5.08" y2="-6.985" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-6.985" x2="-5.08" y2="-8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="-7.62" x2="2.54" y2="-7.62" width="0.1524" layer="94"/>
+<pin name="8" x="-7.62" y="-7.62" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-10.795" x2="0" y2="-10.795" width="0.254" layer="94"/>
+<wire x1="0" y1="-10.795" x2="0" y2="-9.525" width="0.254" layer="94"/>
+<wire x1="0" y1="-9.525" x2="-5.08" y2="-9.525" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-9.525" x2="-5.08" y2="-10.795" width="0.254" layer="94"/>
+<wire x1="0" y1="-10.16" x2="2.54" y2="-10.16" width="0.1524" layer="94"/>
+<pin name="9" x="-7.62" y="-10.16" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="2.54" y1="7.62" x2="2.54" y2="-10.16" width="0.254" layer="94"/>
+<pin name="1" x="5.08" y="7.62" visible="pad" length="short" direction="pas" rot="R180"/>
+<text x="-5.08" y="9.525" size="1.778" layer="95">&gt;NAME</text>
+<text x="-5.08" y="-13.97" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="RN9">
+<description>9 resistors with a common lead</description>
+<wire x1="-5.08" y1="9.525" x2="0" y2="9.525" width="0.254" layer="94"/>
+<wire x1="0" y1="9.525" x2="0" y2="10.795" width="0.254" layer="94"/>
+<wire x1="0" y1="10.795" x2="-5.08" y2="10.795" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="10.795" x2="-5.08" y2="9.525" width="0.254" layer="94"/>
+<wire x1="0" y1="10.16" x2="2.54" y2="10.16" width="0.1524" layer="94"/>
+<pin name="2" x="-7.62" y="10.16" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="6.985" x2="0" y2="6.985" width="0.254" layer="94"/>
+<wire x1="0" y1="6.985" x2="0" y2="8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="8.255" x2="-5.08" y2="8.255" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="8.255" x2="-5.08" y2="6.985" width="0.254" layer="94"/>
+<wire x1="0" y1="7.62" x2="2.54" y2="7.62" width="0.1524" layer="94"/>
+<pin name="3" x="-7.62" y="7.62" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="4.445" x2="0" y2="4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="4.445" x2="0" y2="5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="5.715" x2="-5.08" y2="5.715" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="5.715" x2="-5.08" y2="4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="5.08" x2="2.54" y2="5.08" width="0.1524" layer="94"/>
+<pin name="4" x="-7.62" y="5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="1.905" x2="0" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="1.905" x2="0" y2="3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="3.175" x2="-5.08" y2="3.175" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="3.175" x2="-5.08" y2="1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="2.54" x2="2.54" y2="2.54" width="0.1524" layer="94"/>
+<pin name="5" x="-7.62" y="2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-0.635" x2="0" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="-0.635" x2="0" y2="0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0.635" x2="-5.08" y2="0.635" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="0.635" x2="-5.08" y2="-0.635" width="0.254" layer="94"/>
+<wire x1="0" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<pin name="6" x="-7.62" y="0" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-3.175" x2="0" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-3.175" x2="0" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="0" y1="-1.905" x2="-5.08" y2="-1.905" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-1.905" x2="-5.08" y2="-3.175" width="0.254" layer="94"/>
+<wire x1="0" y1="-2.54" x2="2.54" y2="-2.54" width="0.1524" layer="94"/>
+<pin name="7" x="-7.62" y="-2.54" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-5.715" x2="0" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.715" x2="0" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="0" y1="-4.445" x2="-5.08" y2="-4.445" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-4.445" x2="-5.08" y2="-5.715" width="0.254" layer="94"/>
+<wire x1="0" y1="-5.08" x2="2.54" y2="-5.08" width="0.1524" layer="94"/>
+<pin name="8" x="-7.62" y="-5.08" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-8.255" x2="0" y2="-8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="-8.255" x2="0" y2="-6.985" width="0.254" layer="94"/>
+<wire x1="0" y1="-6.985" x2="-5.08" y2="-6.985" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-6.985" x2="-5.08" y2="-8.255" width="0.254" layer="94"/>
+<wire x1="0" y1="-7.62" x2="2.54" y2="-7.62" width="0.1524" layer="94"/>
+<pin name="9" x="-7.62" y="-7.62" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="-5.08" y1="-10.795" x2="0" y2="-10.795" width="0.254" layer="94"/>
+<wire x1="0" y1="-10.795" x2="0" y2="-9.525" width="0.254" layer="94"/>
+<wire x1="0" y1="-9.525" x2="-5.08" y2="-9.525" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-9.525" x2="-5.08" y2="-10.795" width="0.254" layer="94"/>
+<wire x1="0" y1="-10.16" x2="2.54" y2="-10.16" width="0.1524" layer="94"/>
+<pin name="10" x="-7.62" y="-10.16" visible="pad" length="short" direction="pas" swaplevel="1"/>
+<wire x1="2.54" y1="10.16" x2="2.54" y2="-10.16" width="0.254" layer="94"/>
+<pin name="1" x="5.08" y="10.16" visible="pad" length="short" direction="pas" rot="R180"/>
+<text x="-5.08" y="12.065" size="1.778" layer="95">&gt;NAME</text>
+<text x="-5.08" y="-13.97" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+</symbols>
+<devicesets>
+<deviceset name="R" prefix="R" uservalue="yes">
+<description>Resistor</description>
+<gates>
+<gate name="G$1" symbol="R" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-0402" package="R0402">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-0603" package="R0603">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-0805" package="R0805">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-1206" package="R1206">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-AX7.62" package="AXIAL-7.62">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-AX10.16" package="AXIAL-10.16">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-V2.54" package="R-VERT-2.54">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="RN4" prefix="RN" uservalue="yes">
+<description>Resistor network, 4 resistors, lead 1 common, single in-line</description>
+<gates>
+<gate name="G$1" symbol="RN4" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-SIP5" package="SIP5">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="4" pad="4"/>
+<connect gate="G$1" pin="5" pad="5"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="RN5" prefix="RN" uservalue="yes">
+<description>Resistor network, 5 resistors, lead 1 common, single in-line</description>
+<gates>
+<gate name="G$1" symbol="RN5" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-SIP6" package="SIP6">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="4" pad="4"/>
+<connect gate="G$1" pin="5" pad="5"/>
+<connect gate="G$1" pin="6" pad="6"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="RN6" prefix="RN" uservalue="yes">
+<description>Resistor network, 6 resistors, lead 1 common, single in-line</description>
+<gates>
+<gate name="G$1" symbol="RN6" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-SIP7" package="SIP7">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="4" pad="4"/>
+<connect gate="G$1" pin="5" pad="5"/>
+<connect gate="G$1" pin="6" pad="6"/>
+<connect gate="G$1" pin="7" pad="7"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="RN7" prefix="RN" uservalue="yes">
+<description>Resistor network, 7 resistors, lead 1 common, single in-line</description>
+<gates>
+<gate name="G$1" symbol="RN7" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-SIP8" package="SIP8">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="4" pad="4"/>
+<connect gate="G$1" pin="5" pad="5"/>
+<connect gate="G$1" pin="6" pad="6"/>
+<connect gate="G$1" pin="7" pad="7"/>
+<connect gate="G$1" pin="8" pad="8"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="RN8" prefix="RN" uservalue="yes">
+<description>Resistor network, 8 resistors, lead 1 common, single in-line</description>
+<gates>
+<gate name="G$1" symbol="RN8" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-SIP9" package="SIP9">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="4" pad="4"/>
+<connect gate="G$1" pin="5" pad="5"/>
+<connect gate="G$1" pin="6" pad="6"/>
+<connect gate="G$1" pin="7" pad="7"/>
+<connect gate="G$1" pin="8" pad="8"/>
+<connect gate="G$1" pin="9" pad="9"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="RN9" prefix="RN" uservalue="yes">
+<description>Resistor network, 9 resistors, lead 1 common, single in-line</description>
+<gates>
+<gate name="G$1" symbol="RN9" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-SIP10" package="SIP10">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="10" pad="10"/>
+<connect gate="G$1" pin="2" pad="2"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="4" pad="4"/>
+<connect gate="G$1" pin="5" pad="5"/>
+<connect gate="G$1" pin="6" pad="6"/>
+<connect gate="G$1" pin="7" pad="7"/>
+<connect gate="G$1" pin="8" pad="8"/>
+<connect gate="G$1" pin="9" pad="9"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="POT" prefix="R" uservalue="yes">
+<description>Potentiometer or trimmer, 2 is the wiper</description>
+<gates>
+<gate name="G$1" symbol="POT" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-INLINE" package="TRIM-INLINE">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+<connect gate="G$1" pin="3" pad="3"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="C" prefix="C" uservalue="yes">
+<description>Capacitor</description>
+<gates>
+<gate name="G$1" symbol="C" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-0402" package="C0402">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-0603" package="C0603">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-0805" package="C0805">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-1206" package="C1206">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-R2.54" package="C-RADIAL-2.54">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-R5.08" package="C-RADIAL-5.08">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="CPOL" prefix="C" uservalue="yes">
+<description>Polarized capacitor: radial electrolytic (D and the diameter in mm) or tantalum (case A, B)</description>
+<gates>
+<gate name="G$1" symbol="CPOL" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-D5" package="CP-D5">
+<connects>
+<connect gate="G$1" pin="+" pad="+"/>
+<connect gate="G$1" pin="-" pad="-"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-D6.3" package="CP-D6.3">
+<connects>
+<connect gate="G$1" pin="+" pad="+"/>
+<connect gate="G$1" pin="-" pad="-"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-D8" package="CP-D8">
+<connects>
+<connect gate="G$1" pin="+" pad="+"/>
+<connect gate="G$1" pin="-" pad="-"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-D10" package="CP-D10">
+<connects>
+<connect gate="G$1" pin="+" pad="+"/>
+<connect gate="G$1" pin="-" pad="-"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-A" package="CP-A">
+<connects>
+<connect gate="G$1" pin="+" pad="+"/>
+<connect gate="G$1" pin="-" pad="-"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-B" package="CP-B">
+<connects>
+<connect gate="G$1" pin="+" pad="+"/>
+<connect gate="G$1" pin="-" pad="-"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="L" prefix="L" uservalue="yes">
+<description>Inductor</description>
+<gates>
+<gate name="G$1" symbol="L" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-0603" package="L0603">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-0805" package="L0805">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-1206" package="L1206">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-R5.08" package="L-RADIAL-5.08">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-AX10.16" package="AXIAL-10.16">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="FERRITE" prefix="FB" uservalue="yes">
+<description>Ferrite bead</description>
+<gates>
+<gate name="G$1" symbol="FB" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-0402" package="L0402">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-0603" package="L0603">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-0805" package="L0805">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-1206" package="L1206">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="CRYSTAL" prefix="Y" uservalue="yes">
+<description>Crystal, two leads</description>
+<gates>
+<gate name="G$1" symbol="CRYSTAL" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-HC49" package="HC49">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-HC49-SMD" package="HC49-SMD">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="CRYSTAL-4PAD" prefix="Y" uservalue="yes">
+<description>Crystal, four lands, two of them the case</description>
+<gates>
+<gate name="G$1" symbol="CRYSTAL-CASE" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-3225" package="XTAL-3225">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="CASE" pad="2 4"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="FUSE" prefix="F" uservalue="yes">
+<description>Fuse</description>
+<gates>
+<gate name="G$1" symbol="FUSE" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-5X20" package="FUSE-5X20">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+<device name="-1206" package="F1206">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</devicesets>
+</library>
+</drawing>
+</eagle>

@@ -1,0 +1,4 @@
+# base: beagle-test.lbr
+EDIT R.sym;
+GRID MM;
+MIRROR (5.08 0);

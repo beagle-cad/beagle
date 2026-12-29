@@ -1,0 +1,5 @@
+# base: synth-base.brd
+GRID MM;
+GROUP (18 44) (22 44) (22 46) (>18 46);
+CUT (20 45);
+PASTE (60 45);

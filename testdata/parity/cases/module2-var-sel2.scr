@@ -1,0 +1,9 @@
+# base: module-sub.sch
+GRID MM;
+VARIANT +A;
+EDIT SUB.mod;
+VARIANT +A;
+VARIANT +B;
+EDIT .s1;
+VARIANT A;
+VARIANT '';

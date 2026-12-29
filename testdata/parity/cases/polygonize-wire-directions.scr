@@ -1,0 +1,14 @@
+# base: empty.brd
+GRID MM;
+LAYER 21;
+SET WIRE_BEND 2;
+LINE (0 0) (10 0);
+LINE (10 10) (10 0);
+LINE (0 10) (10 10);
+LINE (0 0) (0 10);
+POLYGONIZE (5 0);
+LINE (20 0) (20 10);
+LINE (30 0) (20 0);
+LINE (30 10) (30 0);
+LINE (20 10) (30 10);
+POLYGONIZE (20 5);

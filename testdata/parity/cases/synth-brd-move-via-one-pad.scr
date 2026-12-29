@@ -1,0 +1,10 @@
+# base: synth-base.brd
+# known: of GND's two airwires to the V MOVE made, Beagle has the one
+# from (54 67) at its corner as Eagle, the one from (31 72) at C2's pad,
+# nearer, where Eagle's goes to the corner too: as if the pad anchored
+# nothing there. Not understood.
+# A via where one track from a pad ends (C2's GND stub, as
+# synth-brd-move-via-one, with the track 0.254 mm wide).
+GRID MM;
+CHANGE WIDTH 0.254 (38 64);
+MOVE (38 63) (40.54 63);

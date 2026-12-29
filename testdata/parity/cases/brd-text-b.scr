@@ -1,0 +1,15 @@
+# base: empty.brd
+GRID MM;
+LAYER 21;
+TEXT 'top' (0 0);
+TEXT 'rot' R45 (0 10);
+TEXT 'spin' SR180 (0 20);
+TEXT 'mir' MR0 (0 30);
+LAYER 1;
+CHANGE FONT VECTOR;
+TEXT 'cu' (20 0);
+LAYER 22;
+TEXT 'bot' (20 10);
+CHANGE SIZE 2.5 (0 0);
+ROTATE R90 (0 10);
+MIRROR (0 20);

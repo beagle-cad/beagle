@@ -1,0 +1,8 @@
+# base: synth-base.sch
+GRID MM;
+LAYER 94;
+LINE (200 200) (210 200);
+TEXT 'abc' (200 205);
+GROUP (199 199) (211 199) (211 206) (>199 206);
+CUT;
+PASTE R90 (220 200);

@@ -1,0 +1,5 @@
+# base: empty.lbr
+# file: beagle-test.lbr
+COPY R0805.pac@%WORK%/beagle-test.lbr;
+COPY NAND.sym@%WORK%/beagle-test.lbr;
+COPY 7400.dev@%WORK%/beagle-test.lbr;

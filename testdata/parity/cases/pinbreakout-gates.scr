@@ -1,0 +1,7 @@
+# base: empty.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+ADD 7400LSN@beagle-test (50.8 50.8);
+INVOKE IC1 P (101.6 50.8);
+PINBREAKOUT IC1P 2;

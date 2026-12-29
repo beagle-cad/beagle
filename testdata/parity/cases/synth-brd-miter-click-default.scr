@@ -1,0 +1,7 @@
+# base: synth-base.brd
+GRID MM;
+LAYER 21;
+MITER -1;
+SET WIRE_BEND 2;
+LINE 0.254 (150 150) (160 150) (160 160);
+MITER (160 150);

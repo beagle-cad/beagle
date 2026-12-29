@@ -1,0 +1,4 @@
+# base: fanout.brd
+GRID MM;
+SET WIRE_BEND 2;
+ROUTE (28.095 47.3) (40 47.3);

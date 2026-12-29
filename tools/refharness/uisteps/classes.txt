@@ -1,0 +1,31 @@
+# Eagle's Net classes dialog (CLASS), both tabs; folding the clearance
+# matrix (<<) asks first: Cancel keeps it, OK folds it; >> unfolds it.
+#   refharness ui -steps tools/refharness/uisteps/classes.txt -out dir -- drawing
+wait  -
+activate
+click Edit:
+type CLASS
+key enter
+wait Net classes
+activate
+tabs classes
+click TabItem:Rules
+click Button:<<
+wait Warning
+dump fold-question.txt
+snap fold-question.png
+activate
+click Button:Cancel
+wait Net classes
+dump fold-cancelled.txt
+click Button:<<
+wait Warning
+activate
+click Button:OK
+wait Net classes
+dump rules-folded.txt
+snap rules-folded.png
+click Button:>>
+sleep 800
+dump rules-unfolded.txt
+snap rules-unfolded.png

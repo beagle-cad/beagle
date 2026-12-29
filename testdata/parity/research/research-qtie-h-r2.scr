@@ -1,0 +1,5 @@
+# base: pair.brd
+# QROUTE round a via exactly on the airwire: which side Eagle takes.
+GRID MM;
+VIA 'OBST' (45 20);
+QROUTEAIRWIRE (47 20);

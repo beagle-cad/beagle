@@ -1,0 +1,32 @@
+# The Routing Variants Dialog's ">>" button, before Start and while
+# routing: what it shows. TopRouter off and Effort Low.
+wait  -
+activate
+click Edit:
+type AUTO
+key enter
+wait Autorouter Main Setup
+activate
+toggle CheckBox:Variant with TopRouter
+click ComboBox: Down
+sleep 800
+key up
+key enter
+sleep 500
+click Button:Continue...
+wait Routing Variants
+activate
+sleep 2000
+dump before.txt
+snap before.png
+mark
+click Button:>>
+sleep 2000
+windows
+dump more.txt
+snap more.png
+tabs tab
+click Button:Start
+sleep 8000
+dump more-started.txt
+snap more-started.png

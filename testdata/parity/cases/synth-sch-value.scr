@@ -1,0 +1,4 @@
+# base: synth-base.sch
+GRID MM;
+VALUE 'R1' '22k';
+VALUE 47k (251.46 154.94);

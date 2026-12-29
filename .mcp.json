@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "beagle": {
+      "command": "bin/beaglecon.exe",
+      "args": ["mcp"]
+    }
+  }
+}

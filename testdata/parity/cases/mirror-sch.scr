@@ -1,0 +1,11 @@
+# base: empty.sch
+GRID MM 1;
+SET WIRE_BEND 2;
+LAYER 94;
+LINE 0.2 (2 0) (8 0);
+RECT (2 5) (8 8);
+LAYER 97;
+TEXT 'abc' (2 15);
+GROUP ALL;
+MIRROR (>5 20);
+ROTATE (>5 20);

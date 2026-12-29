@@ -1,0 +1,4 @@
+# base: spline.brd
+GRID MM;
+COPY (0 20) (100 20);
+PATTERN LINEAR 1 0 mm 0 mm (0 40) (0 100);

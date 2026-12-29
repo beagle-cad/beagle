@@ -1,0 +1,5 @@
+# base: synth-base.brd
+# An RST track moved by its middle; one end is where three tracks meet
+# (paramctl move-wire).
+GRID MM;
+MOVE (22.25 37.5) (24.79 40.04);

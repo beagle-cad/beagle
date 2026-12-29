@@ -1,0 +1,8 @@
+# base: module-sub.sch
+# file: beagle-test.lbr
+GRID MM;
+USE '%WORK%/beagle-test.lbr';
+EDIT SUB.m2;
+ADD R@beagle-test (20.32 20.32);
+EDIT .m2 .m1;
+LAYER 200 MARK;

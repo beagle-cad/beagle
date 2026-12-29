@@ -1,0 +1,687 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE eagle SYSTEM "eagle.dtd">
+<eagle version="9.6.1">
+<drawing>
+<settings>
+<setting alwaysvectorfont="no"/>
+<setting verticaltext="up"/>
+</settings>
+<grid distance="50" unitdist="mil" unit="mil" style="lines" multiple="1" display="no" altdistance="5" altunitdist="mil" altunit="mil"/>
+<layers>
+<layer number="1" name="Top" color="4" fill="1" visible="yes" active="yes"/>
+<layer number="2" name="Route2" color="16" fill="1" visible="no" active="no"/>
+<layer number="3" name="Route3" color="17" fill="1" visible="no" active="no"/>
+<layer number="4" name="Route4" color="18" fill="1" visible="no" active="no"/>
+<layer number="5" name="Route5" color="19" fill="1" visible="no" active="no"/>
+<layer number="6" name="Route6" color="25" fill="1" visible="no" active="no"/>
+<layer number="7" name="Route7" color="26" fill="1" visible="no" active="no"/>
+<layer number="8" name="Route8" color="27" fill="1" visible="no" active="no"/>
+<layer number="9" name="Route9" color="28" fill="1" visible="no" active="no"/>
+<layer number="10" name="Route10" color="29" fill="1" visible="no" active="no"/>
+<layer number="11" name="Route11" color="30" fill="1" visible="no" active="no"/>
+<layer number="12" name="Route12" color="20" fill="1" visible="no" active="no"/>
+<layer number="13" name="Route13" color="21" fill="1" visible="no" active="no"/>
+<layer number="14" name="Route14" color="22" fill="1" visible="no" active="no"/>
+<layer number="15" name="Route15" color="23" fill="1" visible="no" active="no"/>
+<layer number="16" name="Bottom" color="1" fill="1" visible="yes" active="yes"/>
+<layer number="17" name="Pads" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="18" name="Vias" color="2" fill="1" visible="yes" active="yes"/>
+<layer number="19" name="Unrouted" color="6" fill="1" visible="yes" active="yes"/>
+<layer number="20" name="Dimension" color="24" fill="1" visible="yes" active="yes"/>
+<layer number="21" name="tPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="22" name="bPlace" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="23" name="tOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="24" name="bOrigins" color="15" fill="1" visible="yes" active="yes"/>
+<layer number="25" name="tNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="26" name="bNames" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="27" name="tValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="28" name="bValues" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="29" name="tStop" color="7" fill="3" visible="no" active="yes"/>
+<layer number="30" name="bStop" color="7" fill="6" visible="no" active="yes"/>
+<layer number="31" name="tCream" color="7" fill="4" visible="no" active="yes"/>
+<layer number="32" name="bCream" color="7" fill="5" visible="no" active="yes"/>
+<layer number="33" name="tFinish" color="6" fill="3" visible="no" active="yes"/>
+<layer number="34" name="bFinish" color="6" fill="6" visible="no" active="yes"/>
+<layer number="35" name="tGlue" color="7" fill="4" visible="no" active="yes"/>
+<layer number="36" name="bGlue" color="7" fill="5" visible="no" active="yes"/>
+<layer number="37" name="tTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="38" name="bTest" color="7" fill="1" visible="no" active="yes"/>
+<layer number="39" name="tKeepout" color="4" fill="11" visible="yes" active="yes"/>
+<layer number="40" name="bKeepout" color="1" fill="11" visible="yes" active="yes"/>
+<layer number="41" name="tRestrict" color="4" fill="10" visible="yes" active="yes"/>
+<layer number="42" name="bRestrict" color="1" fill="10" visible="yes" active="yes"/>
+<layer number="43" name="vRestrict" color="2" fill="10" visible="yes" active="yes"/>
+<layer number="44" name="Drills" color="7" fill="1" visible="no" active="yes"/>
+<layer number="45" name="Holes" color="7" fill="1" visible="no" active="yes"/>
+<layer number="46" name="Milling" color="3" fill="1" visible="no" active="yes"/>
+<layer number="47" name="Measures" color="7" fill="1" visible="no" active="yes"/>
+<layer number="48" name="Document" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="49" name="Reference" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="51" name="tDocu" color="7" fill="1" visible="yes" active="yes"/>
+<layer number="52" name="bDocu" color="7" fill="1" visible="yes" active="yes"/>
+</layers>
+<board>
+<plain>
+<wire x1="0" y1="0" x2="87.63" y2="0" width="0" layer="20"/>
+<wire x1="87.63" y1="0" x2="87.63" y2="62.23" width="0" layer="20"/>
+<wire x1="87.63" y1="62.23" x2="0" y2="62.23" width="0" layer="20"/>
+<wire x1="0" y1="62.23" x2="0" y2="0" width="0" layer="20"/>
+</plain>
+<libraries>
+<library name="exp">
+<packages>
+<package name="PAD">
+<pad name="1" x="0" y="0" drill="0.8"/>
+</package>
+</packages>
+</library>
+</libraries>
+<attributes>
+</attributes>
+<variantdefs>
+</variantdefs>
+<classes>
+<class number="0" name="default" width="0" drill="0">
+</class>
+</classes>
+<designrules name="default">
+<description language="en">&lt;b&gt;Beagle default design rules&lt;/b&gt;
+&lt;p&gt;
+Clearances, sizes and restrings suitable for common two-layer boards.
+Adjust them to your manufacturer's capabilities.</description>
+<param name="layerSetup" value="(1*16)"/>
+<param name="mtCopper" value="0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm 0.035mm"/>
+<param name="mtIsolate" value="1.5mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm 0.15mm 0.2mm"/>
+<param name="mdWireWire" value="8mil"/>
+<param name="mdWirePad" value="8mil"/>
+<param name="mdWireVia" value="8mil"/>
+<param name="mdPadPad" value="8mil"/>
+<param name="mdPadVia" value="8mil"/>
+<param name="mdViaVia" value="8mil"/>
+<param name="mdSmdPad" value="8mil"/>
+<param name="mdSmdVia" value="8mil"/>
+<param name="mdSmdSmd" value="8mil"/>
+<param name="mdViaViaSameLayer" value="8mil"/>
+<param name="mnLayersViaInSmd" value="2"/>
+<param name="mdCopperDimension" value="40mil"/>
+<param name="mdDrill" value="8mil"/>
+<param name="mdSmdStop" value="0mil"/>
+<param name="msWidth" value="10mil"/>
+<param name="msDrill" value="24mil"/>
+<param name="msMicroVia" value="9.99mm"/>
+<param name="msBlindViaRatio" value="0.5"/>
+<param name="rvPadTop" value="0.25"/>
+<param name="rvPadInner" value="0.25"/>
+<param name="rvPadBottom" value="0.25"/>
+<param name="rvViaOuter" value="0.25"/>
+<param name="rvViaInner" value="0.25"/>
+<param name="rvMicroViaOuter" value="0.25"/>
+<param name="rvMicroViaInner" value="0.25"/>
+<param name="rlMinPadTop" value="10mil"/>
+<param name="rlMaxPadTop" value="20mil"/>
+<param name="rlMinPadInner" value="10mil"/>
+<param name="rlMaxPadInner" value="20mil"/>
+<param name="rlMinPadBottom" value="10mil"/>
+<param name="rlMaxPadBottom" value="20mil"/>
+<param name="rlMinViaOuter" value="10mil"/>
+<param name="rlMaxViaOuter" value="20mil"/>
+<param name="rlMinViaInner" value="10mil"/>
+<param name="rlMaxViaInner" value="20mil"/>
+<param name="rlMinMicroViaOuter" value="4mil"/>
+<param name="rlMaxMicroViaOuter" value="20mil"/>
+<param name="rlMinMicroViaInner" value="4mil"/>
+<param name="rlMaxMicroViaInner" value="20mil"/>
+<param name="psTop" value="1"/>
+<param name="psBottom" value="1"/>
+<param name="psFirst" value="1"/>
+<param name="psElongationLong" value="100"/>
+<param name="psElongationOffset" value="100"/>
+<param name="mvStopFrame" value="1"/>
+<param name="mvCreamFrame" value="0"/>
+<param name="mlMinStopFrame" value="4mil"/>
+<param name="mlMaxStopFrame" value="4mil"/>
+<param name="mlMinCreamFrame" value="0mil"/>
+<param name="mlMaxCreamFrame" value="0mil"/>
+<param name="mlViaStopLimit" value="0mil"/>
+<param name="srRoundness" value="0"/>
+<param name="srMinRoundness" value="0mil"/>
+<param name="srMaxRoundness" value="0mil"/>
+<param name="slThermalIsolate" value="10mil"/>
+<param name="slThermalsForVias" value="0"/>
+<param name="dpMaxLengthDifference" value="10mm"/>
+<param name="dpGapFactor" value="2.5"/>
+<param name="checkAngle" value="0"/>
+<param name="checkFont" value="1"/>
+<param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
+<param name="useDiameter" value="13"/>
+<param name="maxErrors" value="50"/>
+</designrules>
+<autorouter>
+<pass name="Default">
+<param name="RoutingGrid" value="25mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="1"/>
+<param name="tpViaShape" value="round"/>
+<param name="PrefDir.1" value="0"/>
+<param name="PrefDir.2" value="0"/>
+<param name="PrefDir.3" value="0"/>
+<param name="PrefDir.4" value="0"/>
+<param name="PrefDir.5" value="0"/>
+<param name="PrefDir.6" value="0"/>
+<param name="PrefDir.7" value="0"/>
+<param name="PrefDir.8" value="0"/>
+<param name="PrefDir.9" value="0"/>
+<param name="PrefDir.10" value="0"/>
+<param name="PrefDir.11" value="0"/>
+<param name="PrefDir.12" value="0"/>
+<param name="PrefDir.13" value="0"/>
+<param name="PrefDir.14" value="0"/>
+<param name="PrefDir.15" value="0"/>
+<param name="PrefDir.16" value="a"/>
+<param name="cfVia" value="8"/>
+<param name="cfNonPref" value="50"/>
+<param name="cfChangeDir" value="2"/>
+<param name="cfOrthStep" value="2"/>
+<param name="cfDiagStep" value="3"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="1"/>
+<param name="cfMalusStep" value="1"/>
+<param name="cfPadImpact" value="4"/>
+<param name="cfSmdImpact" value="4"/>
+<param name="cfBusImpact" value="0"/>
+<param name="cfHugging" value="3"/>
+<param name="cfAvoid" value="4"/>
+<param name="cfPolygon" value="10"/>
+<param name="cfBase.1" value="35"/>
+<param name="cfBase.2" value="1"/>
+<param name="cfBase.3" value="1"/>
+<param name="cfBase.4" value="1"/>
+<param name="cfBase.5" value="1"/>
+<param name="cfBase.6" value="1"/>
+<param name="cfBase.7" value="1"/>
+<param name="cfBase.8" value="1"/>
+<param name="cfBase.9" value="1"/>
+<param name="cfBase.10" value="1"/>
+<param name="cfBase.11" value="1"/>
+<param name="cfBase.12" value="1"/>
+<param name="cfBase.13" value="1"/>
+<param name="cfBase.14" value="1"/>
+<param name="cfBase.15" value="1"/>
+<param name="cfBase.16" value="0"/>
+<param name="mnVias" value="20"/>
+<param name="mnSegments" value="9999"/>
+<param name="mnExtdSteps" value="9999"/>
+<param name="mnRipupLevel" value="10"/>
+<param name="mnRipupSteps" value="100"/>
+<param name="mnRipupTotal" value="100"/>
+</pass>
+<pass name="Follow-me" refer="Default" active="yes">
+<param name="cfNonPref" value="5"/>
+<param name="cfBase.1" value="0"/>
+</pass>
+<pass name="Busses" refer="Default" active="yes">
+<param name="cfNonPref" value="4"/>
+<param name="cfBusImpact" value="4"/>
+<param name="cfHugging" value="0"/>
+<param name="mnVias" value="0"/>
+<param name="cfBase.1" value="30"/>
+</pass>
+<pass name="Route" refer="Default" active="yes">
+</pass>
+<pass name="Optimize1" refer="Default" active="yes">
+<param name="cfVia" value="99"/>
+<param name="cfExtdStep" value="10"/>
+<param name="cfHugging" value="1"/>
+<param name="mnExtdSteps" value="1"/>
+<param name="mnRipupLevel" value="0"/>
+<param name="cfNonPref" value="99"/>
+<param name="cfBase.1" value="40"/>
+</pass>
+<pass name="Optimize2" refer="Optimize1" active="yes">
+<param name="cfChangeDir" value="6"/>
+<param name="cfExtdStep" value="0"/>
+<param name="cfBonusStep" value="2"/>
+<param name="cfMalusStep" value="2"/>
+<param name="cfPadImpact" value="2"/>
+<param name="cfSmdImpact" value="2"/>
+<param name="cfHugging" value="0"/>
+<param name="cfBase.1" value="45"/>
+</pass>
+<pass name="Optimize3" refer="Optimize2" active="yes">
+<param name="cfChangeDir" value="8"/>
+<param name="cfPadImpact" value="0"/>
+<param name="cfSmdImpact" value="0"/>
+<param name="cfNonPref" value="90"/>
+<param name="cfBase.1" value="99"/>
+</pass>
+<pass name="Optimize4" refer="Optimize3" active="yes">
+<param name="cfChangeDir" value="10"/>
+</pass>
+</autorouter>
+<elements>
+<element name="N0A" library="exp" package="PAD" value="" x="36.83" y="46.99"/>
+<element name="N0B" library="exp" package="PAD" value="" x="49.53" y="54.61"/>
+<element name="N1A" library="exp" package="PAD" value="" x="21.59" y="13.97"/>
+<element name="N1B" library="exp" package="PAD" value="" x="77.47" y="13.97"/>
+<element name="N1C" library="exp" package="PAD" value="" x="24.13" y="13.97"/>
+<element name="N2A" library="exp" package="PAD" value="" x="64.77" y="6.35"/>
+<element name="N2B" library="exp" package="PAD" value="" x="67.31" y="34.29"/>
+<element name="N3A" library="exp" package="PAD" value="" x="49.53" y="13.97"/>
+<element name="N3B" library="exp" package="PAD" value="" x="46.99" y="13.97"/>
+<element name="N3C" library="exp" package="PAD" value="" x="67.31" y="13.97"/>
+<element name="N4A" library="exp" package="PAD" value="" x="44.45" y="46.99"/>
+<element name="N4B" library="exp" package="PAD" value="" x="8.89" y="46.99"/>
+<element name="N4C" library="exp" package="PAD" value="" x="44.45" y="6.35"/>
+<element name="N5A" library="exp" package="PAD" value="" x="24.13" y="46.99"/>
+<element name="N5B" library="exp" package="PAD" value="" x="52.07" y="46.99"/>
+<element name="N6A" library="exp" package="PAD" value="" x="62.23" y="34.29"/>
+<element name="N6B" library="exp" package="PAD" value="" x="21.59" y="34.29"/>
+<element name="N7A" library="exp" package="PAD" value="" x="19.05" y="6.35"/>
+<element name="N7B" library="exp" package="PAD" value="" x="24.13" y="54.61"/>
+<element name="N7C" library="exp" package="PAD" value="" x="34.29" y="26.67"/>
+<element name="N8A" library="exp" package="PAD" value="" x="44.45" y="54.61"/>
+<element name="N8B" library="exp" package="PAD" value="" x="74.93" y="54.61"/>
+<element name="N9A" library="exp" package="PAD" value="" x="52.07" y="6.35"/>
+<element name="N9B" library="exp" package="PAD" value="" x="52.07" y="26.67"/>
+<element name="N9C" library="exp" package="PAD" value="" x="69.85" y="54.61"/>
+<element name="N10A" library="exp" package="PAD" value="" x="49.53" y="46.99"/>
+<element name="N10B" library="exp" package="PAD" value="" x="77.47" y="6.35"/>
+<element name="N10C" library="exp" package="PAD" value="" x="11.43" y="13.97"/>
+<element name="N11A" library="exp" package="PAD" value="" x="80.01" y="26.67"/>
+<element name="N11B" library="exp" package="PAD" value="" x="41.91" y="46.99"/>
+<element name="N12A" library="exp" package="PAD" value="" x="13.97" y="6.35"/>
+<element name="N12B" library="exp" package="PAD" value="" x="62.23" y="26.67"/>
+<element name="N13A" library="exp" package="PAD" value="" x="80.01" y="54.61"/>
+<element name="N13B" library="exp" package="PAD" value="" x="52.07" y="13.97"/>
+<element name="N14A" library="exp" package="PAD" value="" x="34.29" y="6.35"/>
+<element name="N14B" library="exp" package="PAD" value="" x="16.51" y="54.61"/>
+<element name="N14C" library="exp" package="PAD" value="" x="39.37" y="26.67"/>
+<element name="N15A" library="exp" package="PAD" value="" x="69.85" y="46.99"/>
+<element name="N15B" library="exp" package="PAD" value="" x="24.13" y="6.35"/>
+<element name="N15C" library="exp" package="PAD" value="" x="41.91" y="13.97"/>
+<element name="N16A" library="exp" package="PAD" value="" x="8.89" y="54.61"/>
+<element name="N16B" library="exp" package="PAD" value="" x="19.05" y="13.97"/>
+<element name="N17A" library="exp" package="PAD" value="" x="24.13" y="26.67"/>
+<element name="N17B" library="exp" package="PAD" value="" x="6.35" y="34.29"/>
+<element name="N17C" library="exp" package="PAD" value="" x="62.23" y="6.35"/>
+<element name="N18A" library="exp" package="PAD" value="" x="77.47" y="26.67"/>
+<element name="N18B" library="exp" package="PAD" value="" x="16.51" y="26.67"/>
+<element name="N19A" library="exp" package="PAD" value="" x="64.77" y="34.29"/>
+<element name="N19B" library="exp" package="PAD" value="" x="72.39" y="6.35"/>
+<element name="N20A" library="exp" package="PAD" value="" x="46.99" y="26.67"/>
+<element name="N20B" library="exp" package="PAD" value="" x="13.97" y="13.97"/>
+<element name="N21A" library="exp" package="PAD" value="" x="21.59" y="54.61"/>
+<element name="N21B" library="exp" package="PAD" value="" x="41.91" y="34.29"/>
+<element name="N22A" library="exp" package="PAD" value="" x="6.35" y="26.67"/>
+<element name="N22B" library="exp" package="PAD" value="" x="21.59" y="46.99"/>
+<element name="N23A" library="exp" package="PAD" value="" x="80.01" y="6.35"/>
+<element name="N23B" library="exp" package="PAD" value="" x="8.89" y="13.97"/>
+<element name="N24A" library="exp" package="PAD" value="" x="62.23" y="54.61"/>
+<element name="N24B" library="exp" package="PAD" value="" x="24.13" y="34.29"/>
+<element name="N25A" library="exp" package="PAD" value="" x="6.35" y="6.35"/>
+<element name="N25B" library="exp" package="PAD" value="" x="19.05" y="26.67"/>
+<element name="N25C" library="exp" package="PAD" value="" x="80.01" y="34.29"/>
+<element name="N26A" library="exp" package="PAD" value="" x="16.51" y="13.97"/>
+<element name="N26B" library="exp" package="PAD" value="" x="36.83" y="54.61"/>
+<element name="N27A" library="exp" package="PAD" value="" x="67.31" y="26.67"/>
+<element name="N27B" library="exp" package="PAD" value="" x="49.53" y="26.67"/>
+<element name="N28A" library="exp" package="PAD" value="" x="8.89" y="34.29"/>
+<element name="N28B" library="exp" package="PAD" value="" x="8.89" y="6.35"/>
+<element name="N29A" library="exp" package="PAD" value="" x="6.35" y="13.97"/>
+<element name="N29B" library="exp" package="PAD" value="" x="13.97" y="46.99"/>
+<element name="N30A" library="exp" package="PAD" value="" x="67.31" y="46.99"/>
+<element name="N30B" library="exp" package="PAD" value="" x="72.39" y="13.97"/>
+<element name="N31A" library="exp" package="PAD" value="" x="74.93" y="34.29"/>
+<element name="N31B" library="exp" package="PAD" value="" x="67.31" y="6.35"/>
+<element name="N32A" library="exp" package="PAD" value="" x="19.05" y="34.29"/>
+<element name="N32B" library="exp" package="PAD" value="" x="16.51" y="46.99"/>
+<element name="N32C" library="exp" package="PAD" value="" x="46.99" y="46.99"/>
+<element name="N33A" library="exp" package="PAD" value="" x="39.37" y="6.35"/>
+<element name="N33B" library="exp" package="PAD" value="" x="72.39" y="54.61"/>
+<element name="N34A" library="exp" package="PAD" value="" x="41.91" y="26.67"/>
+<element name="N34B" library="exp" package="PAD" value="" x="67.31" y="54.61"/>
+<element name="N34C" library="exp" package="PAD" value="" x="74.93" y="13.97"/>
+<element name="N35A" library="exp" package="PAD" value="" x="80.01" y="46.99"/>
+<element name="N35B" library="exp" package="PAD" value="" x="62.23" y="13.97"/>
+<element name="N35C" library="exp" package="PAD" value="" x="34.29" y="13.97"/>
+<element name="N36A" library="exp" package="PAD" value="" x="80.01" y="13.97"/>
+<element name="N36B" library="exp" package="PAD" value="" x="21.59" y="6.35"/>
+<element name="N36C" library="exp" package="PAD" value="" x="52.07" y="34.29"/>
+<element name="N37A" library="exp" package="PAD" value="" x="8.89" y="26.67"/>
+<element name="N37B" library="exp" package="PAD" value="" x="6.35" y="54.61"/>
+<element name="N38A" library="exp" package="PAD" value="" x="64.77" y="26.67"/>
+<element name="N38B" library="exp" package="PAD" value="" x="74.93" y="26.67"/>
+<element name="N38C" library="exp" package="PAD" value="" x="46.99" y="34.29"/>
+<element name="N39A" library="exp" package="PAD" value="" x="13.97" y="54.61"/>
+<element name="N39B" library="exp" package="PAD" value="" x="69.85" y="13.97"/>
+<element name="N39C" library="exp" package="PAD" value="" x="36.83" y="6.35"/>
+<element name="N40A" library="exp" package="PAD" value="" x="36.83" y="26.67"/>
+<element name="N40B" library="exp" package="PAD" value="" x="21.59" y="26.67"/>
+<element name="N41A" library="exp" package="PAD" value="" x="64.77" y="54.61"/>
+<element name="N41B" library="exp" package="PAD" value="" x="39.37" y="46.99"/>
+<element name="N42A" library="exp" package="PAD" value="" x="6.35" y="46.99"/>
+<element name="N42B" library="exp" package="PAD" value="" x="34.29" y="34.29"/>
+<element name="N43A" library="exp" package="PAD" value="" x="64.77" y="13.97"/>
+<element name="N43B" library="exp" package="PAD" value="" x="69.85" y="6.35"/>
+<element name="N43C" library="exp" package="PAD" value="" x="13.97" y="26.67"/>
+<element name="N44A" library="exp" package="PAD" value="" x="34.29" y="46.99"/>
+<element name="N44B" library="exp" package="PAD" value="" x="46.99" y="54.61"/>
+<element name="N44C" library="exp" package="PAD" value="" x="41.91" y="54.61"/>
+<element name="N45A" library="exp" package="PAD" value="" x="36.83" y="34.29"/>
+<element name="N45B" library="exp" package="PAD" value="" x="44.45" y="26.67"/>
+<element name="N46A" library="exp" package="PAD" value="" x="69.85" y="34.29"/>
+<element name="N46B" library="exp" package="PAD" value="" x="11.43" y="54.61"/>
+<element name="N47A" library="exp" package="PAD" value="" x="69.85" y="26.67"/>
+<element name="N47B" library="exp" package="PAD" value="" x="11.43" y="26.67"/>
+<element name="N48A" library="exp" package="PAD" value="" x="72.39" y="46.99"/>
+<element name="N48B" library="exp" package="PAD" value="" x="13.97" y="34.29"/>
+<element name="N48C" library="exp" package="PAD" value="" x="49.53" y="6.35"/>
+<element name="N49A" library="exp" package="PAD" value="" x="62.23" y="46.99"/>
+<element name="N49B" library="exp" package="PAD" value="" x="74.93" y="46.99"/>
+<element name="N50A" library="exp" package="PAD" value="" x="44.45" y="13.97"/>
+<element name="N50B" library="exp" package="PAD" value="" x="77.47" y="34.29"/>
+<element name="N51A" library="exp" package="PAD" value="" x="19.05" y="54.61"/>
+<element name="N51B" library="exp" package="PAD" value="" x="11.43" y="34.29"/>
+<element name="N52A" library="exp" package="PAD" value="" x="39.37" y="34.29"/>
+<element name="N52B" library="exp" package="PAD" value="" x="49.53" y="34.29"/>
+<element name="N52C" library="exp" package="PAD" value="" x="39.37" y="54.61"/>
+<element name="N53A" library="exp" package="PAD" value="" x="74.93" y="6.35"/>
+<element name="N53B" library="exp" package="PAD" value="" x="52.07" y="54.61"/>
+<element name="N53C" library="exp" package="PAD" value="" x="39.37" y="13.97"/>
+<element name="N54A" library="exp" package="PAD" value="" x="72.39" y="34.29"/>
+<element name="N54B" library="exp" package="PAD" value="" x="16.51" y="34.29"/>
+<element name="N54C" library="exp" package="PAD" value="" x="34.29" y="54.61"/>
+<element name="N55A" library="exp" package="PAD" value="" x="46.99" y="6.35"/>
+<element name="N55B" library="exp" package="PAD" value="" x="16.51" y="6.35"/>
+<element name="N56A" library="exp" package="PAD" value="" x="11.43" y="6.35"/>
+<element name="N56B" library="exp" package="PAD" value="" x="19.05" y="46.99"/>
+<element name="N57A" library="exp" package="PAD" value="" x="11.43" y="46.99"/>
+<element name="N57B" library="exp" package="PAD" value="" x="77.47" y="54.61"/>
+<element name="N58A" library="exp" package="PAD" value="" x="64.77" y="46.99"/>
+<element name="N58B" library="exp" package="PAD" value="" x="41.91" y="6.35"/>
+<element name="N58C" library="exp" package="PAD" value="" x="44.45" y="34.29"/>
+<element name="N59A" library="exp" package="PAD" value="" x="72.39" y="26.67"/>
+<element name="N59B" library="exp" package="PAD" value="" x="36.83" y="13.97"/>
+<element name="X0" library="exp" package="PAD" value="" x="77.47" y="46.99"/>
+</elements>
+<signals>
+<signal name="N0">
+<contactref element="N0A" pad="1"/>
+<contactref element="N0B" pad="1"/>
+</signal>
+<signal name="N1">
+<contactref element="N1A" pad="1"/>
+<contactref element="N1B" pad="1"/>
+<contactref element="N1C" pad="1"/>
+</signal>
+<signal name="N2">
+<contactref element="N2A" pad="1"/>
+<contactref element="N2B" pad="1"/>
+</signal>
+<signal name="N3">
+<contactref element="N3A" pad="1"/>
+<contactref element="N3B" pad="1"/>
+<contactref element="N3C" pad="1"/>
+</signal>
+<signal name="N4">
+<contactref element="N4A" pad="1"/>
+<contactref element="N4B" pad="1"/>
+<contactref element="N4C" pad="1"/>
+</signal>
+<signal name="N5">
+<contactref element="N5A" pad="1"/>
+<contactref element="N5B" pad="1"/>
+</signal>
+<signal name="N6">
+<contactref element="N6A" pad="1"/>
+<contactref element="N6B" pad="1"/>
+</signal>
+<signal name="N7">
+<contactref element="N7A" pad="1"/>
+<contactref element="N7B" pad="1"/>
+<contactref element="N7C" pad="1"/>
+</signal>
+<signal name="N8">
+<contactref element="N8A" pad="1"/>
+<contactref element="N8B" pad="1"/>
+</signal>
+<signal name="N9">
+<contactref element="N9A" pad="1"/>
+<contactref element="N9B" pad="1"/>
+<contactref element="N9C" pad="1"/>
+</signal>
+<signal name="N10">
+<contactref element="N10A" pad="1"/>
+<contactref element="N10B" pad="1"/>
+<contactref element="N10C" pad="1"/>
+</signal>
+<signal name="N11">
+<contactref element="N11A" pad="1"/>
+<contactref element="N11B" pad="1"/>
+</signal>
+<signal name="N12">
+<contactref element="N12A" pad="1"/>
+<contactref element="N12B" pad="1"/>
+</signal>
+<signal name="N13">
+<contactref element="N13A" pad="1"/>
+<contactref element="N13B" pad="1"/>
+</signal>
+<signal name="N14">
+<contactref element="N14A" pad="1"/>
+<contactref element="N14B" pad="1"/>
+<contactref element="N14C" pad="1"/>
+</signal>
+<signal name="N15">
+<contactref element="N15A" pad="1"/>
+<contactref element="N15B" pad="1"/>
+<contactref element="N15C" pad="1"/>
+</signal>
+<signal name="N16">
+<contactref element="N16A" pad="1"/>
+<contactref element="N16B" pad="1"/>
+</signal>
+<signal name="N17">
+<contactref element="N17A" pad="1"/>
+<contactref element="N17B" pad="1"/>
+<contactref element="N17C" pad="1"/>
+</signal>
+<signal name="N18">
+<contactref element="N18A" pad="1"/>
+<contactref element="N18B" pad="1"/>
+</signal>
+<signal name="N19">
+<contactref element="N19A" pad="1"/>
+<contactref element="N19B" pad="1"/>
+</signal>
+<signal name="N20">
+<contactref element="N20A" pad="1"/>
+<contactref element="N20B" pad="1"/>
+</signal>
+<signal name="N21">
+<contactref element="N21A" pad="1"/>
+<contactref element="N21B" pad="1"/>
+</signal>
+<signal name="N22">
+<contactref element="N22A" pad="1"/>
+<contactref element="N22B" pad="1"/>
+</signal>
+<signal name="N23">
+<contactref element="N23A" pad="1"/>
+<contactref element="N23B" pad="1"/>
+</signal>
+<signal name="N24">
+<contactref element="N24A" pad="1"/>
+<contactref element="N24B" pad="1"/>
+</signal>
+<signal name="N25">
+<contactref element="N25A" pad="1"/>
+<contactref element="N25B" pad="1"/>
+<contactref element="N25C" pad="1"/>
+</signal>
+<signal name="N26">
+<contactref element="N26A" pad="1"/>
+<contactref element="N26B" pad="1"/>
+</signal>
+<signal name="N27">
+<contactref element="N27A" pad="1"/>
+<contactref element="N27B" pad="1"/>
+</signal>
+<signal name="N28">
+<contactref element="N28A" pad="1"/>
+<contactref element="N28B" pad="1"/>
+</signal>
+<signal name="N29">
+<contactref element="N29A" pad="1"/>
+<contactref element="N29B" pad="1"/>
+</signal>
+<signal name="N30">
+<contactref element="N30A" pad="1"/>
+<contactref element="N30B" pad="1"/>
+</signal>
+<signal name="N31">
+<contactref element="N31A" pad="1"/>
+<contactref element="N31B" pad="1"/>
+</signal>
+<signal name="N32">
+<contactref element="N32A" pad="1"/>
+<contactref element="N32B" pad="1"/>
+<contactref element="N32C" pad="1"/>
+</signal>
+<signal name="N33">
+<contactref element="N33A" pad="1"/>
+<contactref element="N33B" pad="1"/>
+</signal>
+<signal name="N34">
+<contactref element="N34A" pad="1"/>
+<contactref element="N34B" pad="1"/>
+<contactref element="N34C" pad="1"/>
+</signal>
+<signal name="N35">
+<contactref element="N35A" pad="1"/>
+<contactref element="N35B" pad="1"/>
+<contactref element="N35C" pad="1"/>
+</signal>
+<signal name="N36">
+<contactref element="N36A" pad="1"/>
+<contactref element="N36B" pad="1"/>
+<contactref element="N36C" pad="1"/>
+</signal>
+<signal name="N37">
+<contactref element="N37A" pad="1"/>
+<contactref element="N37B" pad="1"/>
+</signal>
+<signal name="N38">
+<contactref element="N38A" pad="1"/>
+<contactref element="N38B" pad="1"/>
+<contactref element="N38C" pad="1"/>
+</signal>
+<signal name="N39">
+<contactref element="N39A" pad="1"/>
+<contactref element="N39B" pad="1"/>
+<contactref element="N39C" pad="1"/>
+</signal>
+<signal name="N40">
+<contactref element="N40A" pad="1"/>
+<contactref element="N40B" pad="1"/>
+</signal>
+<signal name="N41">
+<contactref element="N41A" pad="1"/>
+<contactref element="N41B" pad="1"/>
+</signal>
+<signal name="N42">
+<contactref element="N42A" pad="1"/>
+<contactref element="N42B" pad="1"/>
+</signal>
+<signal name="N43">
+<contactref element="N43A" pad="1"/>
+<contactref element="N43B" pad="1"/>
+<contactref element="N43C" pad="1"/>
+</signal>
+<signal name="N44">
+<contactref element="N44A" pad="1"/>
+<contactref element="N44B" pad="1"/>
+<contactref element="N44C" pad="1"/>
+</signal>
+<signal name="N45">
+<contactref element="N45A" pad="1"/>
+<contactref element="N45B" pad="1"/>
+</signal>
+<signal name="N46">
+<contactref element="N46A" pad="1"/>
+<contactref element="N46B" pad="1"/>
+</signal>
+<signal name="N47">
+<contactref element="N47A" pad="1"/>
+<contactref element="N47B" pad="1"/>
+</signal>
+<signal name="N48">
+<contactref element="N48A" pad="1"/>
+<contactref element="N48B" pad="1"/>
+<contactref element="N48C" pad="1"/>
+</signal>
+<signal name="N49">
+<contactref element="N49A" pad="1"/>
+<contactref element="N49B" pad="1"/>
+</signal>
+<signal name="N50">
+<contactref element="N50A" pad="1"/>
+<contactref element="N50B" pad="1"/>
+</signal>
+<signal name="N51">
+<contactref element="N51A" pad="1"/>
+<contactref element="N51B" pad="1"/>
+</signal>
+<signal name="N52">
+<contactref element="N52A" pad="1"/>
+<contactref element="N52B" pad="1"/>
+<contactref element="N52C" pad="1"/>
+</signal>
+<signal name="N53">
+<contactref element="N53A" pad="1"/>
+<contactref element="N53B" pad="1"/>
+<contactref element="N53C" pad="1"/>
+</signal>
+<signal name="N54">
+<contactref element="N54A" pad="1"/>
+<contactref element="N54B" pad="1"/>
+<contactref element="N54C" pad="1"/>
+</signal>
+<signal name="N55">
+<contactref element="N55A" pad="1"/>
+<contactref element="N55B" pad="1"/>
+</signal>
+<signal name="N56">
+<contactref element="N56A" pad="1"/>
+<contactref element="N56B" pad="1"/>
+</signal>
+<signal name="N57">
+<contactref element="N57A" pad="1"/>
+<contactref element="N57B" pad="1"/>
+</signal>
+<signal name="N58">
+<contactref element="N58A" pad="1"/>
+<contactref element="N58B" pad="1"/>
+<contactref element="N58C" pad="1"/>
+</signal>
+<signal name="N59">
+<contactref element="N59A" pad="1"/>
+<contactref element="N59B" pad="1"/>
+</signal>
+</signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
+</board>
+</drawing>
+</eagle>

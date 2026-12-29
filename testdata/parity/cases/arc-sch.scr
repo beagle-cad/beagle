@@ -1,0 +1,7 @@
+# base: empty.sch
+GRID MM;
+LAYER 94;
+ARC (0 0) (10 0) (5 5);
+ARC CW 0.5 (20 0) (30 0) (25 5);
+ARC CCW FLAT 1 (40 0) (50 0) (45 -5);
+ARC CW 0.254 (0 20) (10 20) (3 23);

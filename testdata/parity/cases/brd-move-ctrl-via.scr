@@ -1,0 +1,7 @@
+# base: empty.brd
+GRID MM;
+LAYER 1;
+VIA (10.3 10.3);
+MOVE (C 10.3 10.3) (20 20);
+VIA (30.3 30.3);
+MOVE (30.3 30.3) (40 40);

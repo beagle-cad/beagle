@@ -1,0 +1,3 @@
+# base: synth-base.brd
+GRID MM;
+PATTERN CIRCULAR 2 30 ROTATE (40 40) (0 100) (40 100);

@@ -1,0 +1,4 @@
+# base: pair.brd
+GRID MM;
+VIA (45 25);
+CHANGE SHAPE LONG (45 25);
